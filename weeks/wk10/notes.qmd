@@ -13,15 +13,15 @@ st313:
   retrieves: [S1, S2, S4, S6]
   lenses: [A, B, C, D, E, F]
   readings: []
-  results: [R70, R71, R72, R73, R74, R75, R76]
+  results: [R70, R71, R72, R73, R74, R75, R76, R77]  # R77: the countable representation theorem, notes only
   assumes: [ST102]
   figures: []
 # ---------------------------------------------------------------------------------
 ---
 
 **Important note:** this week is about what we value, how a single number
-stands in for several values, and how much a probability model is asked to
-carry when choices are made by expected utility. The mathematics below is
+stands in for several values, and how much rests on a probability model
+when choices are made by expected utility. The mathematics below is
 not contested. Which values are intrinsic, whether several values can be
 reduced to one, and which principle of distribution is right are
 contested, and my view is one view. A well-argued position I think is wrong
@@ -38,19 +38,19 @@ leave open, and its weights are an exchange rate someone chose.
 
 Expected utility combines outcomes across uncertain states with a
 probability measure, and in the standard theory the utility scale itself
-is defined through probabilities. When there is no list of outcomes, no
-grounds for the probabilities, or an expectation decided by a tiny
-probability times an enormous value, the calculation has less behind it
-than its precision suggests. Longtermism is one example of a general
+is defined through probabilities. When the list of outcomes ends in a
+catch-all nobody can describe, when nothing grounds the probabilities,
+or when an expectation is infinite or decided by a tiny probability times
+an enormous value, the calculation has less behind it than its precision
+suggests. Longtermism is one example of a general
 problem.
 
-A randomized trial identifies average effects. It does not identify how
-many people a treatment harms, and so it cannot settle whether a
-treatment is good on balance when harm counts more than a benefit
-withheld. Observational data from the same population, or a covariate,
-can narrow the answer. Principles of distribution, from the utilitarian
-sum to sufficiency and desert, differ in what they need to know about
-whom.
+A randomized trial of a care program estimates how many patients do well
+with it and how many without it. From there the notes ask who the program
+helped, whether it could have harmed anyone, and whether it is good on
+balance when harm counts more than help withheld. The standard principles
+of distribution, from the utilitarian sum to sufficiency and desert,
+close the notes.
 
 ```{r setup, echo=FALSE, message=FALSE}
 library(ggplot2)
@@ -64,15 +64,20 @@ pts <- data.frame(patient = c("1", "2", "3", "4"), need = c(0.8, 0.6, 0.4, 0.2),
 score <- function(w) w * pts$need + (1 - w) * pts$benefit
 stopifnot(identical(order(-score(0.5)), c(1L, 2L, 3L, 4L)), identical(order(-score(0.1)), c(3L, 1L, 2L, 4L)),
           identical(order(-score(0.25)), c(1L, 3L, 2L, 4L)))
-pol <- list(P = c(4, 4, 4), M = c(9, 9, 1), T = c(25, 0, 0))
+pol <- list(E = c(4, 4, 4), M = c(9, 9, 1), T = c(25, 0, 0))
 stopifnot(sapply(pol, sum) == c(12, 19, 25), sapply(pol, \(v) sum(sqrt(v))) == c(6, 7, 5),
-          sapply(pol, min) == c(4, 1, 0), sapply(pol, \(v) v[1] + v[2] + 10 * v[3]) == c(48, 28, 25))
+          sapply(pol, min) == c(4, 1, 0), sapply(pol, \(v) v[1] + v[2] + 10 * v[3]) == c(48, 28, 25),
+          names(which.max(sapply(pol, mean))) == "T", names(which.max(sapply(pol, \(v) mean(sqrt(v))))) == "M",
+          all.equal(sum((1:200) * 2^-(1:200)), 2))
 p0 <- 0.4; p1 <- 0.6
 stopifnot(all.equal(c(max(0, p1 - p0), min(p1, 1 - p0), max(0, p0 - p1), min(p0, 1 - p1)), c(0.2, 0.6, 0, 0.4)),
           all.equal(0.5 * 0.1 + 0.5 * 0.2, 0.15),
           all.equal(0.5 * max(0, 0.7 - 0.3) + 0.5 * max(0, 0.1 - 0.9), 0.2),
           all.equal(0.5 * min(0.1, 1 - 0.9) + 0.5 * min(0.7, 1 - 0.3), 0.4),
-          all.equal(0.5 * 0.9 + 0.5 * 0.7, 0.8))
+          all.equal(0.5 * 0.9 + 0.5 * 0.7, 0.8),
+          all.equal(c(0.2 - 2 * 0, 0.6 - 2 * 0.4), c(0.2, -0.2)),
+          all.equal(p1 - p0 - c(0.4, 0.2), c(-0.2, 0)),
+          all.equal(0.4 / 0.5, 0.8))
 ```
 
 ## Warm-up
@@ -96,8 +101,8 @@ it lets a person do.
 The course has met the gap between the two many times. A hospital's risk
 score predicted health-care cost and was used to find patients with the
 greatest need (Obermeyer et al., 2019): cost was valued as a sign of
-need. A reinforcement learner maximizes a reward $R$ that someone wrote
-down in place of a utility $U$. A benchmark score is valued as a sign of
+need. A reinforcement learner maximizes a reward that someone wrote
+down in place of a utility. A benchmark score is valued as a sign of
 capability, engagement as a sign that users find a service worth their
 time. Goodhart's law describes what happens when the instrumental value
 is optimized as if it were the end: it can come apart from what it was
@@ -122,10 +127,12 @@ will benefit most and turns away a patient who has waited longest. If
 that was right, a monist can say that the loss was a smaller amount of
 the one good; many people feel instead that something of a different
 kind was given up. Monists reply that the regret can be explained in
-other ways, for instance by who bears the loss.
+other ways, for instance by who bears the loss (Mason, 2023,
+section 3.1).
 
-Pluralism raises the question of how to choose when values conflict, and
-Mason (2023, section 4) separates two claims. Two values are
+Pluralism raises the question of how to choose when values conflict.
+Chang (1997), as Mason (2023, section 4) reports, separates two claims
+that are often run together. Two values are
 **incommensurable** if there is no common unit in which to measure them
 exactly. Two options are **incomparable** if none of "better than",
 "worse than" and "equally good" holds between them. The first does not
@@ -205,21 +212,21 @@ and transitive.**
 ## Utility, risk and probability
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
-Three policies give three people these amounts of a good: policy P gives
+Three policies give three people these amounts of a good: policy E gives
 (4, 4, 4), policy M gives (9, 9, 1), policy T gives (25, 0, 0). Which
 policy is best? What did you have to assume to say so?
 :::
 
 ### Three rules for three people
 
-| Rule | P | M | T | Picks |
+| Rule | E | M | T | Picks |
 |:---|:---:|:---:|:---:|:---:|
 | Sum | 12 | 19 | 25 | T |
 | Sum of square roots | 6 | 7 | 5 | M |
-| Minimum | 4 | 1 | 0 | P |
+| Minimum | 4 | 1 | 0 | E |
 
 No policy is at least as good as another for every person: M is better
-than P for persons 1 and 2 and worse for person 3, and so on for every
+than E for persons 1 and 2 and worse for person 3, and so on for every
 pair. So the Pareto relation, "better for someone and worse for no one",
 leaves all three pairs open, and each rule completes it differently. The
 sum counts total good. The sum of square roots, a concave function,
@@ -250,18 +257,20 @@ used twice, to weight the states and to define the scale.
 
 The uniqueness clause also says what adding utility across people
 assumes. Each person's utility can be rescaled by its own $a > 0$
-without changing anything about that person's choices. Multiply the third
-person's utility by 10 in the three policies above, and the sum becomes
-48 for P, 28 for M and 25 for T: it now picks P. No axiom about any one
+without changing anything about that person's choices. Take the amounts
+in the three policies above as utilities and multiply the third person's
+by 10: the sum becomes 48 for E, 28 for M and 25 for T, and it now
+picks E. No axiom about any one
 person's choices fixes the scales that a sum across people needs.
 
-Savage's theory does not take probabilities as given. He takes
+Savage's theory (Savage, 1972, as Briggs presents it) does not take
+probabilities as given. He takes
 preferences over acts as primitive and derives from them both a
 probability over events and a utility over outcomes, the utility unique
 up to a positive linear transformation (Briggs, 2023, section 2.2.3). So
 a subjective Bayesian can say that a probability is always available:
 whatever coherent preferences reveal. What it assumes instead concerns
-the agent. Savage assumes that each act and state together determine a unique
+the acts and states. Savage assumes that each act and state together determine a unique
 outcome (Briggs, 2023, section 1.1), and critics, as Briggs reports, have
 found the domain of acts the theorem needs implausibly rich.
 
@@ -274,8 +283,11 @@ measure comes from the symmetry of a die, or from the coin that assigned
 each person's treatment. Elsewhere an application can lack what expected
 utility needs in three ways.
 
-1. **No sample space.** The outcomes cannot be listed in advance, so
-   there is nothing for $P(\Omega) = 1$ to refer to.
+1. **The states are underspecified.** The outcomes cannot all be listed
+   in advance. A catch-all state, "everything else", always completes the
+   list, and Greaves and MacAskill (2021, section 7.2) model unawareness
+   that way; but the catch-all then needs a probability and a utility, and
+   nothing grounds either.
 2. **A sample space but no grounded measure.** Numbers satisfying the
    axioms can be written down, but nothing ties them to frequencies, a
    design or a symmetry. In Ellsberg's urn (Ellsberg, 1961, as Briggs,
@@ -285,10 +297,14 @@ utility needs in three ways.
    preference means $P(\text{red}) > P(\text{white})$ for an expected-utility
    maximizer, and the second means $P(\text{white}) > P(\text{red})$. No
    single probability measure fits both.
-3. **A measure but no expectation.** A game paying $2^k$ pounds with
-   probability $2^{-k}$, for $k = 1, 2, \ldots$, has expected payoff
-   $1 + 1 + \cdots$. More often the expectation exists but is decided by
-   a tiny probability multiplied by an enormous value.
+3. **A measure but no finite expectation.** A game paying $2^k$ pounds
+   with probability $2^{-k}$, for $k = 1, 2, \ldots$, has expected payoff
+   $1 + 1 + \cdots$. A concave utility can make its expected utility
+   finite: with $u(x) = \log_2 x$ it is $\sum_k k \, 2^{-k} = 2$. If utility
+   is unbounded, a game with larger prizes makes it infinite again; with
+   $\log_2$, prizes of $2^{2^k}$ pounds do. More often the expectation
+   exists but is decided by a tiny probability multiplied by an enormous
+   value.
 
 ### Behind the veil
 
@@ -296,17 +312,27 @@ Rawls asked what principles people would choose behind a veil of
 ignorance, not knowing which position in society they would occupy.
 Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi
 argued that the parties should give themselves an equal chance of being
-anyone, and so maximize average utility; on the three policies above,
-the average picks T. Rawls held that the parties have no basis, or only a
-very insecure one, for such probabilities, and that the choice is grave
-and cannot be repeated; under those conditions it is rational to choose
-as if by maximin, which picks P. The disagreement is over where the
-probabilities come from.
+anyone, and so maximize average utility. Taking the amounts in the three
+policies above as utilities, the average picks T. If each person's
+utility is the square root of the amount, it picks M, as the sum of
+square roots did: on this table, average utility with a concave utility
+and priority to the worse off cannot be told apart.
+
+Rawls held that it is rational to choose as if by maximin, which picks
+E, under three conditions: the parties have no basis, or only a very
+insecure one, for estimating such probabilities; the option maximin
+picks guarantees a minimum they can accept, so that what could be gained
+above it matters little to them; and the other options risk outcomes
+they could not accept. He later called the second and third conditions
+the crucial ones. So Rawls and Harsanyi disagree about the
+probabilities, and about whether a gain above an acceptable minimum is
+worth the risk of an outcome nobody could accept.
 
 ### Longtermism
 
-Greaves and MacAskill (2021) argue that in the most important decisions
-facing agents today, the best options are near-best for the far future.
+Greaves and MacAskill (2021, section 2) argue that in the most important
+decisions facing agents today, every option that is near-best overall is
+near-best for the far future.
 Their main estimate of the expected number of future beings is $10^{24}$,
 with a restricted estimate of $10^{14}$ (section 3). On the restricted
 estimate, cutting the near-term risk of extinction by $10^{-8}$ (one
@@ -316,8 +342,9 @@ of artificial superintelligence would cut existential risk by at least
 $10^{-5}$, which on the main estimate is worth a trillion lives for every
 \$100 (section 4.3).
 
-Each of the three questions applies. What is the sample space: histories
-of the next billion years, listed how? What grounds a probability of
+Each of the three ways a calculation can lack what it needs can be asked
+of this one. What are the states: histories of the next billion years,
+listed how, and what is in "everything else"? What grounds a probability of
 $10^{-5}$ for the effect of a billion dollars? And the result is decided
 by the size of the future multiplied by that probability. The authors
 discuss these objections themselves, as cluelessness, imprecise
@@ -372,9 +399,10 @@ $$
 \max\{0, p_0 - p_1\} \le P(\text{hurt}) \le \min\{p_0, 1 - p_1\} .
 $$
 Here the program helped between 20% and 60% of patients and hurt between
-0% and 40%. A larger trial estimates $p_0$ and $p_1$ more precisely and
-narrows neither interval: the uncertainty is about something the design
-cannot observe.
+0% and 40%. A larger trial estimates $p_0$ and $p_1$ more precisely, and
+the intervals stay as wide. They are neither bias nor sampling
+variation: they hold for the exact margins, because the design never
+observes a patient both with and without the program.
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
 Suppose harming a patient counts twice as much as failing to help one. Is
@@ -382,6 +410,10 @@ giving the program to everyone good on balance?
 :::
 
 ### A utility for each type
+
+Counting harm twice, the average gain from giving everyone the program
+is $P(\text{helped}) - 2 P(\text{hurt})$: $0.2$ in world 1 and
+$0.6 - 0.8 = -0.2$ in world 2. The same trial is compatible with both.
 
 Give each type a utility for being given the program, relative to not
 being given it: $u_h$ for the helped, $u_d$ for the hurt, $u_a$ for those
@@ -393,8 +425,10 @@ utility of giving the program to everyone is
 $$
 W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt})\,(u_h + u_d - u_a - u_n).
 $$
-The trial identifies $W$ only when the bracket is zero, the condition Li
-and Pearl (2019) call gain equality. The usual utility, the change in the
+With no further assumption, and with $p_0$ and $p_1$ strictly between 0
+and 1, the trial identifies $W$ only when the bracket is zero, the
+condition Li and Pearl (2019) call gain equality. An assumption can
+also settle it: if nobody is hurt, $P(\text{hurt}) = 0$. The usual utility, the change in the
 outcome, has $u_h = 1$, $u_d = -1$ and $u_a = u_n = 0$, the bracket is
 zero and $W = p_1 - p_0 = 0.2$. Counting harm twice, $u_d = -2$, the
 bracket is $-1$ and $W = 0.2 - P(\text{hurt})$, anywhere from $-0.2$ to
@@ -419,33 +453,57 @@ did well, so
 $$
 P(\text{hurt}) \le P(\text{took, did badly}) + P(\text{declined, did well}) = 0.05 + 0.10 = 0.15 .
 $$
-This is one term of the bound of Tian and Pearl (2000, equation 15) on the
-probability that the treatment is necessary and sufficient for the
-outcome, applied to the hurt; Li and Pearl (2019) use these bounds to
-choose whom to treat. It needs two things: the trial and the study
-describe the same people, and a person's outcome under the choice they
-made is their outcome under that treatment. With the bound, helped is
+This is one term of the upper bound of Tian and Pearl (2000, section
+3.2.3, equation 16) on the probability that the treatment is necessary
+and sufficient for the outcome, applied to the hurt; Li and Pearl (2019)
+derive bounds of this kind for choosing who to treat. It needs two
+things: the trial and the study describe the same population, and a
+person's outcome under the choice they made is their outcome under that
+treatment. With the bound, helped is
 between 0.20 and 0.35, and counting harm twice $W$ is between $0.05$ and
 $0.2$: the program is good on balance.
 
 ### Narrowing the bounds
 
-An assumption can: if nobody is hurt (**monotonicity**), then
-$P(\text{helped}) = p_1 - p_0 = 0.2$ exactly. So can a covariate. Split
-the patients into two equal groups, one going from 10% to 90% with the
-program and the other from 70% to 30%; overall it is still 40% to 60%. In
-the second group the program lowers the share doing well by 40 points, so
-at least 40% of that group are hurt, and at least 20% overall. Giving the
-program to the first group only would have 80% doing well.
+Return to the trial alone, without the observational study. An
+assumption can narrow the bounds: if nobody is hurt (**monotonicity**),
+then $P(\text{helped}) = p_1 - p_0 = 0.2$ exactly, and $W$ is settled.
+So can a covariate. Suppose instead that the trial reports two equal
+groups, one going from 10% to 90% with the program and the other from
+70% to 30%; overall it is still 40% to 60%. In the second group the
+program lowers the share doing well by 40 points, so at least 40% of
+that group are hurt, and at least 20% overall; at most 10% of the first
+group and 70% of the second can be hurt, so at most 40% overall. This is
+a different world from the observational study's, which allowed at most
+15% hurt: the two examples are alternatives. Here, counting harm twice,
+$W = 0.2 - P(\text{hurt})$ is at most 0, and giving the program to the
+first group only would have 80% doing well.
+
+```{r hurt_bounds, echo=FALSE, fig.height=2.2, fig.width=6.5, fig.alt="Three horizontal intervals for the share of patients the program hurt. From the trial alone, 0 to 0.4. With the observational study, 0 to 0.15. With the covariate instead, 0.2 to 0.4."}
+hb <- data.frame(info = factor(c("Trial alone", "With the observational study", "With the covariate, instead"),
+                               levels = rev(c("Trial alone", "With the observational study", "With the covariate, instead"))),
+                 lo = c(0, 0, 0.2), hi = c(0.4, 0.15, 0.4))
+ggplot(hb, aes(y = info)) +
+  geom_segment(aes(x = lo, xend = hi, yend = info), linewidth = 3, color = navy) +
+  scale_x_continuous(limits = c(0, 0.5), breaks = seq(0, 0.5, 0.1)) +
+  labs(x = "Share of patients hurt", y = NULL)
+```
 
 ### Risk or benefit
 
-Ranking patients by **risk**, how likely they are to do badly without the
-program, uses a conditional probability, which data on untreated patients
-can estimate. Ranking by **benefit** asks who would be helped, an effect of
-an intervention, which for any single person is never observed. The two
-can pick different people, and a rule that ranks by risk in the name of
-benefit is conditioning where the question is about intervening.
+Write $X$ for what is known about a patient. Ranking patients by
+**risk**, how likely they are to do badly without the program,
+$P(Y(0) = 0 \mid X)$, uses one arm of the comparison. A trial's control
+arm estimates it; patients who declined the program may not, since in the
+observational study above 80% of those who declined did badly, against
+60% without the program in the trial. Ranking by **benefit** can mean
+two things: the average effect among patients like this one,
+$E[Y(1) - Y(0) \mid X]$, which a trial identifies, or the chance that
+the program helps a given patient, $P(\text{helped} \mid X)$, which it
+only bounds. The rankings can pick different people, and a rule that
+ranks by risk in the name of benefit answers a different question: who
+would do badly without the program, rather than who the program would
+help.
 
 The same holds for an A/B test of a chatbot feature that raises the share
 of users who finish a task from 40% to 60%. Some users may be worse off
@@ -456,10 +514,10 @@ with the feature, and the test cannot say how many.
 The reading's supplement sets out the standard principles. In brief:
 welfare-based principles prefer the largest total (Lamont and Favor,
 2017, section 5); prioritarianism counts a benefit more the worse off its
-recipient (Axelsen, 2025, section 6.1); the difference principle permits
+recipient (Bidadanure and Axelsen, 2025, section 6.1); the difference principle permits
 inequalities only when they work to the greatest benefit of the least
 advantaged (Lamont and Favor, 2017, section 3); sufficientarianism asks
-that everyone have enough (Axelsen, 2025, section 6.2); luck
+that everyone have enough (Bidadanure and Axelsen, 2025, section 6.2); luck
 egalitarianism compensates brute luck and not choices (Lamont and Favor,
 2017, section 4; the distinction between option and brute luck is in
 Lippert-Rasmussen, 2023, section 7). Desert looks back at work already
@@ -468,11 +526,11 @@ Sen (2000) describes, judges actions by the good they do for an
 objective someone chose, so rewarding merit is instrumental.
 
 The three rules for the three policies are the sum, a prioritarian sum
-and maximin. The care program shows what each needs to know. A sum of
+and maximin. The care program shows what two kinds of rule need to know. A sum of
 changes in outcomes needs only averages, which a trial supplies. A
 principle that gives priority to those the program harms, or that
-counts harm done more than help withheld, needs the share hurt, which no
-trial supplies.
+counts harm done more than help withheld, needs the share hurt, which a
+trial does not identify.
 
 ## Lenses
 
@@ -481,19 +539,21 @@ need, reward in place of utility, a score in place of capability: an
 instrumental value optimized as an end.
 
 **Data selection.** Who is in the data? The trial and the observational
-study narrow the share hurt only if they describe the same people.
+study narrow the share hurt only if they describe the same population.
 
 **Honest reporting.** Which comparison gets reported? An average effect
 of 20 points is compatible with harming no one and with harming 40% of
 patients.
 
-**Justice.** Who bears the error? The hurt, whom no trial counts.
+**Justice.** Who bears the error? The hurt, who a trial alone does not
+count.
 
 **Ownership.** You have to choose, so choose, and defend it. The weights
 in a score, the rule across people, the utility of harm.
 
-**Leverage.** What can be changed, and how? Ranking by risk conditions;
-ranking by benefit intervenes.
+**Leverage.** What can be changed, and how? Ranking by risk asks who
+does badly without the program; ranking by benefit asks who it helps,
+which a trial answers only on average.
 
 And why? Who chose the weights, the rule across people, the probability
 model and the utility of harm, and could anyone they affect check them?
@@ -508,18 +568,22 @@ model and the utility of harm, and could anyone they affect check them?
 
 ### Cited in the text and not assigned
 
-- Axelsen,
-  [Egalitarianism](https://plato.stanford.edu/entries/egalitarianism/),
-  *The Stanford Encyclopedia of Philosophy*, first published 12 March
-  2025: sections 6.1 and 6.2.
 - Ben-Michael, Imai and Jiang,
   [Policy Learning with Asymmetric Counterfactual Utilities](https://doi.org/10.1080/01621459.2023.2300507),
   *Journal of the American Statistical Association* 119(548), 2024,
   3045--3058.
+- Bidadanure and Axelsen,
+  [Egalitarianism](https://plato.stanford.edu/entries/egalitarianism/),
+  *The Stanford Encyclopedia of Philosophy*, first published 12 March
+  2025: sections 6.1 and 6.2.
 - Briggs,
   [Normative Theories of Rational Choice: Expected Utility](https://plato.stanford.edu/entries/rationality-normative-utility/),
   *The Stanford Encyclopedia of Philosophy*, first published 8 August
-  2014, substantive revision 18 September 2023: sections 2.2 and 3.2.
+  2014, substantive revision 18 September 2023: sections 1.1, 2.2 and
+  3.2.
+- Chang, Introduction, in Chang (ed.), *Incommensurability,
+  Incomparability, and Practical Reason*, Harvard University Press, 1997,
+  1--34, as Mason presents it.
 - Ellsberg,
   [Risk, Ambiguity, and the Savage Axioms](https://doi.org/10.2307/1884324),
   *The Quarterly Journal of Economics* 75(4), 1961, 643--669, as Briggs
@@ -531,7 +595,7 @@ model and the utility of harm, and could anyone they affect check them?
 - Greaves and MacAskill,
   [The Case for Strong Longtermism](https://globalprioritiesinstitute.org/wp-content/uploads/The-Case-for-Strong-Longtermism-GPI-Working-Paper-June-2021-2-2.pdf),
   GPI Working Paper No. 5-2021, Global Priorities Institute, University of
-  Oxford, 2021: sections 3, 4.2, 4.3, 7 and 8.
+  Oxford, 2021: sections 2, 3, 4.2, 4.3, 7 and 8.
 - Harsanyi,
   [Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls's Theory](https://doi.org/10.2307/1959090),
   *American Political Science Review* 69(2), 1975, 594--606, as Freeman
@@ -554,18 +618,19 @@ model and the utility of harm, and could anyone they affect check them?
   [Value Pluralism](https://plato.stanford.edu/entries/value-pluralism/),
   *The Stanford Encyclopedia of Philosophy*, first published 20 June
   2006, substantive revision 4 June 2023: the introduction and sections
-  2.2 and 4.
+  2.2, 3.1 and 4.
 - Obermeyer, Powers, Vogeli and Mullainathan,
   [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342),
   *Science* 366(6464), 2019, 447--453.
 - Rawls, *A Theory of Justice*, Harvard University Press, 1971, as
   Freeman presents it.
-- Sen, Merit and Justice, in Arrow, Bowles and Durlauf (eds),
-  *Meritocracy and Economic Inequality*, Princeton University Press, 2000,
-  5--16.
+- Savage, *The Foundations of Statistics*, 2nd ed., Dover, 1972, as
+  Briggs presents it.
+- Sen, Merit and Justice, chapter 1 of Arrow, Bowles and Durlauf (eds),
+  *Meritocracy and Economic Inequality*, Princeton University Press, 2000.
 - Tian and Pearl,
   [Probabilities of Causation: Bounds and Identification](https://arxiv.org/abs/1301.3898),
   *Proceedings of the Sixteenth Conference on Uncertainty in Artificial
-  Intelligence (UAI 2000)*, 589--598: equation (15).
+  Intelligence (UAI 2000)*, 589--598: section 3.2.3, equation (16).
 - Von Neumann and Morgenstern, *Theory of Games and Economic Behavior*,
-  2nd ed., Princeton University Press, 1947, as Briggs presents it.
+  Princeton University Press, 1944, as Briggs presents it.
