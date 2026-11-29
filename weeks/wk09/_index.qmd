@@ -8,4 +8,4 @@ Claims about AI, from its makers, its critics and the press, rest on evidence th
 
 **Lecture:** [notes](weeks/wk09/notes.html) · [slides](weeks/wk09/slides.html)
 
-**Class:** [class sheet](weeks/wk09/class.html) ([.qmd](https://ethics4ds.com/weeks/wk09/class.qmd){download="class.qmd"})
+**Class:** [class sheet](weeks/wk09/class.html) ([.qmd](https://ethics4ds.com/weeks/wk09/class.qmd){download="class.qmd"}) · [class sheet with solutions](https://ethics4ds.com/solutions/wk09/class_solutions.html)
