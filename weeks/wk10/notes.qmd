@@ -101,14 +101,38 @@ difficulties, each with a form in data science.
 
 | A difficulty | In data science | In these notes |
 |:---|:---|:---|
-| defining utility | choosing the outcome, the metric or the loss | values; a score is an order |
-| trading off between people | adding gains and losses across people | three policies; the veil; distributive justice |
+| defining utility | choosing the outcome, the metric or the loss | values and pluralism; scores |
+| trading off between people | adding gains and losses across people | three policies; distributive justice |
 | judging acts or rules | one decision, or the model that makes them all | a rule for who gets a program |
-| predicting consequences | effects of actions, not associations | missing probabilities; who is helped |
+| predicting consequences | effects of actions, not associations | missing probabilities; who benefits |
 
 A rule that ranks people for something scarce meets all four.
 
-## Values
+## Values and pluralism
+
+### Goal hierarchies
+
+Psychologists who study how people pursue goals describe them as a
+hierarchy. In Carver and Scheier's version (1998; 2000, Figure 4), "be"
+goals such as an ideal self and principles like being thoughtful sit
+above "do" goals such as preparing dinner, which sit above the
+sequences of action that carry them out. Höchli, Brügger and Messner
+(2018, Figure 1) adapt it to three levels, superordinate ("be
+healthy"), intermediate ("get enough sleep") and subordinate ("go to
+yoga Thursday at 4:00 p.m."), and Trexler (2022) uses their version for
+choosing goals in practice.
+
+### Valuing
+
+To value something is to think it worthwhile. Values have a sign: some
+things are good, others bad. In these notes values are general. Valuing
+honesty, which makes communication more informative, is more than
+valuing one honest message: someone who valued honest communication only
+when they agreed with it would perhaps not truly value honesty. The
+Rokeach Value Survey lists 18 "terminal" and 18 "instrumental" values
+(Wikipedia, "Rokeach Value Survey"); Rokeach's instrumental values are
+modes of behavior, such as honesty, which is a different sense from the
+one below.
 
 ### Intrinsic and instrumental value
 
@@ -116,7 +140,8 @@ Something has **instrumental value** when it is valued for what it brings
 about, and **intrinsic value** when it is valued for its own sake. Money
 is the usual example of the first, happiness, health and dignity of the
 second. One thing can be both: health is wanted for itself and for what
-it lets a person do.
+it lets a person do. Maybe instrumental values are active at lower levels
+of a goal hierarchy, and intrinsic ones higher up.
 
 ### Measured and intended
 
@@ -160,11 +185,12 @@ kind was given up. Monists reply that the regret can be explained in
 other ways, for instance by who bears the loss (Mason, 2023,
 section 3.1).
 
-The course has met values that cannot all be met. When base rates differ
-between two groups, an informative flag cannot have both equal predictive
-values and equal error rates in the two groups, and requiring one
-criterion gives up the other. On the pluralist's account, giving one up
-can be the right choice and still a loss.
+The course has met values that cannot both be met. When base rates
+differ between two groups, a predictor with a false positive rate
+strictly between 0 and 1 cannot have both separation (equal error rates)
+and sufficiency (calibration by group), and requiring one criterion gives
+up the other. On the pluralist's account, giving one up can be the right
+choice and still a loss.
 
 Pluralism raises the question of how to choose when values conflict.
 Chang (1997), as Mason (2023, section 4) reports, separates two claims
@@ -175,7 +201,15 @@ exactly. Two options are **incomparable** if none of "better than",
 imply the second: a person can judge one job offer better than another
 without a unit that converts pay into interest.
 
-## A score is an order
+### Conflict without resolution
+
+Sometimes a conflict between values can be resolved, or eased, by
+finding an option that serves both better. Sometimes pluralism is a
+valid final answer: both values stand, and the choice still costs
+something. There is a risk in that answer, that it is used as an easy
+one, an excuse for not looking further.
+
+## Scores → total ordering
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
 Four patients are described by their need and by how much a program would
@@ -210,7 +244,7 @@ lines$intercept <- lines$s3 / (1 - lines$w); lines$slope <- -lines$w / (1 - line
 ggplot(pts, aes(need, benefit)) +
   geom_abline(data = lines, aes(intercept = intercept, slope = slope, linetype = label), color = cgray) +
   geom_point(size = 3, color = navy) +
-  geom_text(aes(label = patient), nudge_y = 0.03) +
+  geom_text(aes(label = patient), nudge_y = -0.03, vjust = 1) +
   coord_cartesian(xlim = c(0, 1), ylim = c(0, 0.45)) +
   labs(x = "Need", y = "Benefit", linetype = NULL) +
   theme(legend.position = "bottom")
@@ -249,13 +283,12 @@ and transitive.**
 
 A score makes the order complete; plural values need not. Need and
 benefit, taken together, settle four of the six pairs of patients. If the
-two values are incomparable in Chang's sense, the other two pairs have no
-answer waiting to be found. A score answers them anyway, with an
-exchange rate that comes from whoever set the weights, not from the
-values, and the single number hides it. So a score of plural values
+two values are incomparable in Chang's sense, the other two pairs are
+not determined. A score answers them anyway, with an exchange rate that
+comes from whoever set the weights, not from the values. So a score of plural values
 always contains a choice that no measurement made.
 
-## Utility, risk and probability
+## Utility and probability
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
 Three policies give three people these amounts of a good: policy E gives
@@ -358,27 +391,6 @@ utility needs in three ways.
    exists but is decided by a tiny probability multiplied by an enormous
    value.
 
-### Behind the veil
-
-Rawls asked what principles people would choose behind a veil of
-ignorance, not knowing which position in society they would occupy.
-Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi
-argued that the parties should give themselves an equal chance of being
-anyone, and so maximize average utility. Taking the amounts in the three
-policies above as utilities, the average picks T. If each person's
-utility is the square root of the amount, it picks M, as the sum of
-square roots did: on this table, average utility with a concave utility
-and priority to the worse off cannot be told apart.
-
-Rawls held that it is rational to choose as if by maximin, which picks
-E, under three conditions: the parties have no basis, or only a very
-insecure one, for estimating such probabilities; the option maximin
-picks guarantees a minimum they can accept, so that what could be gained
-above it matters little to them; and the other options risk outcomes
-they could not accept. So Rawls and Harsanyi disagree about the
-probabilities, and about whether a gain above an acceptable minimum is
-worth the risk of an outcome nobody could accept.
-
 ### Longtermism
 
 Greaves and MacAskill (2021, section 2) argue that in the most important
@@ -400,8 +412,7 @@ $10^{-5}$ for the effect of a billion dollars? And the result is decided
 by the size of the future multiplied by that probability. The authors
 discuss these objections themselves, as cluelessness, imprecise
 probabilities, ambiguity aversion and fanaticism, and argue that their
-conclusion survives each (sections 7 and 8). A Bayesian has a general
-reply: declining to state a probability does not avoid a choice.
+conclusion survives each (sections 7 and 8).
 
 Longtermism is one illustrative example, not singled out as a
 particularly weak utilitarian argument. Any application of expected
@@ -409,7 +420,7 @@ utility theory rests on a probability model, and that model is often
 left under-specified and untested, with no attempt to falsify it, and it
 may be unfalsifiable.
 
-## Who is helped
+## Cui bono? Who benefits?
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
 A care program is tested in a randomized trial. Without the program, 40%
@@ -459,7 +470,14 @@ Here the program helped between 20% and 60% of patients and hurt between
 0% and 40%. A larger trial estimates $p_0$ and $p_1$ more precisely, and
 the intervals stay as wide. They are neither bias nor sampling
 variation: they hold for the exact margins, because the design never
-observes a patient both with and without the program.
+observes a patient both with and without the program. They are the
+Fréchet bounds on the probability of two events from their separate
+probabilities (Mueller and Pearl, 2019), here the events $Y(1) = 1$ and
+$Y(0) = 0$ for the helped. Assumptions narrow them; the most used is
+**monotonicity**, that nobody is hurt, which gives
+$P(\text{helped}) = p_1 - p_0$ (Tian and Pearl, 2000, section 3.4,
+Theorem 3). Observational data and covariates can narrow them too,
+below.
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
 Suppose harming a patient counts twice as much as failing to help one. Is
@@ -490,6 +508,10 @@ outcome, has $u_h = 1$, $u_d = -1$ and $u_a = u_n = 0$, the bracket is
 zero and $W = p_1 - p_0 = 0.2$. Counting harm twice, $u_d = -2$, the
 bracket is $-1$ and $W = 0.2 - P(\text{hurt})$, anywhere from $-0.2$ to
 $0.2$. The trial cannot say whether the program is good on balance.
+Twice is not special. Counting harm $\lambda$ times, $u_d = -\lambda$, the
+bracket is $1 - \lambda$ and $W = 0.2 - (\lambda - 1) P(\text{hurt})$,
+anywhere from $0.2 - 0.4 (\lambda - 1)$ to $0.2$: for every $\lambda$
+above 1.5 the trial cannot settle its sign.
 Ben-Michael, Imai and Jiang (2024) call such utilities asymmetric, with
 the Hippocratic "do no harm" as their example, and show that the expected
 utility they imply is in general not identified from data.
@@ -568,6 +590,27 @@ with the feature, and the test cannot say how many.
 
 ## Distributive justice
 
+### Behind the veil
+
+Rawls asked what principles people would choose behind a veil of
+ignorance, not knowing which position in society they would occupy.
+Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi
+argued that the parties should give themselves an equal chance of being
+anyone, and so maximize average utility. Taking the amounts in the three
+policies above as utilities, the average picks T. If each person's
+utility is the square root of the amount, it picks M, as the sum of
+square roots did: on this table, average utility with a concave utility
+and priority to the worse off cannot be told apart.
+
+Rawls held that it is rational to choose as if by maximin, which picks
+E, under three conditions: the parties have no basis, or only a very
+insecure one, for estimating such probabilities; the option maximin
+picks guarantees a minimum they can accept, so that what could be gained
+above it matters little to them; and the other options risk outcomes
+they could not accept. So Rawls and Harsanyi disagree about the
+probabilities, and about whether a gain above an acceptable minimum is
+worth the risk of an outcome nobody could accept.
+
 The reading's supplement sets out the standard principles. In brief:
 welfare-based principles prefer the largest total (Lamont and Favor,
 2017, section 5); prioritarianism counts a benefit more the worse off its
@@ -641,6 +684,11 @@ model and the utility of harm, and could anyone they affect check them?
 - Chang, Introduction, in Chang (ed.), *Incommensurability,
   Incomparability, and Practical Reason*, Harvard University Press, 1997,
   1--34, as Mason presents it.
+- Carver and Scheier, On the Structure of Behavioral Self-Regulation,
+  chapter 3 of Boekaerts, Pintrich and Zeidner (eds), *Handbook of
+  Self-Regulation*, Academic Press, 2000: Figure 4, page 49, reprinted
+  from Carver and Scheier, *On the Self-Regulation of Behavior*, Cambridge
+  University Press, 1998.
 - Ellsberg,
   [Risk, Ambiguity, and the Savage Axioms](https://doi.org/10.2307/1884324),
   *The Quarterly Journal of Economics* 75(4), 1961, 643--669, as Briggs
@@ -657,6 +705,9 @@ model and the utility of harm, and could anyone they affect check them?
   [Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls's Theory](https://doi.org/10.2307/1959090),
   *American Political Science Review* 69(2), 1975, 594--606, as Freeman
   presents it.
+- Höchli, Brügger and Messner,
+  [How Focusing on Superordinate Goals Motivates Broad, Long-Term Goal Pursuit: A Theoretical Perspective](https://doi.org/10.3389/fpsyg.2018.01879),
+  *Frontiers in Psychology* 9, 2018, 1879: Figure 1.
 - Knight, [Risk, Uncertainty, and Profit](https://www.econlib.org/library/Knight/knRUP.html),
   Houghton Mifflin, 1921: part III, chapter VIII, paragraph 1.
 - Lamont and Favor,
@@ -678,11 +729,16 @@ model and the utility of harm, and could anyone they affect check them?
   2.2, 3.1 and 4.
 - ms4ds, [chapter 3](https://joshualoftus.com/ms4ds/ethical-data-science.html):
   section 3.2.2.1 (the four difficulties).
+- Mueller and Pearl,
+  [Fréchet Inequalities: Visualization, Applications, and History](https://causality.cs.ucla.edu/blog/?p=2059),
+  *Causal Analysis in Theory and Practice*, 5 November 2019.
 - Obermeyer, Powers, Vogeli and Mullainathan,
   [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342),
   *Science* 366(6464), 2019, 447--453.
 - Rawls, *A Theory of Justice*, Harvard University Press, 1971, as
   Freeman presents it.
+- [Rokeach Value Survey](https://en.wikipedia.org/wiki/Rokeach_Value_Survey),
+  *Wikipedia*, on Rokeach, *The Nature of Human Values*, 1973.
 - Savage, *The Foundations of Statistics*, 2nd ed., Dover, 1972, as
   Briggs presents it.
 - Sen, Merit and Justice, chapter 1 of Arrow, Bowles and Durlauf (eds),
@@ -690,6 +746,10 @@ model and the utility of harm, and could anyone they affect check them?
 - Tian and Pearl,
   [Probabilities of Causation: Bounds and Identification](https://arxiv.org/abs/1301.3898),
   *Proceedings of the Sixteenth Conference on Uncertainty in Artificial
-  Intelligence (UAI 2000)*, 589--598: section 3.2.3, equation (16).
+  Intelligence (UAI 2000)*, 589--598: section 3.2.3, equation (16); section
+  3.4, Theorem 3.
+- Trexler,
+  [An Evidence-Based Approach to Goal Setting and Behavior Change](https://www.strongerbyscience.com/goal-setting/),
+  *Stronger By Science*, 3 January 2022.
 - Von Neumann and Morgenstern, *Theory of Games and Economic Behavior*,
   Princeton University Press, 1944, as Briggs presents it.

@@ -23,40 +23,42 @@ st313:
   week: 10
   session: lecture
   register: 1
-  segments:                        # sums to 80, no slack; production 22 (28%); the survey is mode other. Plan: plans-2026-27/wk10-lecture.r4.md
+  segments:                        # sums to 80, no slack; production 24 (30%). Plan: plans-2026-27/wk10-lecture.r4.md
     - {label: "warm-up: the 9 -> 10 task restated; what did the rule rank on", minutes: 3, mode: production}
     - {label: "recall: utilitarianism's four difficulties (ms4ds 3.2.2.1), the thread through the lecture", minutes: 2, mode: exposition}
-    # part 1, values: 9
-    - {label: "intrinsic and instrumental value; measured and intended recalled (Y, Y*): they line up often but are different distinctions; values can be more abstract than any variable", minutes: 3, mode: exposition}
+    # part 1, values and pluralism: 17
+    - {label: "backstory: how to choose goals; goal hierarchies (Carver and Scheier; Hoechli, Bruegger and Messner; Trexler)", minutes: 4, mode: exposition}
+    - {label: "valuing: worthwhile, good or bad, general (honesty, not one honest message); the Rokeach Value Survey", minutes: 2, mode: exposition}
+    - {label: "intrinsic and instrumental value, perhaps higher and lower in a goal hierarchy; measured and intended recalled (Y, Y*)", minutes: 3, mode: exposition}
     - {label: "what do you value, and does each seem intrinsic or instrumental", minutes: 2, mode: production}
-    - {label: "monism and pluralism (Mason); regret when need loses to benefit; conflicting fairness criteria recalled", minutes: 4, mode: exposition}
-    # part 2, a score is an order: 8
+    - {label: "monism and pluralism (Mason); regret when need loses to benefit; separation and sufficiency recalled", minutes: 4, mode: exposition}
+    - {label: "conflict without resolution: acceptance, and its risk as an excuse", minutes: 2, mode: exposition}
+    # part 2, scores and total ordering: 8
     - {label: "question before the idea: four patients, need and benefit; which pairs compare", minutes: 3, mode: production}
     - {label: "dominance leaves two pairs open; a weighted score ranks them, its weights an exchange rate", minutes: 3, mode: exposition, results: [R70]}
     - {label: "a score makes a complete order; plural values may not (incommensurable and incomparable, Chang via Mason); the score's completeness comes from an exchange rate someone chose", minutes: 2, mode: exposition, results: [R77]}
-    # part 3, utility, risk and probability: 18
+    # part 3, utility and probability: 16
     - {label: "question before the idea: three policies for three people; which is best, and what did you assume", minutes: 3, mode: production}
     - {label: "the sum, the sum of square roots and the minimum pick T, M and E; no Pareto dominance", minutes: 2, mode: exposition, results: [R71]}
     - {label: "expected utility: an option, states, a sample space, a measure, a utility whose differences mean something", minutes: 2, mode: exposition, results: [R72]}
     - {label: "utility from lotteries: von Neumann and Morgenstern (via Briggs); the scale is made of probabilities; scales across people", minutes: 3, mode: exposition, results: [R72]}
     - {label: "the axioms of probability from the room; where does the measure come from", minutes: 2, mode: production}
     - {label: "the states underspecified (a catch-all); no grounded measure (Ellsberg's urn); no finite expectation", minutes: 2, mode: exposition, results: [R72]}
-    - {label: "the veil: Harsanyi's equal chances against Rawls's maximin and its conditions (Freeman)", minutes: 2, mode: exposition}
-    - {label: "longtermism and AI risk (Greaves and MacAskill); their replies; the Bayesian reply; one example of a general point", minutes: 2, mode: exposition}
-    # part 4, who is helped: 22
-    - {label: "question before the idea: a trial, 40% to 60%; what share did it help, could it have harmed anyone", minutes: 3, mode: production}
+    - {label: "longtermism and AI risk (Greaves and MacAskill); their replies; one example of a general point", minutes: 2, mode: exposition}
+    # part 4, cui bono: 22
+    - {label: "question before the idea: a thought experiment, 40% to 60%; what share did it help, could it have harmed anyone", minutes: 3, mode: production}
     - {label: "two tables of response types with the same margins; adding up over people recalled", minutes: 2, mode: exposition}
-    - {label: "the bounds; helped minus hurt is the average effect; a larger trial estimates the margins more precisely and the bounds stay as wide", minutes: 4, mode: exposition, results: [R73]}
-    - {label: "question before the idea: harm counted twice; good on balance", minutes: 2, mode: production}
-    - {label: "harm twice: 0.2 in world 1, -0.2 in world 2; a utility per type; with no further assumption, identified only when the bracket is zero (Li and Pearl); asymmetric utilities (Ben-Michael, Imai and Jiang)", minutes: 4, mode: exposition, results: [R74]}
-    - {label: "dark: unit selection with observational data; P(hurt) <= P(took, did badly) + P(declined, did well) (Tian and Pearl, eq. 16)", minutes: 5, mode: exposition, results: [R75]}
-    - {label: "ranking by risk (one arm) or by benefit (the average effect, identified; P(helped), bounded); an A/B test of a chatbot feature", minutes: 2, mode: exposition, retrieves: [S1]}
-    # part 5, distributive justice: 5
-    - {label: "principles of distribution side by side; desert and merit (Sen); luck egalitarianism recalled", minutes: 5, mode: exposition}
-    # close: 13
-    - {label: "recap: the course as value conflicts, lens by lens", minutes: 3, mode: exposition, retrieves: [S2, S4, S6]}
-    - {label: "course survey", minutes: 6, mode: other}
-    - {label: "alone, in writing: a rule for choosing who gets the program; the standing question", minutes: 4, mode: production, retrieves: [S6]}
+    - {label: "bounds (the Frechet bounds); helped minus hurt is the average effect; a larger trial does not narrow them; monotonicity, covariates, observational data do", minutes: 4, mode: exposition, results: [R73]}
+    - {label: "question before the idea: harm counted twice; good on balance?", minutes: 2, mode: production}
+    - {label: "harm twice: 0.2 in world 1, -0.2 in world 2; a utility per type; with no further assumption, identified only when the bracket is zero (Li and Pearl); any weight above 1.5 leaves the sign open", minutes: 4, mode: exposition, results: [R74]}
+    - {label: "dark: unit selection with observational data: P(hurt) <= P(took, did badly) + P(declined, did well) (Tian and Pearl, eq. 16)", minutes: 5, mode: exposition, results: [R75]}
+    - {label: "ranking by risk (one arm) or by benefit (the average effect, identified; P(helped), bounded); an A/B test of a chatbot feature", minutes: 2, mode: exposition}
+    # part 5, distributive justice: 6
+    - {label: "the veil: Harsanyi's equal chances against Rawls's maximin and its conditions (Freeman)", minutes: 3, mode: exposition}
+    - {label: "principles side by side: sum, priority, the difference principle, sufficiency, desert and merit; luck egalitarianism recalled", minutes: 3, mode: exposition}
+    # close: 6
+    - {label: "the lenses as a question: can differing values lead to different choices in each? students supply the examples", minutes: 2, mode: production, retrieves: [S2, S4, S6]}
+    - {label: "alone, in writing: a rule for 100 of 200 patients, its values, who could object; the standing question", minutes: 4, mode: production}
   history: []
   complications: []
   retrieves: [S1, S2, S4, S6]
@@ -107,24 +109,24 @@ stopifnot(all.equal(c(0.2 - 2 * 0, 0.6 - 2 * 0.4), c(0.2, -0.2)),
 ## {.inverse}
 
 ::: {.notes}
-Deck estimate 80: this slide 1; warm-up 3; difficulties 2; Part 1, 9; Part 2, 9; Part 3, 19; Part 4, 21; Part 5, 4; recap 2, survey 6, closing item 4. Dark = rush or skip.
+Deck estimate 80: this slide 1; warm-up 3; difficulties 2; Part 1, 15; Part 2, 9; Part 3, 17; Part 4, 21; Part 5, 6; lenses 2; closing item 4. Dark = rush or skip.
 
 Questions before the reveal: the four patients; the three policies; who the program helped; harm counted twice.
 
-Cut order: (1) "Unit selection" (falls back to the trial alone; frees 5); (2) "Longtermism" to its last line. Do not cut the survey, the closing item, the difficulties, or Part 4 up to "A utility for each type".
+Cut order: (1) "Unit selection" (falls back to the trial alone; frees 5); (2) "Longtermism" to its last line; (3) the second backstory slide. Do not cut the closing item, the difficulties, or Part 4 up to "A utility for each type".
 
-Pace: 0:06 Part 1; 0:15 Part 2; 0:24 Part 3; 0:43 Part 4; 1:04 Part 5; 1:08 recap; 1:10 survey; 1:16 closing item; 1:20 end.
+Pace: 0:06 Part 1; 0:21 Part 2; 0:30 Part 3; 0:47 Part 4; 1:08 Part 5; 1:14 lenses; 1:16 closing item; 1:20 end.
 :::
 
 ### Week 10
 
-Part 1: Values
+Part 1: Values and pluralism
 
-Part 2: A score is an order
+Part 2: Scores → total ordering
 
-Part 3: Utility, risk and probability
+Part 3: Utility and probability
 
-Part 4: Who is helped
+Part 4: Cui bono? Who benefits?
 
 Part 5: Distributive justice
 
@@ -155,16 +157,55 @@ Utilitarianism: choose the action that does the most good, adding up everyone's 
 
 | A difficulty | In data science | Here |
 |:---|:---|:---|
-| defining utility | choosing the outcome, the metric or the loss | Parts 1 and 2 |
-| trading off between people | adding gains and losses across people | Parts 3 and 5 |
+| defining utility | choosing the outcome, the metric or the loss | values; scores |
+| trading off between people | adding gains and losses across people | probability; justice |
 | judging acts or rules | one decision, or the model that makes them all | your rule, at the end |
-| predicting consequences | effects of actions, not associations | Parts 3 and 4 |
+| predicting consequences | effects of actions, not associations | probability; help and harm |
 
 ::: {.source}
 ms4ds, section 3.2.2.1 (the four difficulties), https://joshualoftus.com/ms4ds/ethical-data-science.html.
 :::
 
-# Part 1: Values
+# Part 1: Values and pluralism
+
+## Backstory: how to choose goals {minutes="2"}
+
+::: {.notes}
+Story: the convenor's.
+:::
+
+![](../../files/carver_scheier_2000_fig4.png){fig-align="center" height="440" fig-alt="A hierarchy of goals. At the top, system concepts such as the ideal self; below, principles such as 'be thoughtful' ('be' goals); then programs such as 'prepare dinner' ('do' goals); then sequences such as 'slice broccoli'; then motor control goals. Lines connect each goal to the higher goals it serves."}
+
+::: {.source}
+Carver and Scheier (2000), "On the Structure of Behavioral Self-Regulation," chapter 3 of Boekaerts, Pintrich and Zeidner (eds), *Handbook of Self-Regulation*, Academic Press, Figure 4, p. 49, reprinted from Carver and Scheier (1998), *On the Self-Regulation of Behavior*, Cambridge University Press.
+:::
+
+## Backstory: how to choose goals {minutes="1"}
+
+::: {.notes}
+Superordinate: "be healthy". Subordinate: what to do on Thursday at 4.
+:::
+
+![](../../files/hochli_2018_fig1.png){fig-align="center" width="84%" fig-alt="Goals at three levels: the ideal self and 'be healthy' as superordinate goals; 'be in good physical shape', 'get enough sleep', 'avoid stress' and 'eat a healthy diet' as intermediate goals; 'exercise once a week', 'do 40 push-ups on Wednesday afternoon' and 'go to yoga Thursday at 4:00 p.m.' as subordinate goals."}
+
+::: {.source}
+Höchli, Brügger and Messner (2018), "How Focusing on Superordinate Goals Motivates Broad, Long-Term Goal Pursuit: A Theoretical Perspective," *Frontiers in Psychology* 9, 1879, https://doi.org/10.3389/fpsyg.2018.01879, Figure 1, adapted from Carver and Scheier. Trexler (2022), "An Evidence-Based Approach to Goal Setting and Behavior Change," *Stronger By Science*, 3 January 2022, https://www.strongerbyscience.com/goal-setting/.
+:::
+
+## Valuing
+
+::: {.notes}
+Rokeach's "instrumental" values are modes of behavior, honesty among them: not the same sense as the next slide's.
+:::
+
+- To value something is to think it worthwhile.
+- Values have a sign: positive or negative, good or bad.
+- Here, values are general: valuing honesty, because it makes communication more informative, not valuing one honest message. If I valued honest communication only when I agreed with it, perhaps I would not truly value honesty.
+- A list to look through: the [Rokeach Value Survey](https://en.wikipedia.org/wiki/Rokeach_Value_Survey), 18 "terminal" and 18 "instrumental" values.
+
+::: {.source}
+"Rokeach Value Survey," *Wikipedia*, https://en.wikipedia.org/wiki/Rokeach_Value_Survey, on Rokeach (1973), *The Nature of Human Values*.
+:::
 
 ## Intrinsic and instrumental value {minutes="1"}
 
@@ -176,6 +217,8 @@ Health is both. Ask for one more example of each from the room if time.
 - **Intrinsic value**: valued for its own sake. Happiness, health, dignity.
 
 One thing can be both: health is wanted for itself and for what it lets a person do.
+
+Maybe instrumental values are active at lower levels of a goal hierarchy, and intrinsic ones higher up.
 
 ## Measured and intended
 
@@ -215,7 +258,7 @@ What are some things that you value? For each, does it seem intrinsic, or possib
 
 ::: {.notes}
 Monist example: a utilitarian with well-being. Regret: benefit wins, need loses; something of a different kind was given up.
-The fairness criteria: the course's own case of values that cannot all be met.
+Separation and sufficiency: the course's own case of values that cannot both be met.
 :::
 
 - **Monism**: one ultimate value, which every other serves. A utilitarian who counts only well-being.
@@ -224,14 +267,24 @@ The fairness criteria: the course's own case of values that cannot all be met.
 Pluralists argue that a correct choice can still leave regret: the last place in a program goes to the patient who will benefit most, and the patient in greatest need is turned away.
 
 ::: {.recall}
-When base rates differ, an informative flag cannot have both equal predictive values and equal error rates in the two groups. Requiring one gives up the other.
+When base rates differ, a predictor with $0 < \text{FPR} < 1$ cannot satisfy both separation (equal error rates) and sufficiency (calibration by group).
 :::
 
 ::: {.source}
 Mason (2023), "Value Pluralism," *The Stanford Encyclopedia of Philosophy*, substantive revision 4 June 2023, https://plato.stanford.edu/entries/value-pluralism/, the introduction and sections 2.2 and 3.1.
 :::
 
-# Part 2: A score is an order
+## Conflict without resolution: acceptance {minutes="1"}
+
+::: {.notes}
+Story: the convenor's.
+:::
+
+- Sometimes we can do better by finding a way to resolve a conflict between competing values.
+- Sometimes pluralism is a valid final answer: both values stand, and the choice still costs something.
+- The risk: pluralism used as an easy answer, an excuse.
+
+# Part 2: Scores → total ordering
 
 ## Four patients {minutes="3"}
 
@@ -265,7 +318,7 @@ lines$intercept <- lines$s3 / (1 - lines$w); lines$slope <- -lines$w / (1 - line
 ggplot(pts, aes(need, benefit)) +
   geom_abline(data = lines, aes(intercept = intercept, slope = slope, linetype = label), color = cgray) +
   geom_point(size = 4, color = navy) +
-  geom_text(aes(label = patient), nudge_y = 0.03, size = 6) +
+  geom_text(aes(label = patient), nudge_y = -0.035, vjust = 1, size = 6) +
   coord_cartesian(xlim = c(0, 1), ylim = c(0, 0.45)) +
   labs(x = "Need", y = "Benefit", linetype = NULL) +
   theme(legend.position = "bottom")
@@ -283,14 +336,14 @@ Converse (a complete, transitive ranking of countably many options has a score):
 **Incommensurable**: no common unit. **Incomparable**: none of better, worse, equally good.
 
 - A score gives each option one number, so it ranks every pair, and transitively: the order is complete.
-- Plural values may rank only some pairs. Need and benefit settle four of the six; if values are incomparable, the other two have no answer waiting to be found.
-- A score answers them anyway, with an exchange rate. The rate comes from whoever set the weights, not from the values, and the single number hides it.
+- Plural values may rank only some pairs. Need and benefit settle four of the six; if values are incomparable, the other two are not determined.
+- A score answers them anyway, with an exchange rate. The rate comes from whoever set the weights, not from the values.
 
 ::: {.source}
 Chang (1997), "Introduction," in Chang (ed.), *Incommensurability, Incomparability, and Practical Reason*, Harvard University Press, 1--34, as Mason (2023), section 4, presents it.
 :::
 
-# Part 3: Utility, risk and probability
+# Part 3: Utility and probability
 
 ## Three policies {minutes="3"}
 
@@ -366,7 +419,7 @@ Briggs (2023), section 2.2. Von Neumann and Morgenstern (1944), *Theory of Games
 ::: {.notes}
 QUESTION: the axioms of probability; and where does the measure come from in each case?
 
-From the room: nonnegative, total one, additive. Casino: symmetry. Trial: the coin. Veil and far future: the two slides after the next.
+From the room: nonnegative, total one, additive. Casino: symmetry. Trial: the coin. Far future: two slides on. Veil: stipulated by the thought experiment (Part 5).
 :::
 
 ::: {.ask}
@@ -388,24 +441,6 @@ Catch-all: how Greaves and MacAskill model unawareness. 2^k game: a concave u ca
 Knight (1921), *Risk, Uncertainty, and Profit*, Houghton Mifflin, part III, chapter VIII, paragraph 1, https://www.econlib.org/library/Knight/knRUP.html. Ellsberg (1961), "Risk, Ambiguity, and the Savage Axioms," *The Quarterly Journal of Economics* 75(4), 643--669, https://doi.org/10.2307/1884324, as Briggs (2023), section 3.2, presents it. Catch-all: Greaves and MacAskill (2021), section 7.2.
 :::
 
-## Behind the veil
-
-::: {.notes}
-Amounts as utilities: average picks T. Square-root utility: M, as the priority rule did. Maximin picks E.
-Harsanyi's probabilities are stipulated by the thought experiment: no data could ground them.
-:::
-
-Choose a policy without knowing which person you will be.
-
-- **Harsanyi**: an equal chance of being anyone; maximize average utility. Here T, or M with square-root utility.
-- **Rawls**: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept.
-
-They disagree about the probabilities, and about whether a gain above an acceptable minimum is worth risking an outcome nobody could accept.
-
-::: {.source}
-Freeman (2023), "Original Position," *The Stanford Encyclopedia of Philosophy*, substantive revision 24 October 2023, https://plato.stanford.edu/entries/original-position/, section 6.2. Harsanyi (1975), "Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls's Theory," *American Political Science Review* 69(2), 594--606, https://doi.org/10.2307/1959090. Rawls (1971), *A Theory of Justice*, Harvard University Press. Harsanyi and Rawls as Freeman presents them.
-:::
-
 ## Longtermism
 
 ::: {.notes}
@@ -415,7 +450,7 @@ One example of a general point, not singled out as a weak argument.
 
 Expected future beings: main estimate $10^{24}$, restricted estimate $10^{14}$. On the restricted estimate, cutting extinction risk by $10^{-8}$ is worth $10^{14} \times 10^{-8} = 10^6$ lives. On the main estimate, \$1 billion on AI safety, cutting existential risk by at least $10^{-5}$, is worth a trillion lives per \$100.
 
-What is $\Omega$, and what is in "everything else"? What grounds $10^{-5}$? The authors reply on cluelessness, imprecise probabilities and fanaticism; a Bayesian replies that declining to state a probability does not avoid a choice.
+What is $\Omega$, and what is in "everything else"? What grounds $10^{-5}$? The authors reply on cluelessness, imprecise probabilities and fanaticism.
 
 Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable.
 
@@ -423,9 +458,9 @@ Every application of expected utility rests on a probability model, often under-
 Greaves and MacAskill (2021), "The Case for Strong Longtermism," GPI Working Paper No. 5-2021, Global Priorities Institute, University of Oxford, sections 2, 3, 4.2, 4.3, 7 and 8, https://globalprioritiesinstitute.org/wp-content/uploads/The-Case-for-Strong-Longtermism-GPI-Working-Paper-June-2021-2-2.pdf.
 :::
 
-# Part 4: Who is helped
+# Part 4: Cui bono? Who benefits?
 
-## A trial {minutes="3"}
+## Thought experiment {minutes="3"}
 
 ::: {.notes}
 QUESTION: what share did the program help? Could it have harmed anyone?
@@ -461,7 +496,7 @@ Both worlds give 40% without and 60% with.
 Adding up over people: if gains add up, treating all $n$ changes the expected total by $n \times \text{ATE}$. The ATE is the same in both worlds; who gains and who loses is not.
 :::
 
-## Bounds {minutes="3"}
+## Bounds {minutes="2"}
 
 ::: {.notes}
 Derivation: Y(0) = 1 is well-either-way or hurt; Y(1) = 1 is well-either-way or helped. Subtract. The well-either-way share can be anything from 0 to 0.4.
@@ -470,7 +505,10 @@ Derivation: Y(0) = 1 is well-either-way or hurt; Y(1) = 1 is well-either-way or 
 $Y(0)$, $Y(1)$: a patient's outcome without and with the program, 1 if they do well. With $p_0 = P(Y(0) = 1)$ and $p_1 = P(Y(1) = 1)$:
 
 $$
-p_0 = P(\text{well either way}) + P(\text{hurt}), \qquad p_1 = P(\text{well either way}) + P(\text{helped})
+\begin{aligned}
+p_0 &= P(\text{well either way}) + P(\text{hurt}) \\
+p_1 &= P(\text{well either way}) + P(\text{helped})
+\end{aligned}
 $$
 
 . . .
@@ -481,7 +519,20 @@ $$
 0.2 \le P(\text{helped}) \le 0.6, \qquad 0 \le P(\text{hurt}) \le 0.4 .
 $$
 
-A larger trial estimates $p_0$ and $p_1$ more precisely; the bounds stay as wide.
+## What narrows the bounds {minutes="1"}
+
+::: {.notes}
+Helped: A = {Y(1) = 1}, B = {Y(0) = 0}. Observational data: "Unit selection", three slides on.
+:::
+
+- These are the **Fréchet bounds**: from $P(A)$ and $P(B)$ alone, $\max\{0, P(A) + P(B) - 1\} \le P(A, B) \le \min\{P(A), P(B)\}$.
+- A larger trial estimates $p_0$ and $p_1$ more precisely; the bounds stay as wide.
+- **Monotonicity**, nobody hurt, gives $P(\text{helped}) = p_1 - p_0$.
+- A covariate narrows them, bounding each group separately; so do observational data from the same population.
+
+::: {.source}
+Mueller and Pearl (2019), "Fréchet Inequalities: Visualization, Applications, and History," *Causal Analysis in Theory and Practice*, 5 November 2019, https://causality.cs.ucla.edu/blog/?p=2059. Monotonicity: Tian and Pearl (2000), section 3.4, Theorem 3.
+:::
 
 ## Counting harm twice {minutes="2"}
 
@@ -500,6 +551,7 @@ Suppose harming a patient counts twice as much as failing to help one. Is giving
 ::: {.notes}
 Harm twice first: 0.2 in world 1, -0.2 in world 2. Then the general formula.
 Bracket zero: Li and Pearl's gain equality. Nobody hurt, or a margin of 0 or 1, also settles it.
+Why twice: weight harm by L and W = 0.2 - (L - 1) P(hurt); its sign is open for any L above 1.5.
 :::
 
 Counting harm twice, the average gain from treating everyone is $P(\text{helped}) - 2 P(\text{hurt}) = 0.2 - P(\text{hurt})$: $0.2$ in world 1, $-0.2$ in world 2. Same trial.
@@ -557,6 +609,24 @@ A chatbot feature raises the share of users who finish a task from 40% to 60% in
 
 # Part 5: Distributive justice
 
+## Behind the veil
+
+::: {.notes}
+Amounts as utilities: average picks T. Square-root utility: M, as the priority rule did. Maximin picks E.
+Harsanyi's probabilities are stipulated by the thought experiment: no data could ground them.
+:::
+
+Choose a policy without knowing which person you will be.
+
+- **Harsanyi**: an equal chance of being anyone; maximize average utility. Here T, or M with square-root utility.
+- **Rawls**: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept.
+
+They disagree about the probabilities, and about whether a gain above an acceptable minimum is worth risking an outcome nobody could accept.
+
+::: {.source}
+Freeman (2023), "Original Position," *The Stanford Encyclopedia of Philosophy*, substantive revision 24 October 2023, https://plato.stanford.edu/entries/original-position/, section 6.2. Harsanyi (1975), "Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls's Theory," *American Political Science Review* 69(2), 594--606, https://doi.org/10.2307/1959090. Rawls (1971), *A Theory of Justice*, Harvard University Press. Harsanyi and Rawls as Freeman presents them.
+:::
+
 ## Principles of distribution {minutes="3"}
 
 ::: {.notes}
@@ -572,26 +642,24 @@ Luck egalitarianism recalled from causal fairness. Merit and desert: backward ag
 Lamont and Favor (2017), "Distributive Justice," *The Stanford Encyclopedia of Philosophy*, sections 3 to 6, https://plato.stanford.edu/entries/justice-distributive/. Bidadanure and Axelsen (2025), "Egalitarianism," *The Stanford Encyclopedia of Philosophy*, sections 6.1 and 6.2, https://plato.stanford.edu/entries/egalitarianism/. Sen (2000), "Merit and Justice," chapter 1 of Arrow, Bowles and Durlauf (eds), *Meritocracy and Economic Inequality*, Princeton University Press.
 :::
 
-## The course as value conflicts
+## The course as value conflicts {minutes="2"}
 
 ::: {.notes}
-One line per lens. Ask which conflict they would add.
+QUESTION: different values, different choices, lens by lens?
+
+Hands, a few lenses. Let them supply the examples.
 :::
 
-- **Goal selection.** What are we optimizing or predicting? Cost and need; engagement and a service worth the user's time; a score and capability.
-- **Data selection.** Who is in the data? The trial's patients and the patients a rule is applied to, the same population or not.
-- **Honest reporting.** Which comparison gets reported? Novelty and truth.
-- **Justice.** Who bears the error? Accuracy and equal error rates; the hurt, who a trial alone does not count.
-- **Ownership.** You have to choose, so choose, and defend it. The weights, the welfare rule, the utility for harm.
-- **Leverage.** What can be changed, and how? Ranking by risk or by benefit.
-
-## Course survey {minutes="6"}
-
-::: {.notes}
-Link or QR code to be added by the convenor.
+::: {.ask}
+For each lens, can differing values lead to different choices? Give an example.
 :::
 
-Please take a few minutes now to fill in the course survey.
+- **Goal selection.** What are we optimizing or predicting?
+- **Data selection.** Who is in the data?
+- **Honest reporting.** Which comparison gets reported?
+- **Justice.** Who bears the error?
+- **Ownership.** You have to choose, so choose, and defend it.
+- **Leverage.** What can be changed, and how?
 
 ## Your rule {minutes="4"}
 
