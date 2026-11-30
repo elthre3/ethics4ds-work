@@ -160,6 +160,51 @@ Joshua Loftus
 <p>What did your rule rank people on? What did it leave out that someone else would have counted?</p>
 </div>
 </section>
+<section id="utilitarianisms-difficulties" class="slide level2">
+<h2>Utilitarianism’s difficulties</h2>
+<div class="recall">
+<p>Utilitarianism: choose the action that does the most good, adding up everyone’s good. Whose good, measured how, added up over who?</p>
+</div>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">A difficulty</th>
+<th style="text-align: left;">In data science</th>
+<th style="text-align: left;">Here</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">defining utility</td>
+<td style="text-align: left;">choosing the outcome, the metric or the loss</td>
+<td style="text-align: left;">Parts 1 and 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">trading off between people</td>
+<td style="text-align: left;">adding gains and losses across people</td>
+<td style="text-align: left;">Parts 3 and 5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">judging acts or rules</td>
+<td style="text-align: left;">one decision, or the model that makes them all</td>
+<td style="text-align: left;">your rule, at the end</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">predicting consequences</td>
+<td style="text-align: left;">effects of actions, not associations</td>
+<td style="text-align: left;">Parts 3 and 4</td>
+</tr>
+</tbody>
+</table>
+<div class="source">
+<p>ms4ds, section 3.2.2.1 (the four difficulties), https://joshualoftus.com/ms4ds/ethical-data-science.html.</p>
+</div>
+</section>
 <section>
 <section id="part-1-values" class="title-slide slide level1 center">
 <h1>Part 1: Values</h1>
@@ -173,13 +218,14 @@ Joshua Loftus
 </ul>
 <p>One thing can be both: health is wanted for itself and for what it lets a person do.</p>
 </section>
-<section id="the-courses-own-pairs" class="slide level2">
-<h2>The course’s own pairs</h2>
+<section id="measured-and-intended" class="slide level2">
+<h2>Measured and intended</h2>
+<p>Recall: <span class="math inline">\(Y\)</span> is the outcome we measure, <span class="math inline">\(Y^\star\)</span> the outcome we intend.</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th style="text-align: left;">Measured</th>
-<th style="text-align: left;">Valued as a sign of</th>
+<th style="text-align: left;"><span class="math inline">\(Y\)</span>, measured</th>
+<th style="text-align: left;"><span class="math inline">\(Y^\star\)</span>, intended</th>
 </tr>
 </thead>
 <tbody>
@@ -197,19 +243,19 @@ Joshua Loftus
 </tr>
 <tr class="even">
 <td style="text-align: left;">Engagement</td>
-<td style="text-align: left;">A user who finds the service worth their time</td>
+<td style="text-align: left;">A service worth the user’s time</td>
 </tr>
 </tbody>
 </table>
-<p>When an instrumental value is pursued as if it were the end, it can come apart from what it was for. Goodhart’s law is one form of this.</p>
+<p>Instrumental and intrinsic often line up with measured and intended, but they are different distinctions: a value can be more abstract than any variable. Capability is intended, yet valued for what it lets people do; dignity is valued for itself and has no variable.</p>
 <div class="source">
 <p>Cost and need: Obermeyer, Powers, Vogeli and Mullainathan (2019), “Dissecting racial bias in an algorithm used to manage the health of populations,” <em>Science</em> 366(6464), 447–453, https://doi.org/10.1126/science.aax2342.</p>
 </div>
 </section>
-<section id="for-itself-or-for-what-it-brings" class="slide level2" data-minutes="2">
-<h2>For itself, or for what it brings?</h2>
+<section id="what-do-you-value" class="slide level2" data-minutes="2">
+<h2>What do you value?</h2>
 <div class="ask">
-<p>Accuracy, health, money, fairness, engagement, privacy, truth. Which are valued for themselves, and which for what they bring? Where do you and your neighbor disagree?</p>
+<p>What are some things that you value? For each, does it seem intrinsic, or possibly instrumental?</p>
 </div>
 </section>
 <section id="one-value-or-many" class="slide level2" data-minutes="3">
@@ -218,12 +264,12 @@ Joshua Loftus
 <li><strong>Monism</strong>: one ultimate value, which every other serves. A utilitarian who counts only well-being.</li>
 <li><strong>Pluralism</strong>: several values, none reducible to another or to a single higher value.</li>
 </ul>
-<p>Pluralists argue that a correct choice can still leave regret: the last bed goes to the patient who will benefit most, and the patient who waited longest is turned away.</p>
-<div class="fragment">
-<p><strong>Incommensurable</strong>: no common unit. <strong>Incomparable</strong>: none of better, worse, equally good. The first does not imply the second.</p>
-<div class="source">
-<p>Mason (2023), “Value Pluralism,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 4 June 2023, https://plato.stanford.edu/entries/value-pluralism/, the introduction and sections 2.2, 3.1 and 4. Chang (1997), “Introduction,” in Chang (ed.), <em>Incommensurability, Incomparability, and Practical Reason</em>, Harvard University Press, 1–34, as Mason, section 4, presents it.</p>
+<p>Pluralists argue that a correct choice can still leave regret: the last place in a program goes to the patient who will benefit most, and the patient in greatest need is turned away.</p>
+<div class="recall">
+<p>When base rates differ, an informative flag cannot have both equal predictive values and equal error rates in the two groups. Requiring one gives up the other.</p>
 </div>
+<div class="source">
+<p>Mason (2023), “Value Pluralism,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 4 June 2023, https://plato.stanford.edu/entries/value-pluralism/, the introduction and sections 2.2 and 3.1.</p>
 </div>
 </section></section>
 <section>
@@ -280,6 +326,18 @@ Joshua Loftus
 </div>
 </div>
 <p>Dominance orders four of the six pairs. A score <span class="math inline">\(w \cdot \text{need} + (1 - w) \cdot \text{benefit}\)</span> orders the other two, and <span class="math inline">\(w\)</span> decides how: a point above the line through patient 3 ranks above patient 3. One unit of need is worth <span class="math inline">\(w / (1 - w)\)</span> units of benefit.</p>
+</section>
+<section id="scores-and-plural-values" class="slide level2">
+<h2>Scores and plural values</h2>
+<p><strong>Incommensurable</strong>: no common unit. <strong>Incomparable</strong>: none of better, worse, equally good.</p>
+<ul>
+<li>A score gives each option one number, so it ranks every pair, and transitively: the order is complete.</li>
+<li>Plural values may rank only some pairs. Need and benefit settle four of the six; if values are incomparable, the other two have no answer waiting to be found.</li>
+<li>A score answers them anyway, with an exchange rate. The rate comes from whoever set the weights, not from the values, and the single number hides it.</li>
+</ul>
+<div class="source">
+<p>Chang (1997), “Introduction,” in Chang (ed.), <em>Incommensurability, Incomparability, and Practical Reason</em>, Harvard University Press, 1–34, as Mason (2023), section 4, presents it.</p>
+</div>
 </section></section>
 <section>
 <section id="part-3-utility-risk-and-probability" class="title-slide slide level1 center">
@@ -323,7 +381,7 @@ Joshua Loftus
 <p>Which policy is best? What did you have to assume to say so?</p>
 </div>
 </section>
-<section id="three-answers" class="slide level2" data-minutes="3">
+<section id="three-answers" class="slide level2">
 <h2>Three answers</h2>
 <table class="caption-top">
 <thead>
@@ -367,10 +425,18 @@ Joshua Loftus
 <p><span class="math display">\[
 E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \omega)\big)
 \]</span></p>
-<p>It needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span>, and a utility <span class="math inline">\(u\)</span> whose differences mean something.</p>
-<p>In von Neumann and Morgenstern’s theory the scale of <span class="math inline">\(u\)</span> is built from choices among lotteries whose probabilities are given, and it is unique up to <span class="math inline">\(a u + c\)</span>, <span class="math inline">\(a &gt; 0\)</span>. A ranking of sure outcomes gives only an order.</p>
+<p>It needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span>, and a utility <span class="math inline">\(u\)</span> whose differences mean something. A ranking of sure outcomes gives only an order.</p>
 <div class="source">
-<p>Briggs (2023), “Normative Theories of Rational Choice: Expected Utility,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 2.2. Von Neumann and Morgenstern (1944), <em>Theory of Games and Economic Behavior</em>, Princeton University Press, as Briggs presents it.</p>
+<p>Briggs (2023), “Normative Theories of Rational Choice: Expected Utility,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 1.1.</p>
+</div>
+</section>
+<section id="utility-from-lotteries" class="slide level2" data-minutes="3">
+<h2>Utility from lotteries</h2>
+<p>Von Neumann and Morgenstern, a mathematician and an economist, showed that if choices among lotteries satisfy certain axioms, there is a utility <span class="math inline">\(u\)</span> that ranks lotteries by expected utility, unique up to <span class="math inline">\(a u + c\)</span>, <span class="math inline">\(a &gt; 0\)</span>.</p>
+<p>So fix <span class="math inline">\(u(\text{£0}) = 0\)</span> and <span class="math inline">\(u(\text{£100}) = 1\)</span>, and choose between £50 for sure and £100 with probability <span class="math inline">\(p\)</span>, nothing otherwise. Where you cannot choose, <span class="math inline">\(u(\text{£50}) = p \cdot 1 + (1 - p) \cdot 0 = p\)</span>.</p>
+<p>The utility scale is made of probabilities. Each person’s <span class="math inline">\(u\)</span> has its own <span class="math inline">\(a\)</span> and <span class="math inline">\(c\)</span>, so adding utilities across people needs a choice of scales.</p>
+<div class="source">
+<p>Briggs (2023), section 2.2. Von Neumann and Morgenstern (1944), <em>Theory of Games and Economic Behavior</em>, Princeton University Press, as Briggs presents it.</p>
 </div>
 </section>
 <section id="where-does-p-come-from" class="slide level2" data-minutes="2">
@@ -384,25 +450,25 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 <ol type="1">
 <li><strong>States underspecified.</strong> The outcomes cannot all be listed. A catch-all “everything else” completes <span class="math inline">\(\Omega\)</span>, but needs a probability and a utility that nothing grounds.</li>
 <li><strong>No grounded measure.</strong> Ellsberg’s urn: 30 red, 60 white or yellow in unknown proportion. Preferring red to white, and white-or-yellow to red-or-yellow, fits no single <span class="math inline">\(P\)</span>.</li>
-<li><strong>No finite expectation.</strong> Pay <span class="math inline">\(2^k\)</span> with probability <span class="math inline">\(2^{-k}\)</span>: the expected payoff is <span class="math inline">\(1 + 1 + \cdots\)</span>. With <span class="math inline">\(u = \log_2\)</span> the expected utility is 2; prizes of <span class="math inline">\(2^{2^k}\)</span> make it infinite again.</li>
+<li><strong>No finite expectation.</strong> Pay <span class="math inline">\(2^k\)</span> with probability <span class="math inline">\(2^{-k}\)</span>: the expected payoff is <span class="math inline">\(1 + 1 + \cdots\)</span>.</li>
 </ol>
 <div class="source">
 <p>Knight (1921), <em>Risk, Uncertainty, and Profit</em>, Houghton Mifflin, part III, chapter VIII, paragraph 1, https://www.econlib.org/library/Knight/knRUP.html. Ellsberg (1961), “Risk, Ambiguity, and the Savage Axioms,” <em>The Quarterly Journal of Economics</em> 75(4), 643–669, https://doi.org/10.2307/1884324, as Briggs (2023), section 3.2, presents it. Catch-all: Greaves and MacAskill (2021), section 7.2.</p>
 </div>
 </section>
-<section id="behind-the-veil" class="slide level2" data-minutes="3">
+<section id="behind-the-veil" class="slide level2">
 <h2>Behind the veil</h2>
 <p>Choose a policy without knowing which person you will be.</p>
 <ul>
-<li><strong>Harsanyi</strong>: an equal chance of being anyone; maximize average utility. Here T if the amounts are utilities, M if utility is their square root.</li>
-<li><strong>Rawls</strong>: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept. He later called the last two crucial.</li>
+<li><strong>Harsanyi</strong>: an equal chance of being anyone; maximize average utility. Here T, or M with square-root utility.</li>
+<li><strong>Rawls</strong>: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept.</li>
 </ul>
 <p>They disagree about the probabilities, and about whether a gain above an acceptable minimum is worth risking an outcome nobody could accept.</p>
 <div class="source">
 <p>Freeman (2023), “Original Position,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 24 October 2023, https://plato.stanford.edu/entries/original-position/, section 6.2. Harsanyi (1975), “Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls’s Theory,” <em>American Political Science Review</em> 69(2), 594–606, https://doi.org/10.2307/1959090. Rawls (1971), <em>A Theory of Justice</em>, Harvard University Press. Harsanyi and Rawls as Freeman presents them.</p>
 </div>
 </section>
-<section id="longtermism" class="slide level2" data-minutes="3">
+<section id="longtermism" class="slide level2">
 <h2>Longtermism</h2>
 <p>Expected future beings: main estimate <span class="math inline">\(10^{24}\)</span>, restricted estimate <span class="math inline">\(10^{14}\)</span>. On the restricted estimate, cutting extinction risk by <span class="math inline">\(10^{-8}\)</span> is worth <span class="math inline">\(10^{14} \times 10^{-8} = 10^6\)</span> lives. On the main estimate, $1 billion on AI safety, cutting existential risk by at least <span class="math inline">\(10^{-5}\)</span>, is worth a trillion lives per $100.</p>
 <p>What is <span class="math inline">\(\Omega\)</span>, and what is in “everything else”? What grounds <span class="math inline">\(10^{-5}\)</span>? The authors reply on cluelessness, imprecise probabilities and fanaticism; a Bayesian replies that declining to state a probability does not avoid a choice.</p>
@@ -471,6 +537,9 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 </tbody>
 </table>
 <p>Both worlds give 40% without and 60% with.</p>
+<div class="recall">
+<p>Adding up over people: if gains add up, treating all <span class="math inline">\(n\)</span> changes the expected total by <span class="math inline">\(n \times \text{ATE}\)</span>. The ATE is the same in both worlds; who gains and who loses is not.</p>
+</div>
 </section>
 <section id="bounds" class="slide level2" data-minutes="3">
 <h2>Bounds</h2>
@@ -500,7 +569,7 @@ p_0 = P(\text{well either way}) + P(\text{hurt}), \qquad p_1 = P(\text{well eith
 <p><span class="math display">\[
 W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt}) \, (u_h + u_d - u_a - u_n).
 \]</span></p>
-<p>With no further assumption, and <span class="math inline">\(p_0\)</span>, <span class="math inline">\(p_1\)</span> strictly between 0 and 1, the trial settles <span class="math inline">\(W\)</span> only when the bracket is zero.</p>
+<p>With no further assumption, the trial settles <span class="math inline">\(W\)</span> only when the bracket is zero.</p>
 <p>Average utility under a “do no harm” utility is not identified from a trial.</p>
 <div class="source">
 <p>Li and Pearl (2019), “Unit Selection Based on Counterfactual Logic,” <em>Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence</em>, 1793–1799, https://doi.org/10.24963/ijcai.2019/248. Ben-Michael, Imai and Jiang (2024), “Policy Learning with Asymmetric Counterfactual Utilities,” <em>Journal of the American Statistical Association</em> 119(548), 3045–3058, https://doi.org/10.1080/01621459.2023.2300507.</p>
@@ -518,14 +587,6 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 <div class="source">
 <p>Tian and Pearl (2000), “Probabilities of Causation: Bounds and Identification,” <em>Proceedings of the Sixteenth Conference on Uncertainty in Artificial Intelligence (UAI 2000)</em>, 589–598, https://arxiv.org/abs/1301.3898, section 3.2.3, equation (16), applied to the hurt. Li and Pearl (2019) derive bounds of this kind for choosing who to treat.</p>
 </div>
-</section>
-<section id="narrowing-the-bounds" class="slide level2 inverse" data-minutes="3">
-<h2>Narrowing the bounds</h2>
-<p>Back to the trial alone, without the observational study.</p>
-<ul>
-<li><strong>An assumption</strong>: nobody is hurt. Then <span class="math inline">\(P(\text{helped}) = 0.2\)</span> exactly, and <span class="math inline">\(W\)</span> is settled.</li>
-<li><strong>A covariate</strong>: suppose instead the trial reports two equal groups, one going from 10% to 90%, the other from 70% to 30%. Overall still 40% to 60%. In the second group at least 40% are hurt, so at least 20% overall, and counting harm twice <span class="math inline">\(W \le 0\)</span>.</li>
-</ul>
 </section>
 <section id="risk-or-benefit" class="slide level2" data-minutes="2">
 <h2>Risk or benefit</h2>
@@ -552,7 +613,7 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 <p>Lamont and Favor (2017), “Distributive Justice,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 3 to 6, https://plato.stanford.edu/entries/justice-distributive/. Bidadanure and Axelsen (2025), “Egalitarianism,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 6.1 and 6.2, https://plato.stanford.edu/entries/egalitarianism/. Sen (2000), “Merit and Justice,” chapter 1 of Arrow, Bowles and Durlauf (eds), <em>Meritocracy and Economic Inequality</em>, Princeton University Press.</p>
 </div>
 </section>
-<section id="the-course-as-value-conflicts" class="slide level2" data-minutes="3">
+<section id="the-course-as-value-conflicts" class="slide level2">
 <h2>The course as value conflicts</h2>
 <ul>
 <li><strong>Goal selection.</strong> What are we optimizing or predicting? Cost and need; engagement and a service worth the user’s time; a score and capability.</li>

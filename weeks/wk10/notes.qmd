@@ -29,6 +29,10 @@ can still get full marks.
 
 ## Summary
 
+Utilitarianism meets four difficulties in data science: defining utility,
+trading off between people, judging acts or rules, and predicting
+consequences. These notes take up the first, the second and the last.
+
 Many of the course's problems have the same shape: something valued for
 what it brings about, such as cost, reward, engagement or a benchmark
 score, was optimized as if it were the end. Value pluralism holds that
@@ -88,6 +92,22 @@ on and who you think it ranked wrongly. Every such rule ranks people on
 something. The questions this week are what that something is valued for,
 and what the ranking had to assume to put everyone in one order.
 
+## Utilitarianism's difficulties
+
+Utilitarianism chooses the action that does the most good, adding up
+everyone's good, and data science is often framed in its terms: whose
+good, measured how, added up over who? ms4ds (section 3.2.2.1) lists four
+difficulties, each with a form in data science.
+
+| A difficulty | In data science | In these notes |
+|:---|:---|:---|
+| defining utility | choosing the outcome, the metric or the loss | values; a score is an order |
+| trading off between people | adding gains and losses across people | three policies; the veil; distributive justice |
+| judging acts or rules | one decision, or the model that makes them all | a rule for who gets a program |
+| predicting consequences | effects of actions, not associations | missing probabilities; who is helped |
+
+A rule that ranks people for something scarce meets all four.
+
 ## Values
 
 ### Intrinsic and instrumental value
@@ -98,18 +118,28 @@ is the usual example of the first, happiness, health and dignity of the
 second. One thing can be both: health is wanted for itself and for what
 it lets a person do.
 
-The course has met the gap between the two many times. A hospital's risk
-score predicted health-care cost and was used to find patients with the
-greatest need (Obermeyer et al., 2019): cost was valued as a sign of
-need. A reinforcement learner maximizes a reward that someone wrote
-down in place of a utility. A benchmark score is valued as a sign of
-capability, engagement as a sign that users find a service worth their
-time. Goodhart's law describes what happens when the instrumental value
-is optimized as if it were the end: it can come apart from what it was
-for.
+### Measured and intended
 
-People disagree about which values are intrinsic, and the disagreement
-changes what counts as a loss. If privacy is valued only as protection
+Earlier in the course, $Y$ was the outcome we measure and $Y^\star$ the
+outcome we intend, the one we would use if we could. A hospital's risk
+score predicted health-care cost, $Y$, and was used to find the patients
+with the greatest need, $Y^\star$ (Obermeyer et al., 2019). A
+reinforcement learner maximizes a reward that someone wrote down in place
+of a utility. A benchmark score stands in for capability, engagement for
+a service worth the user's time. Goodhart's law describes what happens
+when $Y$ is optimized as if it were the end: it can come apart from what
+it was for.
+
+Instrumental and intrinsic often line up with measured and intended:
+health-care cost is valued only as a sign of need. They are still
+different distinctions. $Y$ and $Y^\star$ are variables, and a value can
+be more abstract than any variable. Capability is the outcome a benchmark
+intends, and it is still valued for what it lets people do; dignity is
+valued for itself, and may have no variable at all.
+
+What do you value, and does each thing seem intrinsic, or possibly
+instrumental? People disagree about which values are intrinsic, and the
+disagreement changes what counts as a loss. If privacy is valued only as protection
 against what others could do with information, a breach that harms nobody
 costs nothing; if it is valued for itself, the breach is a loss whatever
 follows.
@@ -122,13 +152,19 @@ several, none reducible to another or to a single higher value (Mason,
 2023). A utilitarian who counts only well-being is the clearest monist.
 
 One argument for pluralism that Mason sets out is regret that remains
-after a correct choice. A hospital gives its last bed to the patient who
-will benefit most and turns away a patient who has waited longest. If
+after a correct choice. A program gives its last place to the patient
+who will benefit most and turns away the patient in greatest need. If
 that was right, a monist can say that the loss was a smaller amount of
 the one good; many people feel instead that something of a different
 kind was given up. Monists reply that the regret can be explained in
 other ways, for instance by who bears the loss (Mason, 2023,
 section 3.1).
+
+The course has met values that cannot all be met. When base rates differ
+between two groups, an informative flag cannot have both equal predictive
+values and equal error rates in the two groups, and requiring one
+criterion gives up the other. On the pluralist's account, giving one up
+can be the right choice and still a loss.
 
 Pluralism raises the question of how to choose when values conflict.
 Chang (1997), as Mason (2023, section 4) reports, separates two claims
@@ -209,6 +245,16 @@ which $x$'s lacks, so $u(y) > u(x)$. On a finite or countable set,
 **$\succsim$ has a utility representation if and only if it is complete
 and transitive.**
 
+### Scores and plural values
+
+A score makes the order complete; plural values need not. Need and
+benefit, taken together, settle four of the six pairs of patients. If the
+two values are incomparable in Chang's sense, the other two pairs have no
+answer waiting to be found. A score answers them anyway, with an
+exchange rate that comes from whoever set the weights, not from the
+values, and the single number hides it. So a score of plural values
+always contains a choice that no measurement made.
+
 ## Utility, risk and probability
 
 ::: {.callout-note .ask icon=false title="Before reading on, try this"}
@@ -246,13 +292,19 @@ This needs a sample space $\Omega$, a probability measure $P$ on it, and a
 utility $u$ on a scale where differences mean something, since the
 formula adds utilities weighted by probabilities.
 
-In von Neumann and Morgenstern's theory, as Briggs (2023, section 2.2)
-presents it, a person ranks lotteries whose probabilities are given; if
-the ranking satisfies the theory's axioms there is a $u$ such that
-lotteries are ranked by expected utility, unique up to $a u + c$ with
-$a > 0$. The scale is defined by the probabilities: an outcome $B$ is
-halfway in utility between $A$ and $C$ when the person is indifferent
-between $B$ for sure and an even chance of $A$ or $C$. Probability is
+### Utility from lotteries
+
+John von Neumann, a mathematician, and Oskar Morgenstern, an economist,
+gave a theory in which utility is built from choices among gambles. As
+Briggs (2023, section 2.2) presents it, a person ranks lotteries whose
+probabilities are given; if the ranking satisfies the theory's axioms
+there is a $u$ such that lotteries are ranked by expected utility,
+unique up to $a u + c$ with $a > 0$. The scale is then made of
+probabilities. Fix $u(\text{£0}) = 0$ and $u(\text{£100}) = 1$, and find
+the probability $p$ at which you cannot choose between £50 for sure and
+£100 with probability $p$, nothing otherwise. Expected utility gives
+$u(\text{£50}) = p \cdot 1 + (1 - p) \cdot 0 = p$. A $p$ above one half
+means diminishing returns, like the square roots above. Probability is
 used twice, to weight the states and to define the scale.
 
 The uniqueness clause also says what adding utility across people
@@ -323,8 +375,7 @@ E, under three conditions: the parties have no basis, or only a very
 insecure one, for estimating such probabilities; the option maximin
 picks guarantees a minimum they can accept, so that what could be gained
 above it matters little to them; and the other options risk outcomes
-they could not accept. He later called the second and third conditions
-the crucial ones. So Rawls and Harsanyi disagree about the
+they could not accept. So Rawls and Harsanyi disagree about the
 probabilities, and about whether a gain above an acceptable minimum is
 worth the risk of an outcome nobody could accept.
 
@@ -381,6 +432,12 @@ the program ($1$ for well). Each patient is one of four types:
 Both worlds give $p_0 = P(Y(0) = 1) = 0.4$ and $p_1 = P(Y(1) = 1) = 0.6$,
 and a randomized trial estimates only these two numbers. It never sees a
 patient both with and without the program.
+
+Earlier in the course, treating all $n$ people rather than none changed
+the expected total by $n \times \text{ATE}$, if gains add up and nobody's
+outcome depends on anyone else's treatment; the question left open was
+what a policy would need besides the ATE. The two worlds have the same
+ATE, 0.2, and differ in who gains and who loses.
 
 ### Bounds
 
@@ -619,6 +676,8 @@ model and the utility of harm, and could anyone they affect check them?
   *The Stanford Encyclopedia of Philosophy*, first published 20 June
   2006, substantive revision 4 June 2023: the introduction and sections
   2.2, 3.1 and 4.
+- ms4ds, [chapter 3](https://joshualoftus.com/ms4ds/ethical-data-science.html):
+  section 3.2.2.1 (the four difficulties).
 - Obermeyer, Powers, Vogeli and Mullainathan,
   [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342),
   *Science* 366(6464), 2019, 447--453.

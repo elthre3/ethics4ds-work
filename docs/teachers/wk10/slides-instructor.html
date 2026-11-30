@@ -1005,10 +1005,10 @@ Joshua Loftus
 <h2></h2>
 <aside class="notes">
 <p><code>[--------------------]</code> 0%  0 of 80 min</p>
-<p>Deck estimate 80: this slide 1; warm-up 3; Part 1, 9; Part 2, 7; Part 3, 19; Part 4, 24; Part 5, 4; recap 3, survey 6, closing item 4. Dark = rush or skip.</p>
+<p>Deck estimate 80: this slide 1; warm-up 3; difficulties 2; Part 1, 9; Part 2, 9; Part 3, 19; Part 4, 21; Part 5, 4; recap 2, survey 6, closing item 4. Dark = rush or skip.</p>
 <p>Questions before the reveal: the four patients; the three policies; who the program helped; harm counted twice.</p>
-<p>Cut order: (1) “Unit selection” (falls back to the trial alone; frees 5); (2) “Narrowing the bounds”; (3) “Longtermism” to its first line. Do not cut the survey, the closing item, or Part 4 up to “A utility for each type”.</p>
-<p>Pace: 0:04 Part 1; 0:13 Part 2; 0:20 Part 3; 0:39 Part 4; 1:03 Part 5; 1:07 recap; 1:10 survey; 1:16 closing item; 1:20 end.</p>
+<p>Cut order: (1) “Unit selection” (falls back to the trial alone; frees 5); (2) “Longtermism” to its last line. Do not cut the survey, the closing item, the difficulties, or Part 4 up to “A utility for each type”.</p>
+<p>Pace: 0:06 Part 1; 0:15 Part 2; 0:24 Part 3; 0:43 Part 4; 1:04 Part 5; 1:08 recap; 1:10 survey; 1:16 closing item; 1:20 end.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1049,11 +1049,70 @@ display:block!important;
 <p>What did your rule rank people on? What did it leave out that someone else would have counted?</p>
 </div>
 </section>
+<section id="utilitarianisms-difficulties" class="slide level2">
+<h2>Utilitarianism’s difficulties</h2>
+<aside class="notes">
+<p><code>[#-------------------]</code> 5%  4 of 80 min</p>
+<p>Recall the table from consequentialism and causation. A rule that ranks people meets all four. “Judging acts or rules” comes back in the closing item.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+<div class="recall">
+<p>Utilitarianism: choose the action that does the most good, adding up everyone’s good. Whose good, measured how, added up over who?</p>
+</div>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">A difficulty</th>
+<th style="text-align: left;">In data science</th>
+<th style="text-align: left;">Here</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">defining utility</td>
+<td style="text-align: left;">choosing the outcome, the metric or the loss</td>
+<td style="text-align: left;">Parts 1 and 2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">trading off between people</td>
+<td style="text-align: left;">adding gains and losses across people</td>
+<td style="text-align: left;">Parts 3 and 5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">judging acts or rules</td>
+<td style="text-align: left;">one decision, or the model that makes them all</td>
+<td style="text-align: left;">your rule, at the end</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">predicting consequences</td>
+<td style="text-align: left;">effects of actions, not associations</td>
+<td style="text-align: left;">Parts 3 and 4</td>
+</tr>
+</tbody>
+</table>
+<div class="source">
+<p>ms4ds, section 3.2.2.1 (the four difficulties), https://joshualoftus.com/ms4ds/ethical-data-science.html.</p>
+</div>
+</section>
 <section>
 <section id="part-1-values" class="title-slide slide level1 center">
 <h1>Part 1: Values</h1>
 <aside class="notes">
-<p><code>[#-------------------]</code> 5%  4 of 80 min</p>
+<p><code>[##------------------]</code> 8%  6 of 80 min</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1069,7 +1128,7 @@ display:block!important;
 <section id="intrinsic-and-instrumental-value" class="slide level2" data-minutes="1">
 <h2>Intrinsic and instrumental value</h2>
 <aside class="notes">
-<p><code>[#-------------------]</code> 6%  5 of 80 min</p>
+<p><code>[##------------------]</code> 9%  7 of 80 min</p>
 <p>Health is both. Ask for one more example of each from the room if time.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1088,11 +1147,11 @@ display:block!important;
 </ul>
 <p>One thing can be both: health is wanted for itself and for what it lets a person do.</p>
 </section>
-<section id="the-courses-own-pairs" class="slide level2">
-<h2>The course’s own pairs</h2>
+<section id="measured-and-intended" class="slide level2">
+<h2>Measured and intended</h2>
 <aside class="notes">
-<p><code>[##------------------]</code> 8%  6 of 80 min</p>
-<p>Each pair: the left is instrumental, valued as a sign of the right. Goodhart: optimize the left as if it were the end.</p>
+<p><code>[##------------------]</code> 10%  8 of 80 min</p>
+<p>Y is recorded, Y* is what we wanted. Goodhart: pursue Y as if it were the end. Capability: intended, and wanted for what it lets people do. Dignity: intrinsic, no variable.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1104,11 +1163,12 @@ width: 1px!important;
 overflow: hidden!important;
 display:block!important;
 }</style></aside>
+<p>Recall: <span class="math inline">\(Y\)</span> is the outcome we measure, <span class="math inline">\(Y^\star\)</span> the outcome we intend.</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th style="text-align: left;">Measured</th>
-<th style="text-align: left;">Valued as a sign of</th>
+<th style="text-align: left;"><span class="math inline">\(Y\)</span>, measured</th>
+<th style="text-align: left;"><span class="math inline">\(Y^\star\)</span>, intended</th>
 </tr>
 </thead>
 <tbody>
@@ -1126,21 +1186,21 @@ display:block!important;
 </tr>
 <tr class="even">
 <td style="text-align: left;">Engagement</td>
-<td style="text-align: left;">A user who finds the service worth their time</td>
+<td style="text-align: left;">A service worth the user’s time</td>
 </tr>
 </tbody>
 </table>
-<p>When an instrumental value is pursued as if it were the end, it can come apart from what it was for. Goodhart’s law is one form of this.</p>
+<p>Instrumental and intrinsic often line up with measured and intended, but they are different distinctions: a value can be more abstract than any variable. Capability is intended, yet valued for what it lets people do; dignity is valued for itself and has no variable.</p>
 <div class="source">
 <p>Cost and need: Obermeyer, Powers, Vogeli and Mullainathan (2019), “Dissecting racial bias in an algorithm used to manage the health of populations,” <em>Science</em> 366(6464), 447–453, https://doi.org/10.1126/science.aax2342.</p>
 </div>
 </section>
-<section id="for-itself-or-for-what-it-brings" class="slide level2" data-minutes="2">
-<h2>For itself, or for what it brings?</h2>
+<section id="what-do-you-value" class="slide level2" data-minutes="2">
+<h2>What do you value?</h2>
 <aside class="notes">
-<p><code>[##------------------]</code> 10%  8 of 80 min</p>
-<p>QUESTION: sort seven things into intrinsic or instrumental; where do you disagree?</p>
-<p>Two minutes in pairs. Collect the disagreements, not the agreements. Privacy and fairness usually split the room.</p>
+<p><code>[###-----------------]</code> 13%  10 of 80 min</p>
+<p>QUESTION: things you value; intrinsic, or possibly instrumental?</p>
+<p>Two minutes in pairs, then a few from the room. Collect the disagreements: one person’s intrinsic value is another’s instrument.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1153,14 +1213,14 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 <div class="ask">
-<p>Accuracy, health, money, fairness, engagement, privacy, truth. Which are valued for themselves, and which for what they bring? Where do you and your neighbor disagree?</p>
+<p>What are some things that you value? For each, does it seem intrinsic, or possibly instrumental?</p>
 </div>
 </section>
 <section id="one-value-or-many" class="slide level2" data-minutes="3">
 <h2>One value or many</h2>
 <aside class="notes">
-<p><code>[###-----------------]</code> 13%  10 of 80 min</p>
-<p>Monist example: a utilitarian with well-being. Regret: the bed goes to the patient who benefits most; something of a different kind was given up.</p>
+<p><code>[###-----------------]</code> 15%  12 of 80 min</p>
+<p>Monist example: a utilitarian with well-being. Regret: benefit wins, need loses; something of a different kind was given up. The fairness criteria: the course’s own case of values that cannot all be met.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1176,19 +1236,19 @@ display:block!important;
 <li><strong>Monism</strong>: one ultimate value, which every other serves. A utilitarian who counts only well-being.</li>
 <li><strong>Pluralism</strong>: several values, none reducible to another or to a single higher value.</li>
 </ul>
-<p>Pluralists argue that a correct choice can still leave regret: the last bed goes to the patient who will benefit most, and the patient who waited longest is turned away.</p>
-<div class="fragment">
-<p><strong>Incommensurable</strong>: no common unit. <strong>Incomparable</strong>: none of better, worse, equally good. The first does not imply the second.</p>
-<div class="source">
-<p>Mason (2023), “Value Pluralism,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 4 June 2023, https://plato.stanford.edu/entries/value-pluralism/, the introduction and sections 2.2, 3.1 and 4. Chang (1997), “Introduction,” in Chang (ed.), <em>Incommensurability, Incomparability, and Practical Reason</em>, Harvard University Press, 1–34, as Mason, section 4, presents it.</p>
+<p>Pluralists argue that a correct choice can still leave regret: the last place in a program goes to the patient who will benefit most, and the patient in greatest need is turned away.</p>
+<div class="recall">
+<p>When base rates differ, an informative flag cannot have both equal predictive values and equal error rates in the two groups. Requiring one gives up the other.</p>
 </div>
+<div class="source">
+<p>Mason (2023), “Value Pluralism,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 4 June 2023, https://plato.stanford.edu/entries/value-pluralism/, the introduction and sections 2.2 and 3.1.</p>
 </div>
 </section></section>
 <section>
 <section id="part-2-a-score-is-an-order" class="title-slide slide level1 center">
 <h1>Part 2: A score is an order</h1>
 <aside class="notes">
-<p><code>[###-----------------]</code> 16%  13 of 80 min</p>
+<p><code>[####----------------]</code> 19%  15 of 80 min</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1204,7 +1264,7 @@ display:block!important;
 <section id="four-patients" class="slide level2" data-minutes="3">
 <h2>Four patients</h2>
 <aside class="notes">
-<p><code>[####----------------]</code> 18%  14 of 80 min</p>
+<p><code>[####----------------]</code> 20%  16 of 80 min</p>
 <p>QUESTION: which pairs can be compared without choosing weights?</p>
 <p>Two minutes, alone. Answer on the next slide.</p>
 <style type="text/css">
@@ -1256,7 +1316,7 @@ display:block!important;
 <section id="weights" class="slide level2" data-minutes="3">
 <h2>Weights</h2>
 <aside class="notes">
-<p><code>[####----------------]</code> 21%  17 of 80 min</p>
+<p><code>[#####---------------]</code> 24%  19 of 80 min</p>
 <p>Dominance orders 4 of the 6 pairs; 3 against 1 and 3 against 2 are open. Need weight above 1/3 puts 3 third; below 1/5 puts 3 first.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1279,12 +1339,38 @@ display:block!important;
 </div>
 </div>
 <p>Dominance orders four of the six pairs. A score <span class="math inline">\(w \cdot \text{need} + (1 - w) \cdot \text{benefit}\)</span> orders the other two, and <span class="math inline">\(w\)</span> decides how: a point above the line through patient 3 ranks above patient 3. One unit of need is worth <span class="math inline">\(w / (1 - w)\)</span> units of benefit.</p>
+</section>
+<section id="scores-and-plural-values" class="slide level2">
+<h2>Scores and plural values</h2>
+<aside class="notes">
+<p><code>[######--------------]</code> 28%  22 of 80 min</p>
+<p>Need and benefit are Part 1’s two values. Not everything reduces to a score: its completeness is added, not found. Converse (a complete, transitive ranking of countably many options has a score): in the notes.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+<p><strong>Incommensurable</strong>: no common unit. <strong>Incomparable</strong>: none of better, worse, equally good.</p>
+<ul>
+<li>A score gives each option one number, so it ranks every pair, and transitively: the order is complete.</li>
+<li>Plural values may rank only some pairs. Need and benefit settle four of the six; if values are incomparable, the other two have no answer waiting to be found.</li>
+<li>A score answers them anyway, with an exchange rate. The rate comes from whoever set the weights, not from the values, and the single number hides it.</li>
+</ul>
+<div class="source">
+<p>Chang (1997), “Introduction,” in Chang (ed.), <em>Incommensurability, Incomparability, and Practical Reason</em>, Harvard University Press, 1–34, as Mason (2023), section 4, presents it.</p>
+</div>
 </section></section>
 <section>
 <section id="part-3-utility-risk-and-probability" class="title-slide slide level1 center">
 <h1>Part 3: Utility, risk and probability</h1>
 <aside class="notes">
-<p><code>[#####---------------]</code> 25%  20 of 80 min</p>
+<p><code>[######--------------]</code> 30%  24 of 80 min</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1300,7 +1386,7 @@ display:block!important;
 <section id="three-policies" class="slide level2" data-minutes="3">
 <h2>Three policies</h2>
 <aside class="notes">
-<p><code>[#####---------------]</code> 26%  21 of 80 min</p>
+<p><code>[######--------------]</code> 31%  25 of 80 min</p>
 <p>QUESTION: which policy is best, and what did you assume to say so?</p>
 <p>Two minutes, alone, then hands for E, M, T. Answer on the next slide.</p>
 <style type="text/css">
@@ -1349,10 +1435,10 @@ display:block!important;
 <p>Which policy is best? What did you have to assume to say so?</p>
 </div>
 </section>
-<section id="three-answers" class="slide level2" data-minutes="3">
+<section id="three-answers" class="slide level2">
 <h2>Three answers</h2>
 <aside class="notes">
-<p><code>[######--------------]</code> 30%  24 of 80 min</p>
+<p><code>[#######-------------]</code> 35%  28 of 80 min</p>
 <p>None is Pareto-better than another: each pair has someone who loses. Concave transform: priority to the worse off (or diminishing returns; the table cannot tell which).</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1404,8 +1490,8 @@ display:block!important;
 <section id="expected-utility" class="slide level2" data-minutes="2">
 <h2>Expected utility</h2>
 <aside class="notes">
-<p><code>[#######-------------]</code> 34%  27 of 80 min</p>
-<p>Halfway: B for sure against an even chance of A or C. The scale is defined by the probabilities.</p>
+<p><code>[########------------]</code> 38%  30 of 80 min</p>
+<p>Differences must mean something, because the formula adds utilities weighted by probabilities. Where such a u comes from: next slide.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1421,16 +1507,38 @@ display:block!important;
 <p><span class="math display">\[
 E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \omega)\big)
 \]</span></p>
-<p>It needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span>, and a utility <span class="math inline">\(u\)</span> whose differences mean something.</p>
-<p>In von Neumann and Morgenstern’s theory the scale of <span class="math inline">\(u\)</span> is built from choices among lotteries whose probabilities are given, and it is unique up to <span class="math inline">\(a u + c\)</span>, <span class="math inline">\(a &gt; 0\)</span>. A ranking of sure outcomes gives only an order.</p>
+<p>It needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span>, and a utility <span class="math inline">\(u\)</span> whose differences mean something. A ranking of sure outcomes gives only an order.</p>
 <div class="source">
-<p>Briggs (2023), “Normative Theories of Rational Choice: Expected Utility,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 2.2. Von Neumann and Morgenstern (1944), <em>Theory of Games and Economic Behavior</em>, Princeton University Press, as Briggs presents it.</p>
+<p>Briggs (2023), “Normative Theories of Rational Choice: Expected Utility,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 1.1.</p>
+</div>
+</section>
+<section id="utility-from-lotteries" class="slide level2" data-minutes="3">
+<h2>Utility from lotteries</h2>
+<aside class="notes">
+<p><code>[########------------]</code> 40%  32 of 80 min</p>
+<p>Hands: who takes the gamble at p = 0.5? 0.6? 0.8? A p above 0.5 means concave, like the square roots. No given probabilities, no utility scale.</p>
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+<p>Von Neumann and Morgenstern, a mathematician and an economist, showed that if choices among lotteries satisfy certain axioms, there is a utility <span class="math inline">\(u\)</span> that ranks lotteries by expected utility, unique up to <span class="math inline">\(a u + c\)</span>, <span class="math inline">\(a &gt; 0\)</span>.</p>
+<p>So fix <span class="math inline">\(u(\text{£0}) = 0\)</span> and <span class="math inline">\(u(\text{£100}) = 1\)</span>, and choose between £50 for sure and £100 with probability <span class="math inline">\(p\)</span>, nothing otherwise. Where you cannot choose, <span class="math inline">\(u(\text{£50}) = p \cdot 1 + (1 - p) \cdot 0 = p\)</span>.</p>
+<p>The utility scale is made of probabilities. Each person’s <span class="math inline">\(u\)</span> has its own <span class="math inline">\(a\)</span> and <span class="math inline">\(c\)</span>, so adding utilities across people needs a choice of scales.</p>
+<div class="source">
+<p>Briggs (2023), section 2.2. Von Neumann and Morgenstern (1944), <em>Theory of Games and Economic Behavior</em>, Princeton University Press, as Briggs presents it.</p>
 </div>
 </section>
 <section id="where-does-p-come-from" class="slide level2" data-minutes="2">
 <h2>Where does <span class="math inline">\(P\)</span> come from?</h2>
 <aside class="notes">
-<p><code>[#######-------------]</code> 36%  29 of 80 min</p>
+<p><code>[#########-----------]</code> 44%  35 of 80 min</p>
 <p>QUESTION: the axioms of probability; and where does the measure come from in each case?</p>
 <p>From the room: nonnegative, total one, additive. Casino: symmetry. Trial: the coin. Veil and far future: the two slides after the next.</p>
 <style type="text/css">
@@ -1451,8 +1559,8 @@ display:block!important;
 <section id="missing-probabilities" class="slide level2">
 <h2>Missing probabilities</h2>
 <aside class="notes">
-<p><code>[########------------]</code> 39%  31 of 80 min</p>
-<p>Knight: risk is measurable uncertainty. The three labels are ours. Catch-all: how Greaves and MacAskill model unawareness.</p>
+<p><code>[#########-----------]</code> 46%  37 of 80 min</p>
+<p>Knight: risk is measurable uncertainty. The three labels are ours. Catch-all: how Greaves and MacAskill model unawareness. 2^k game: a concave u can make it finite; an unbounded u cannot always.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1467,17 +1575,17 @@ display:block!important;
 <ol type="1">
 <li><strong>States underspecified.</strong> The outcomes cannot all be listed. A catch-all “everything else” completes <span class="math inline">\(\Omega\)</span>, but needs a probability and a utility that nothing grounds.</li>
 <li><strong>No grounded measure.</strong> Ellsberg’s urn: 30 red, 60 white or yellow in unknown proportion. Preferring red to white, and white-or-yellow to red-or-yellow, fits no single <span class="math inline">\(P\)</span>.</li>
-<li><strong>No finite expectation.</strong> Pay <span class="math inline">\(2^k\)</span> with probability <span class="math inline">\(2^{-k}\)</span>: the expected payoff is <span class="math inline">\(1 + 1 + \cdots\)</span>. With <span class="math inline">\(u = \log_2\)</span> the expected utility is 2; prizes of <span class="math inline">\(2^{2^k}\)</span> make it infinite again.</li>
+<li><strong>No finite expectation.</strong> Pay <span class="math inline">\(2^k\)</span> with probability <span class="math inline">\(2^{-k}\)</span>: the expected payoff is <span class="math inline">\(1 + 1 + \cdots\)</span>.</li>
 </ol>
 <div class="source">
 <p>Knight (1921), <em>Risk, Uncertainty, and Profit</em>, Houghton Mifflin, part III, chapter VIII, paragraph 1, https://www.econlib.org/library/Knight/knRUP.html. Ellsberg (1961), “Risk, Ambiguity, and the Savage Axioms,” <em>The Quarterly Journal of Economics</em> 75(4), 643–669, https://doi.org/10.2307/1884324, as Briggs (2023), section 3.2, presents it. Catch-all: Greaves and MacAskill (2021), section 7.2.</p>
 </div>
 </section>
-<section id="behind-the-veil" class="slide level2" data-minutes="3">
+<section id="behind-the-veil" class="slide level2">
 <h2>Behind the veil</h2>
 <aside class="notes">
-<p><code>[########------------]</code> 41%  33 of 80 min</p>
-<p>Amounts as utilities: average picks T. Square-root utility: M, as the priority rule did. Maximin picks E. Rawls later: the second and third conditions are the crucial ones.</p>
+<p><code>[##########----------]</code> 49%  39 of 80 min</p>
+<p>Amounts as utilities: average picks T. Square-root utility: M, as the priority rule did. Maximin picks E. Harsanyi’s probabilities are stipulated by the thought experiment: no data could ground them.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1491,18 +1599,18 @@ display:block!important;
 }</style></aside>
 <p>Choose a policy without knowing which person you will be.</p>
 <ul>
-<li><strong>Harsanyi</strong>: an equal chance of being anyone; maximize average utility. Here T if the amounts are utilities, M if utility is their square root.</li>
-<li><strong>Rawls</strong>: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept. He later called the last two crucial.</li>
+<li><strong>Harsanyi</strong>: an equal chance of being anyone; maximize average utility. Here T, or M with square-root utility.</li>
+<li><strong>Rawls</strong>: maximin (here E), when there is no basis, or only a very insecure one, for such probabilities; it guarantees a minimum you can accept; and the alternatives risk outcomes you could not accept.</li>
 </ul>
 <p>They disagree about the probabilities, and about whether a gain above an acceptable minimum is worth risking an outcome nobody could accept.</p>
 <div class="source">
 <p>Freeman (2023), “Original Position,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 24 October 2023, https://plato.stanford.edu/entries/original-position/, section 6.2. Harsanyi (1975), “Can the Maximin Principle Serve as a Basis for Morality? A Critique of John Rawls’s Theory,” <em>American Political Science Review</em> 69(2), 594–606, https://doi.org/10.2307/1959090. Rawls (1971), <em>A Theory of Justice</em>, Harvard University Press. Harsanyi and Rawls as Freeman presents them.</p>
 </div>
 </section>
-<section id="longtermism" class="slide level2" data-minutes="3">
+<section id="longtermism" class="slide level2">
 <h2>Longtermism</h2>
 <aside class="notes">
-<p><code>[#########-----------]</code> 45%  36 of 80 min</p>
+<p><code>[##########----------]</code> 51%  41 of 80 min</p>
 <p>Compress: “an expected-value case for the far future, decided by its least grounded number.” One example of a general point, not singled out as a weak argument.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1526,7 +1634,7 @@ display:block!important;
 <section id="part-4-who-is-helped" class="title-slide slide level1 center">
 <h1>Part 4: Who is helped</h1>
 <aside class="notes">
-<p><code>[##########----------]</code> 49%  39 of 80 min</p>
+<p><code>[###########---------]</code> 54%  43 of 80 min</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1542,7 +1650,7 @@ display:block!important;
 <section id="a-trial" class="slide level2" data-minutes="3">
 <h2>A trial</h2>
 <aside class="notes">
-<p><code>[##########----------]</code> 50%  40 of 80 min</p>
+<p><code>[###########---------]</code> 55%  44 of 80 min</p>
 <p>QUESTION: what share did the program help? Could it have harmed anyone?</p>
 <p>Two minutes, alone. Write a number or a range. Answer on the next two slides.</p>
 <style type="text/css">
@@ -1568,7 +1676,7 @@ display:block!important;
 <section id="four-kinds-of-patient" class="slide level2" data-minutes="2">
 <h2>Four kinds of patient</h2>
 <aside class="notes">
-<p><code>[###########---------]</code> 54%  43 of 80 min</p>
+<p><code>[############--------]</code> 59%  47 of 80 min</p>
 <p>Both tables give 40% and 60%. The trial sees only the margins.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1623,11 +1731,14 @@ display:block!important;
 </tbody>
 </table>
 <p>Both worlds give 40% without and 60% with.</p>
+<div class="recall">
+<p>Adding up over people: if gains add up, treating all <span class="math inline">\(n\)</span> changes the expected total by <span class="math inline">\(n \times \text{ATE}\)</span>. The ATE is the same in both worlds; who gains and who loses is not.</p>
+</div>
 </section>
 <section id="bounds" class="slide level2" data-minutes="3">
 <h2>Bounds</h2>
 <aside class="notes">
-<p><code>[###########---------]</code> 56%  45 of 80 min</p>
+<p><code>[############--------]</code> 61%  49 of 80 min</p>
 <p>Derivation: Y(0) = 1 is well-either-way or hurt; Y(1) = 1 is well-either-way or helped. Subtract. The well-either-way share can be anything from 0 to 0.4.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1655,7 +1766,7 @@ p_0 = P(\text{well either way}) + P(\text{hurt}), \qquad p_1 = P(\text{well eith
 <section id="counting-harm-twice" class="slide level2" data-minutes="2">
 <h2>Counting harm twice</h2>
 <aside class="notes">
-<p><code>[############--------]</code> 60%  48 of 80 min</p>
+<p><code>[#############-------]</code> 65%  52 of 80 min</p>
 <p>QUESTION: if causing harm counts twice withholding a benefit, is the program good on balance?</p>
 <p>One minute, alone. Answer on the next slide.</p>
 <style type="text/css">
@@ -1676,8 +1787,8 @@ display:block!important;
 <section id="a-utility-for-each-type" class="slide level2" data-minutes="3">
 <h2>A utility for each type</h2>
 <aside class="notes">
-<p><code>[#############-------]</code> 63%  50 of 80 min</p>
-<p>Harm twice first: 0.2 in world 1, -0.2 in world 2. Then the general formula. Bracket zero: Li and Pearl’s gain equality. Nobody hurt also settles it.</p>
+<p><code>[##############------]</code> 68%  54 of 80 min</p>
+<p>Harm twice first: 0.2 in world 1, -0.2 in world 2. Then the general formula. Bracket zero: Li and Pearl’s gain equality. Nobody hurt, or a margin of 0 or 1, also settles it.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1695,7 +1806,7 @@ display:block!important;
 <p><span class="math display">\[
 W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt}) \, (u_h + u_d - u_a - u_n).
 \]</span></p>
-<p>With no further assumption, and <span class="math inline">\(p_0\)</span>, <span class="math inline">\(p_1\)</span> strictly between 0 and 1, the trial settles <span class="math inline">\(W\)</span> only when the bracket is zero.</p>
+<p>With no further assumption, the trial settles <span class="math inline">\(W\)</span> only when the bracket is zero.</p>
 <p>Average utility under a “do no harm” utility is not identified from a trial.</p>
 <div class="source">
 <p>Li and Pearl (2019), “Unit Selection Based on Counterfactual Logic,” <em>Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence</em>, 1793–1799, https://doi.org/10.24963/ijcai.2019/248. Ben-Michael, Imai and Jiang (2024), “Policy Learning with Asymmetric Counterfactual Utilities,” <em>Journal of the American Statistical Association</em> 119(548), 3045–3058, https://doi.org/10.1080/01621459.2023.2300507.</p>
@@ -1705,7 +1816,7 @@ W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt}) \, (u_h + u_d - u
 <section id="unit-selection" class="slide level2 inverse" data-minutes="5">
 <h2>Unit selection</h2>
 <aside class="notes">
-<p><code>[#############-------]</code> 66%  53 of 80 min</p>
+<p><code>[##############------]</code> 71%  57 of 80 min</p>
 <p>Skip if behind: the trial alone leaves the harm question open. The observational 90 against 20 is confounded; it is used only through the two cells below.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1728,32 +1839,10 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 <p>Tian and Pearl (2000), “Probabilities of Causation: Bounds and Identification,” <em>Proceedings of the Sixteenth Conference on Uncertainty in Artificial Intelligence (UAI 2000)</em>, 589–598, https://arxiv.org/abs/1301.3898, section 3.2.3, equation (16), applied to the hurt. Li and Pearl (2019) derive bounds of this kind for choosing who to treat.</p>
 </div>
 </section>
-<section id="narrowing-the-bounds" class="slide level2 inverse" data-minutes="3">
-<h2>Narrowing the bounds</h2>
-<aside class="notes">
-<p><code>[###############-----]</code> 73%  58 of 80 min</p>
-<p>Skip if behind. The covariate is a different world from the observational study’s (at most 15% hurt there).</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
-<p>Back to the trial alone, without the observational study.</p>
-<ul>
-<li><strong>An assumption</strong>: nobody is hurt. Then <span class="math inline">\(P(\text{helped}) = 0.2\)</span> exactly, and <span class="math inline">\(W\)</span> is settled.</li>
-<li><strong>A covariate</strong>: suppose instead the trial reports two equal groups, one going from 10% to 90%, the other from 70% to 30%. Overall still 40% to 60%. In the second group at least 40% are hurt, so at least 20% overall, and counting harm twice <span class="math inline">\(W \le 0\)</span>.</li>
-</ul>
-</section>
 <section id="risk-or-benefit" class="slide level2" data-minutes="2">
 <h2>Risk or benefit</h2>
 <aside class="notes">
-<p><code>[###############-----]</code> 76%  61 of 80 min</p>
+<p><code>[################----]</code> 78%  62 of 80 min</p>
 <p>Lens: Leverage. Risk is one arm; benefit is a difference, identified on average, bounded for a person. If unit selection was shown: 80% of decliners did badly, against 60% in the trial.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
@@ -1777,7 +1866,7 @@ display:block!important;
 <section id="part-5-distributive-justice" class="title-slide slide level1 center">
 <h1>Part 5: Distributive justice</h1>
 <aside class="notes">
-<p><code>[################----]</code> 79%  63 of 80 min</p>
+<p><code>[################----]</code> 80%  64 of 80 min</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1793,8 +1882,8 @@ display:block!important;
 <section id="principles-of-distribution" class="slide level2" data-minutes="3">
 <h2>Principles of distribution</h2>
 <aside class="notes">
-<p><code>[################----]</code> 80%  64 of 80 min</p>
-<p>Luck egalitarianism recalled from causal fairness. Merit and desert: backward against forward.</p>
+<p><code>[################----]</code> 81%  65 of 80 min</p>
+<p>The three policies’ rules return: sum is welfare, square roots priority, minimum maximin. Luck egalitarianism recalled from causal fairness. Merit and desert: backward against forward.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1815,10 +1904,10 @@ display:block!important;
 <p>Lamont and Favor (2017), “Distributive Justice,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 3 to 6, https://plato.stanford.edu/entries/justice-distributive/. Bidadanure and Axelsen (2025), “Egalitarianism,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 6.1 and 6.2, https://plato.stanford.edu/entries/egalitarianism/. Sen (2000), “Merit and Justice,” chapter 1 of Arrow, Bowles and Durlauf (eds), <em>Meritocracy and Economic Inequality</em>, Princeton University Press.</p>
 </div>
 </section>
-<section id="the-course-as-value-conflicts" class="slide level2" data-minutes="3">
+<section id="the-course-as-value-conflicts" class="slide level2">
 <h2>The course as value conflicts</h2>
 <aside class="notes">
-<p><code>[#################---]</code> 84%  67 of 80 min</p>
+<p><code>[#################---]</code> 85%  68 of 80 min</p>
 <p>One line per lens. Ask which conflict they would add.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {

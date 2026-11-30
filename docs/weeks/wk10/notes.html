@@ -184,20 +184,24 @@ window.Quarto = {
   <ul>
   <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
   <li><a href="#warm-up" id="toc-warm-up" class="nav-link" data-scroll-target="#warm-up">Warm-up</a></li>
+  <li><a href="#utilitarianisms-difficulties" id="toc-utilitarianisms-difficulties" class="nav-link" data-scroll-target="#utilitarianisms-difficulties">Utilitarianism’s difficulties</a></li>
   <li><a href="#values" id="toc-values" class="nav-link" data-scroll-target="#values">Values</a>
   <ul class="collapse">
   <li><a href="#intrinsic-and-instrumental-value" id="toc-intrinsic-and-instrumental-value" class="nav-link" data-scroll-target="#intrinsic-and-instrumental-value">Intrinsic and instrumental value</a></li>
+  <li><a href="#measured-and-intended" id="toc-measured-and-intended" class="nav-link" data-scroll-target="#measured-and-intended">Measured and intended</a></li>
   <li><a href="#one-value-or-many" id="toc-one-value-or-many" class="nav-link" data-scroll-target="#one-value-or-many">One value or many</a></li>
   </ul></li>
   <li><a href="#a-score-is-an-order" id="toc-a-score-is-an-order" class="nav-link" data-scroll-target="#a-score-is-an-order">A score is an order</a>
   <ul class="collapse">
   <li><a href="#dominance-and-weights" id="toc-dominance-and-weights" class="nav-link" data-scroll-target="#dominance-and-weights">Dominance and weights</a></li>
   <li><a href="#when-a-number-exists" id="toc-when-a-number-exists" class="nav-link" data-scroll-target="#when-a-number-exists">When a number exists</a></li>
+  <li><a href="#scores-and-plural-values" id="toc-scores-and-plural-values" class="nav-link" data-scroll-target="#scores-and-plural-values">Scores and plural values</a></li>
   </ul></li>
   <li><a href="#utility-risk-and-probability" id="toc-utility-risk-and-probability" class="nav-link" data-scroll-target="#utility-risk-and-probability">Utility, risk and probability</a>
   <ul class="collapse">
   <li><a href="#three-rules-for-three-people" id="toc-three-rules-for-three-people" class="nav-link" data-scroll-target="#three-rules-for-three-people">Three rules for three people</a></li>
   <li><a href="#expected-utility" id="toc-expected-utility" class="nav-link" data-scroll-target="#expected-utility">Expected utility</a></li>
+  <li><a href="#utility-from-lotteries" id="toc-utility-from-lotteries" class="nav-link" data-scroll-target="#utility-from-lotteries">Utility from lotteries</a></li>
   <li><a href="#missing-probabilities" id="toc-missing-probabilities" class="nav-link" data-scroll-target="#missing-probabilities">Missing probabilities</a></li>
   <li><a href="#behind-the-veil" id="toc-behind-the-veil" class="nav-link" data-scroll-target="#behind-the-veil">Behind the veil</a></li>
   <li><a href="#longtermism" id="toc-longtermism" class="nav-link" data-scroll-target="#longtermism">Longtermism</a></li>
@@ -252,6 +256,7 @@ window.Quarto = {
 <p><strong>Important note:</strong> this week is about what we value, how a single number stands in for several values, and how much rests on a probability model when choices are made by expected utility. The mathematics below is not contested. Which values are intrinsic, whether several values can be reduced to one, and which principle of distribution is right are contested, and my view is one view. A well-argued position I think is wrong can still get full marks.</p>
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>Utilitarianism meets four difficulties in data science: defining utility, trading off between people, judging acts or rules, and predicting consequences. These notes take up the first, the second and the last.</p>
 <p>Many of the course’s problems have the same shape: something valued for what it brings about, such as cost, reward, engagement or a benchmark score, was optimized as if it were the end. Value pluralism holds that there are several ultimate values, not one. A score that combines several values ranks every pair of options, including pairs the values themselves leave open, and its weights are an exchange rate someone chose.</p>
 <p>Expected utility combines outcomes across uncertain states with a probability measure, and in the standard theory the utility scale itself is defined through probabilities. When the list of outcomes ends in a catch-all nobody can describe, when nothing grounds the probabilities, or when an expectation is infinite or decided by a tiny probability times an enormous value, the calculation has less behind it than its precision suggests. Longtermism is one example of a general problem.</p>
 <p>A randomized trial of a care program estimates how many patients do well with it and how many without it. From there the notes ask who the program helped, whether it could have harmed anyone, and whether it is good on balance when harm counts more than help withheld. The standard principles of distribution, from the utilitarian sum to sufficiency and desert, close the notes.</p>
@@ -260,18 +265,64 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="warm-up">Warm-up</h2>
 <p>The task was to bring one case where something scarce went to some people and not others by a rule, a score or a queue, with what it ranked people on and who you think it ranked wrongly. Every such rule ranks people on something. The questions this week are what that something is valued for, and what the ranking had to assume to put everyone in one order.</p>
 </section>
+<section id="utilitarianisms-difficulties" class="level2">
+<h2 class="anchored" data-anchor-id="utilitarianisms-difficulties">Utilitarianism’s difficulties</h2>
+<p>Utilitarianism chooses the action that does the most good, adding up everyone’s good, and data science is often framed in its terms: whose good, measured how, added up over who? ms4ds (section 3.2.2.1) lists four difficulties, each with a form in data science.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">A difficulty</th>
+<th style="text-align: left;">In data science</th>
+<th style="text-align: left;">In these notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">defining utility</td>
+<td style="text-align: left;">choosing the outcome, the metric or the loss</td>
+<td style="text-align: left;">values; a score is an order</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">trading off between people</td>
+<td style="text-align: left;">adding gains and losses across people</td>
+<td style="text-align: left;">three policies; the veil; distributive justice</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">judging acts or rules</td>
+<td style="text-align: left;">one decision, or the model that makes them all</td>
+<td style="text-align: left;">a rule for who gets a program</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">predicting consequences</td>
+<td style="text-align: left;">effects of actions, not associations</td>
+<td style="text-align: left;">missing probabilities; who is helped</td>
+</tr>
+</tbody>
+</table>
+<p>A rule that ranks people for something scarce meets all four.</p>
+</section>
 <section id="values" class="level2">
 <h2 class="anchored" data-anchor-id="values">Values</h2>
 <section id="intrinsic-and-instrumental-value" class="level3">
 <h3 class="anchored" data-anchor-id="intrinsic-and-instrumental-value">Intrinsic and instrumental value</h3>
 <p>Something has <strong>instrumental value</strong> when it is valued for what it brings about, and <strong>intrinsic value</strong> when it is valued for its own sake. Money is the usual example of the first, happiness, health and dignity of the second. One thing can be both: health is wanted for itself and for what it lets a person do.</p>
-<p>The course has met the gap between the two many times. A hospital’s risk score predicted health-care cost and was used to find patients with the greatest need (Obermeyer et al., 2019): cost was valued as a sign of need. A reinforcement learner maximizes a reward that someone wrote down in place of a utility. A benchmark score is valued as a sign of capability, engagement as a sign that users find a service worth their time. Goodhart’s law describes what happens when the instrumental value is optimized as if it were the end: it can come apart from what it was for.</p>
-<p>People disagree about which values are intrinsic, and the disagreement changes what counts as a loss. If privacy is valued only as protection against what others could do with information, a breach that harms nobody costs nothing; if it is valued for itself, the breach is a loss whatever follows.</p>
+</section>
+<section id="measured-and-intended" class="level3">
+<h3 class="anchored" data-anchor-id="measured-and-intended">Measured and intended</h3>
+<p>Earlier in the course, <span class="math inline">\(Y\)</span> was the outcome we measure and <span class="math inline">\(Y^\star\)</span> the outcome we intend, the one we would use if we could. A hospital’s risk score predicted health-care cost, <span class="math inline">\(Y\)</span>, and was used to find the patients with the greatest need, <span class="math inline">\(Y^\star\)</span> (Obermeyer et al., 2019). A reinforcement learner maximizes a reward that someone wrote down in place of a utility. A benchmark score stands in for capability, engagement for a service worth the user’s time. Goodhart’s law describes what happens when <span class="math inline">\(Y\)</span> is optimized as if it were the end: it can come apart from what it was for.</p>
+<p>Instrumental and intrinsic often line up with measured and intended: health-care cost is valued only as a sign of need. They are still different distinctions. <span class="math inline">\(Y\)</span> and <span class="math inline">\(Y^\star\)</span> are variables, and a value can be more abstract than any variable. Capability is the outcome a benchmark intends, and it is still valued for what it lets people do; dignity is valued for itself, and may have no variable at all.</p>
+<p>What do you value, and does each thing seem intrinsic, or possibly instrumental? People disagree about which values are intrinsic, and the disagreement changes what counts as a loss. If privacy is valued only as protection against what others could do with information, a breach that harms nobody costs nothing; if it is valued for itself, the breach is a loss whatever follows.</p>
 </section>
 <section id="one-value-or-many" class="level3">
 <h3 class="anchored" data-anchor-id="one-value-or-many">One value or many</h3>
 <p>Value <strong>monism</strong> holds that there is one ultimate value, which every other value serves or is part of; value <strong>pluralism</strong> holds that there are several, none reducible to another or to a single higher value (Mason, 2023). A utilitarian who counts only well-being is the clearest monist.</p>
-<p>One argument for pluralism that Mason sets out is regret that remains after a correct choice. A hospital gives its last bed to the patient who will benefit most and turns away a patient who has waited longest. If that was right, a monist can say that the loss was a smaller amount of the one good; many people feel instead that something of a different kind was given up. Monists reply that the regret can be explained in other ways, for instance by who bears the loss (Mason, 2023, section 3.1).</p>
+<p>One argument for pluralism that Mason sets out is regret that remains after a correct choice. A program gives its last place to the patient who will benefit most and turns away the patient in greatest need. If that was right, a monist can say that the loss was a smaller amount of the one good; many people feel instead that something of a different kind was given up. Monists reply that the regret can be explained in other ways, for instance by who bears the loss (Mason, 2023, section 3.1).</p>
+<p>The course has met values that cannot all be met. When base rates differ between two groups, an informative flag cannot have both equal predictive values and equal error rates in the two groups, and requiring one criterion gives up the other. On the pluralist’s account, giving one up can be the right choice and still a loss.</p>
 <p>Pluralism raises the question of how to choose when values conflict. Chang (1997), as Mason (2023, section 4) reports, separates two claims that are often run together. Two values are <strong>incommensurable</strong> if there is no common unit in which to measure them exactly. Two options are <strong>incomparable</strong> if none of “better than”, “worse than” and “equally good” holds between them. The first does not imply the second: a person can judge one job offer better than another without a unit that converts pay into interest.</p>
 </section>
 </section>
@@ -311,6 +362,10 @@ window.Quarto = {
 <p>On a finite or countable set the converse holds. List the options as <span class="math inline">\(x_1, x_2, \ldots\)</span> and set <span class="math display">\[
 u(x) = \sum_{k:\; x \succsim x_k} 2^{-k} .
 \]</span> If <span class="math inline">\(x \succsim y\)</span>, every <span class="math inline">\(x_k\)</span> that <span class="math inline">\(y\)</span> is at least as good as is, by transitivity, one that <span class="math inline">\(x\)</span> is at least as good as, so <span class="math inline">\(u(x) \ge u(y)\)</span>. If <span class="math inline">\(x \succsim y\)</span> fails then, by completeness, <span class="math inline">\(y\)</span> is strictly better than <span class="math inline">\(x\)</span>; <span class="math inline">\(y\)</span>’s sum has every term of <span class="math inline">\(x\)</span>’s and also the term for <span class="math inline">\(y\)</span> itself, which <span class="math inline">\(x\)</span>’s lacks, so <span class="math inline">\(u(y) &gt; u(x)\)</span>. On a finite or countable set, <strong><span class="math inline">\(\succsim\)</span> has a utility representation if and only if it is complete and transitive.</strong></p>
+</section>
+<section id="scores-and-plural-values" class="level3">
+<h3 class="anchored" data-anchor-id="scores-and-plural-values">Scores and plural values</h3>
+<p>A score makes the order complete; plural values need not. Need and benefit, taken together, settle four of the six pairs of patients. If the two values are incomparable in Chang’s sense, the other two pairs have no answer waiting to be found. A score answers them anyway, with an exchange rate that comes from whoever set the weights, not from the values, and the single number hides it. So a score of plural values always contains a choice that no measurement made.</p>
 </section>
 </section>
 <section id="utility-risk-and-probability" class="level2">
@@ -371,7 +426,10 @@ u(x) = \sum_{k:\; x \succsim x_k} 2^{-k} .
 <p>Under uncertainty, an option <span class="math inline">\(a\)</span> leads to the outcome <span class="math inline">\(o(a, \omega)\)</span> in the state of the world <span class="math inline">\(\omega\)</span>, and expected utility ranks options by <span class="math display">\[
 E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \omega)\big).
 \]</span> This needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span> on it, and a utility <span class="math inline">\(u\)</span> on a scale where differences mean something, since the formula adds utilities weighted by probabilities.</p>
-<p>In von Neumann and Morgenstern’s theory, as Briggs (2023, section 2.2) presents it, a person ranks lotteries whose probabilities are given; if the ranking satisfies the theory’s axioms there is a <span class="math inline">\(u\)</span> such that lotteries are ranked by expected utility, unique up to <span class="math inline">\(a u + c\)</span> with <span class="math inline">\(a &gt; 0\)</span>. The scale is defined by the probabilities: an outcome <span class="math inline">\(B\)</span> is halfway in utility between <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span> when the person is indifferent between <span class="math inline">\(B\)</span> for sure and an even chance of <span class="math inline">\(A\)</span> or <span class="math inline">\(C\)</span>. Probability is used twice, to weight the states and to define the scale.</p>
+</section>
+<section id="utility-from-lotteries" class="level3">
+<h3 class="anchored" data-anchor-id="utility-from-lotteries">Utility from lotteries</h3>
+<p>John von Neumann, a mathematician, and Oskar Morgenstern, an economist, gave a theory in which utility is built from choices among gambles. As Briggs (2023, section 2.2) presents it, a person ranks lotteries whose probabilities are given; if the ranking satisfies the theory’s axioms there is a <span class="math inline">\(u\)</span> such that lotteries are ranked by expected utility, unique up to <span class="math inline">\(a u + c\)</span> with <span class="math inline">\(a &gt; 0\)</span>. The scale is then made of probabilities. Fix <span class="math inline">\(u(\text{£0}) = 0\)</span> and <span class="math inline">\(u(\text{£100}) = 1\)</span>, and find the probability <span class="math inline">\(p\)</span> at which you cannot choose between £50 for sure and £100 with probability <span class="math inline">\(p\)</span>, nothing otherwise. Expected utility gives <span class="math inline">\(u(\text{£50}) = p \cdot 1 + (1 - p) \cdot 0 = p\)</span>. A <span class="math inline">\(p\)</span> above one half means diminishing returns, like the square roots above. Probability is used twice, to weight the states and to define the scale.</p>
 <p>The uniqueness clause also says what adding utility across people assumes. Each person’s utility can be rescaled by its own <span class="math inline">\(a &gt; 0\)</span> without changing anything about that person’s choices. Take the amounts in the three policies above as utilities and multiply the third person’s by 10: the sum becomes 48 for E, 28 for M and 25 for T, and it now picks E. No axiom about any one person’s choices fixes the scales that a sum across people needs.</p>
 <p>Savage’s theory (Savage, 1972, as Briggs presents it) does not take probabilities as given. He takes preferences over acts as primitive and derives from them both a probability over events and a utility over outcomes, the utility unique up to a positive linear transformation (Briggs, 2023, section 2.2.3). So a subjective Bayesian can say that a probability is always available: whatever coherent preferences reveal. What it assumes instead concerns the acts and states. Savage assumes that each act and state together determine a unique outcome (Briggs, 2023, section 1.1), and critics, as Briggs reports, have found the domain of acts the theorem needs implausibly rich.</p>
 </section>
@@ -387,7 +445,7 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 <section id="behind-the-veil" class="level3">
 <h3 class="anchored" data-anchor-id="behind-the-veil">Behind the veil</h3>
 <p>Rawls asked what principles people would choose behind a veil of ignorance, not knowing which position in society they would occupy. Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi argued that the parties should give themselves an equal chance of being anyone, and so maximize average utility. Taking the amounts in the three policies above as utilities, the average picks T. If each person’s utility is the square root of the amount, it picks M, as the sum of square roots did: on this table, average utility with a concave utility and priority to the worse off cannot be told apart.</p>
-<p>Rawls held that it is rational to choose as if by maximin, which picks E, under three conditions: the parties have no basis, or only a very insecure one, for estimating such probabilities; the option maximin picks guarantees a minimum they can accept, so that what could be gained above it matters little to them; and the other options risk outcomes they could not accept. He later called the second and third conditions the crucial ones. So Rawls and Harsanyi disagree about the probabilities, and about whether a gain above an acceptable minimum is worth the risk of an outcome nobody could accept.</p>
+<p>Rawls held that it is rational to choose as if by maximin, which picks E, under three conditions: the parties have no basis, or only a very insecure one, for estimating such probabilities; the option maximin picks guarantees a minimum they can accept, so that what could be gained above it matters little to them; and the other options risk outcomes they could not accept. So Rawls and Harsanyi disagree about the probabilities, and about whether a gain above an acceptable minimum is worth the risk of an outcome nobody could accept.</p>
 </section>
 <section id="longtermism" class="level3">
 <h3 class="anchored" data-anchor-id="longtermism">Longtermism</h3>
@@ -456,6 +514,7 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 </tbody>
 </table>
 <p>Both worlds give <span class="math inline">\(p_0 = P(Y(0) = 1) = 0.4\)</span> and <span class="math inline">\(p_1 = P(Y(1) = 1) = 0.6\)</span>, and a randomized trial estimates only these two numbers. It never sees a patient both with and without the program.</p>
+<p>Earlier in the course, treating all <span class="math inline">\(n\)</span> people rather than none changed the expected total by <span class="math inline">\(n \times \text{ATE}\)</span>, if gains add up and nobody’s outcome depends on anyone else’s treatment; the question left open was what a policy would need besides the ATE. The two worlds have the same ATE, 0.2, and differ in who gains and who loses.</p>
 </section>
 <section id="bounds" class="level3">
 <h3 class="anchored" data-anchor-id="bounds">Bounds</h3>
@@ -552,6 +611,7 @@ P(\text{hurt}) \le P(\text{took, did badly}) + P(\text{declined, did well}) = 0.
 <li>Li and Pearl, <a href="https://doi.org/10.24963/ijcai.2019/248">Unit Selection Based on Counterfactual Logic</a>, <em>Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence</em>, 2019, 1793–1799.</li>
 <li>Lippert-Rasmussen, <a href="https://plato.stanford.edu/entries/justice-bad-luck/">Justice and Bad Luck</a>, <em>The Stanford Encyclopedia of Philosophy</em>, first published 20 June 2005, substantive revision 2 February 2023: section 7.</li>
 <li>Mason, <a href="https://plato.stanford.edu/entries/value-pluralism/">Value Pluralism</a>, <em>The Stanford Encyclopedia of Philosophy</em>, first published 20 June 2006, substantive revision 4 June 2023: the introduction and sections 2.2, 3.1 and 4.</li>
+<li>ms4ds, <a href="https://joshualoftus.com/ms4ds/ethical-data-science.html">chapter 3</a>: section 3.2.2.1 (the four difficulties).</li>
 <li>Obermeyer, Powers, Vogeli and Mullainathan, <a href="https://doi.org/10.1126/science.aax2342">Dissecting racial bias in an algorithm used to manage the health of populations</a>, <em>Science</em> 366(6464), 2019, 447–453.</li>
 <li>Rawls, <em>A Theory of Justice</em>, Harvard University Press, 1971, as Freeman presents it.</li>
 <li>Savage, <em>The Foundations of Statistics</em>, 2nd ed., Dover, 1972, as Briggs presents it.</li>
