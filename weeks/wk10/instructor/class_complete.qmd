@@ -1,0 +1,722 @@
+---
+title: "Value pluralism, utility, and justice"
+subtitle: "Class"
+author: "Joshua Loftus"
+format:
+  html:
+    toc: true
+execute:
+  message: false
+  warning: false
+# ---- instructor-side front matter (CONTRACT.md), nested under st313: so that Quarto
+# ---- ignores it (Quarto reserves top-level keys such as `history`); stripped from output
+st313:
+  week: 10
+  session: class
+  register: 1
+  segments:                        # sums to 80: 70 of material and 10 of slack; production 70 (88%). Plan: wk10-class.md (convenor, 1 December): a conceptual problem that needs no calculation, its parts drawing on earlier weeks and this one, not too easy, with irrelevant details; most students missed the lecture, so nothing in class assumes it. No "For next time": week 11 may be a guest lecture. Every item ends with who bears the error, who gains, or who the choice could be justified to (convenor, 26 October)
+    - {label: "discussion 1, what do you value: three values alone; for itself or for what it brings, 'what for?' until you cannot answer; two values that pulled apart in a real choice; an answer or an excuse; who chose what a score leaves out", minutes: 12, mode: production, retrieves: [S2, S6]}
+    - {label: "problem 1, places on a training course: nine extracts from a proposal and an email, with irrelevant details; eight parts, none naming the idea: measured and intended, who is missing, conditioning is not intervening, the best of many, proxies and luck, Goodhart's law, sufficiency against separation, what an expectation needs, need, benefit and desert under one score", minutes: 30, mode: production, retrieves: [S1, S2, S3, S4, S5, S6]}
+    - {label: "problem 2, no difference on average: 55% attend in both arms; helped and stopped each 0 to 45%; by age, at least 10% each; reminders to under-65s only, 65%; is the age rule fair", minutes: 14, mode: production, retrieves: [S4], results: [R73, R76]}
+    - {label: "discussion 2, argue a principle for the 400 places: each group a different principle; what it needs to know; the strongest objection to it; who it could be justified to", minutes: 14, mode: production, retrieves: [S6]}
+    - {label: "slack: overrun, or discussion 3 under If there is time", minutes: 10, mode: exposition}
+  history: []
+  complications: []
+  retrieves: [S1, S2, S3, S4, S5, S6]
+  lenses: [A, B, C, D, E, F]
+  readings: []
+  results: [R70, R71, R72, R73, R74, R76]   # exercises 1 to 5 and problem 2; R75 and R77 not used here
+  assumes: [ST102]
+  solutions: complete             # this file carries answers; the student file is generated
+# ---------------------------------------------------------------------------------
+---
+
+```{r setup, include=FALSE}
+library(stats)
+```
+
+::: {.answer}
+```{r checks, include=FALSE}
+# Every number in the solutions, checked when the sheet is built.
+score <- function(w, need, benefit) w * need + (1 - w) * benefit
+need <- c(A = 0.9, B = 0.5, C = 0.2, D = 0.4)
+benefit <- c(A = 0.1, B = 0.4, C = 0.6, D = 0.3)
+first <- function(w) names(which.max(score(w, need, benefit)))
+stopifnot(first(0.3) == "C", first(0.41) == "B", first(0.5) == "A",
+          !any(sapply(seq(0, 1, 0.001), first) == "D"),
+          isTRUE(all.equal(score(0.4, need["B"], benefit["B"]), score(0.4, need["C"], benefit["C"]), check.attributes = FALSE)),
+          isTRUE(all.equal(score(3/7, need["A"], benefit["A"]), score(3/7, need["B"], benefit["B"]), check.attributes = FALSE)),
+          names(which.max(0.5 * need + 0.5 * 2 * benefit)) == "C")
+pol <- list(X = c(9, 9, 9), Y = c(16, 16, 4), Z = c(49, 1, 0))
+x5 <- lapply(pol, \(v) v * c(1, 1, 5))
+pick <- function(p, f) names(which.max(sapply(p, f)))
+stopifnot(pick(pol, sum) == "Z", pick(pol, \(v) sum(sqrt(v))) == "Y", pick(pol, min) == "X",
+          pick(x5, sum) == "X", pick(x5, \(v) sum(sqrt(v))) == "X", pick(x5, min) == "Y")
+bounds <- function(p0, p1) c(helped_lo = max(0, p1 - p0), helped_hi = min(p1, 1 - p0),
+                             hurt_lo = max(0, p0 - p1), hurt_hi = min(p0, 1 - p1))
+stopifnot(isTRUE(all.equal(unname(bounds(0.3, 0.5)), c(0.2, 0.5, 0, 0.3))),
+          isTRUE(all.equal(1 + 0.2 / 0.3, 5/3)))
+g <- rbind(c(0.4, 0.2, 0.8), c(0.6, 0.5, 0.4))           # share, p0, p1
+b <- t(apply(g, 1, \(r) bounds(r[2], r[3])))
+stopifnot(isTRUE(all.equal(sum(g[, 1] * g[, 2]), 0.38)), isTRUE(all.equal(sum(g[, 1] * g[, 3]), 0.56)),
+          isTRUE(all.equal(colSums(g[, 1] * b), c(helped_lo = 0.24, helped_hi = 0.56, hurt_lo = 0.06, hurt_hi = 0.38))),
+          isTRUE(all.equal(0.4 * 0.8 + 0.6 * 0.5, 0.62)))
+a <- rbind(c(0.5, 0.4, 0.6), c(0.5, 0.7, 0.5))
+ba <- t(apply(a, 1, \(r) bounds(r[2], r[3])))
+stopifnot(isTRUE(all.equal(sum(a[, 1] * a[, 2]), 0.55)), isTRUE(all.equal(sum(a[, 1] * a[, 3]), 0.55)),
+          isTRUE(all.equal(unname(bounds(0.55, 0.55)), c(0, 0.45, 0, 0.45))),
+          isTRUE(all.equal(colSums(a[, 1] * ba), c(helped_lo = 0.1, helped_hi = 0.45, hurt_lo = 0.1, hurt_hi = 0.45))),
+          isTRUE(all.equal(0.5 * 0.6 + 0.5 * 0.7, 0.65)),
+          400 * 1900 * 3.2 == 2432000)
+```
+:::
+
+## How this sheet works
+
+Exercises rederive or apply the lecture's results. Do them on your own
+time; they are not worked in class. The class works the items under
+"In class," in that order, then what it can of "If there is time."
+The items in class need only this sheet.
+
+Every item is about a decision with too few places to go round: who
+gets one, by a score, a rule or a lottery, and what the choice says
+about what is valued. Each item ends by asking who bears the error,
+who gains from it going unnoticed, or who the choice could be
+justified to.
+
+## Exercises
+
+Attempt each part before you open a hint. Notation as in the lecture
+notes.
+
+::: {.callout-warning title="Hints"}
+Do not open a hint unless you have been stuck for at least a few
+minutes, and open them in order.
+:::
+
+### Exercise 1. Weights
+
+Four applicants for a place are scored from 0 to 1 for need and for
+how much the place would benefit them:
+
+| Applicant | Need | Benefit |
+|:---|---:|---:|
+| A | 0.9 | 0.1 |
+| B | 0.5 | 0.4 |
+| C | 0.2 | 0.6 |
+| D | 0.4 | 0.3 |
+
+(a) One applicant dominates another if they score at least as high on
+both. Which of the six pairs does dominance order?
+
+(b) A score $w \cdot \text{need} + (1 - w) \cdot \text{benefit}$, with
+$0 \le w \le 1$, orders every pair. For which $w$ does B rank above A?
+
+(c) For each applicant, find the weights at which they are ranked
+first. Is anyone never first, whatever the weight?
+
+(d) At the weight where B and C tie, how many units of benefit is one
+unit of need worth?
+
+(e) An official chooses $w = 0.5$ "to treat need and benefit equally."
+Who is first? Now suppose benefit had been scored from 0 to 2 instead,
+each applicant's benefit doubled, and $w = 0.5$ kept. Who is first? Who
+could the official's choice be justified to?
+
+::: {.callout-tip collapse="true" title="Hint 1"}
+For (b) and (c), each applicant's score is a straight line in $w$.
+Where do two lines cross?
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) Only B and D: B scores higher than D on both. The other five pairs
+are left open.
+
+(b) A scores $0.1 + 0.8w$ and B scores $0.4 + 0.1w$. B is above A when
+$0.3 > 0.7w$, that is $w < 3/7 \approx 0.43$.
+
+(c) C scores $0.6 - 0.4w$ and D $0.3 + 0.1w$. C is first for
+$w < 0.4$, B for $0.4 < w < 3/7$, and A for $w > 3/7$. D is never
+first: B beats D at every weight, since it dominates D. B, the
+applicant in the middle on both, is first only in a narrow window.
+
+(d) B has 0.3 more need and 0.2 less benefit than C, and they tie when
+$0.3w = 0.2(1 - w)$, at $w = 0.4$. One unit of need is then worth
+$w/(1 - w) = 2/3$ of a unit of benefit.
+
+(e) At $w = 0.5$ A is first (0.50, against 0.45, 0.40 and 0.35). With
+benefit scored from 0 to 2, the same weights put C first (0.70,
+against 0.65 for B and 0.55 for A). "Equal" weights are equal only in
+units someone chose, so $w = 0.5$ is an exchange rate like any other.
+The official could justify it to A, who is first; C has a case that
+the choice of units, not anything about need or benefit, put them
+second.
+:::
+
+### Exercise 2. Three rules
+
+Three policies give three people these amounts of a good:
+
+| Policy | Person 1 | Person 2 | Person 3 |
+|:---|---:|---:|---:|
+| X | 9 | 9 | 9 |
+| Y | 16 | 16 | 4 |
+| Z | 49 | 1 | 0 |
+
+(a) Which policy does each rule pick: the largest sum, the largest sum
+of square roots, the largest minimum?
+
+(b) Is any policy at least as good as another for every person?
+
+(c) Take the amounts as utilities. Now measure person 3's utility in
+units five times smaller, so that each of their amounts is multiplied
+by 5. Which policy does each rule pick now?
+
+(d) A person behind a veil of ignorance gives themselves an equal
+chance of being each of the three people and maximizes their expected
+utility. Which policy do they pick if utility is the amount, and which
+if it is the square root of the amount?
+
+(e) Person 3 gets nothing under Z. Who decided the units in (c), and
+could policy Z be justified to person 3?
+
+::: {.callout-tip collapse="true" title="Hint 1"}
+For (d): an equal chance of being each person makes expected utility
+the average over the three people.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) Sums 27, 36, 50: Z. Sums of square roots 9, 10, 8: Y. Minima 9, 4,
+0: X.
+
+(b) No. Y is better than X for persons 1 and 2 and worse for person 3;
+Z is better than Y for person 1 and worse for 2 and 3; Z is better
+than X for person 1 and worse for 2 and 3.
+
+(c) The amounts become (9, 9, 45), (16, 16, 20) and (49, 1, 0). Sums
+63, 52, 50: X. Sums of square roots 12.71, 12.47, 8: X. Minima 9, 16,
+0: Y. Every rule changes its choice, the minimum included: which
+person is worst off depends on how one person's units compare with
+another's.
+
+(d) The average is the sum divided by 3, so it picks what the sum
+picks: Z with utility equal to the amount, Y with its square root.
+
+(e) Nothing in the table decides the units; whoever applies the rule
+does. Z can be defended to person 3 only by a principle that counts
+person 1's large gain against person 3's loss, and the size of that
+gain depends on the units chosen.
+:::
+
+### Exercise 3. Utility from a lottery
+
+A person cannot choose between £30 for sure and a ticket that pays
+£100 with probability 0.6 and nothing otherwise. Set
+$u(£0) = 0$ and $u(£100) = 1$.
+
+(a) Find $u(£30)$, if the person ranks the two options by expected
+utility.
+
+(b) Without asking anything more, would they prefer £60 for sure or
+the ticket? What are you assuming?
+
+(c) A second person cannot choose between £30 for sure and a ticket
+that pays £100 with probability 0.3. Which of the two is more averse
+to risk?
+
+(d) Can you tell from this which of the two people would gain more
+from being given £30?
+
+(e) The construction used a ticket whose probabilities were stated. A
+policy's outcomes come with no stated probabilities. Who supplies
+them, and who bears it if they are wrong?
+
+::: {.callout-tip collapse="true" title="Hint 1"}
+For (d): the scale was fixed by choosing $u(£0) = 0$ and
+$u(£100) = 1$ for each person. Was that choice forced?
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) $u(£30) = 0.6 \times 1 + 0.4 \times 0 = 0.6$.
+
+(b) £60 for sure, assuming more money is better, so that
+$u(£60) > u(£30) = 0.6$, the ticket's expected utility.
+
+(c) The first. The second person's ticket pays £30 on average, the
+same as the sure amount, so they are neutral to risk here. The first
+gives up a ticket that pays £60 on average for £30 for sure.
+
+(d) No. Each person's $u$ is fixed only up to $a u + c$ with $a > 0$;
+setting both to run from 0 to 1 between £0 and £100 is a choice, not a
+measurement, and it does not make one person's units comparable with
+the other's.
+
+(e) Whoever builds the decision supplies them: an analyst, a
+consultant, a model. The people the policy is applied to bear it if
+they are wrong, and they are seldom the ones asked.
+:::
+
+### Exercise 4. Bounds and a harm weight
+
+For each person, $Y(1) = 1$ if they would do well with a program and
+$Y(0) = 1$ if they would do well without it. A person is **helped** if
+$Y(1) = 1$ and $Y(0) = 0$, **hurt** if $Y(1) = 0$ and $Y(0) = 1$,
+**well either way** or **badly either way** otherwise. A randomized
+trial estimates $p_0 = P(Y(0) = 1)$ and $p_1 = P(Y(1) = 1)$. In a
+trial, 30% do well without the program and 50% with it. Treat these
+as the population values.
+
+(a) What share of people could the program have helped, and what share
+could it have hurt?
+
+(b) Show that the share helped minus the share hurt is 0.2, whatever
+the split.
+
+(c) Count harming a person as $\lambda$ times as bad as failing to help
+them, so that giving everyone the program is worth
+$W = P(\text{helped}) - \lambda P(\text{hurt})$ per person. For which
+$\lambda$ does the trial settle that $W > 0$?
+
+(d) If nobody could be hurt by the program, what is $W$?
+
+(e) Who are the hurt, and who decides $\lambda$? Who gains if only the
+20-point average is reported?
+
+::: {.callout-tip collapse="true" title="Hint 1"}
+Write $p_0$ and $p_1$ as sums of the shares of the four kinds of
+person.
+:::
+
+::: {.callout-tip collapse="true" title="Hint 2"}
+For (c): use (b) to write $W$ in terms of $P(\text{hurt})$ alone.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) $p_0 = P(\text{well either way}) + P(\text{hurt})$ and
+$p_1 = P(\text{well either way}) + P(\text{helped})$. The helped are
+between $\max\{0, p_1 - p_0\} = 0.2$ and
+$\min\{p_1, 1 - p_0\} = 0.5$; the hurt between 0 and
+$\min\{p_0, 1 - p_1\} = 0.3$.
+
+(b) Subtracting, $p_1 - p_0 = P(\text{helped}) - P(\text{hurt})$, and
+$p_1 - p_0 = 0.2$.
+
+(c) $W = 0.2 + P(\text{hurt}) - \lambda P(\text{hurt})
+= 0.2 - (\lambda - 1) P(\text{hurt})$. For $\lambda \le 1$ it is at
+least 0.2. For $\lambda > 1$ it is smallest when
+$P(\text{hurt}) = 0.3$, where $W = 0.2 - 0.3(\lambda - 1)$, which is
+positive when $\lambda < 5/3$. For $\lambda > 5/3$ the trial cannot
+settle the sign.
+
+(d) Then $P(\text{hurt}) = 0$ and $W = 0.2$ for every $\lambda$.
+
+(e) The hurt are people who would have done well without the program
+and do badly with it; no trial can name them, since nobody is observed
+both ways. Whoever chooses $\lambda$ decides how much their harm counts,
+and the trial cannot correct the choice. Reporting only the average
+suits whoever runs or sells the program: it is the one number the
+trial pins down.
+:::
+
+### Exercise 5. Two groups (harder)
+
+Another trial reports two groups. In group G, 40% of people, 20% do
+well without the program and 80% with it. In group H, the other 60%,
+50% do well without and 40% with. Treat these as the population
+values; notation as in exercise 4.
+
+(a) Find the overall shares doing well without and with the program,
+and the bounds on the share hurt from those two numbers alone.
+
+(b) Find the bounds on the share hurt within each group, and from them
+the bounds overall. Do the same for the share helped.
+
+(c) What share would do well if only group G got the program?
+
+(d) The overall average effect is 18 points. Who gains if that is the
+only number reported? Is giving the program to group G only fair to
+the people in group H whom it would help?
+
+::: {.callout-tip collapse="true" title="Hint 1"}
+For (b): the overall share hurt is $0.4$ times group G's share plus
+$0.6$ times group H's, so its bounds are the same combinations of the
+groups' bounds.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) Without: $0.4 \times 0.2 + 0.6 \times 0.5 = 0.38$. With:
+$0.4 \times 0.8 + 0.6 \times 0.4 = 0.56$. The share hurt is between 0
+and $\min\{0.38, 0.44\} = 0.38$.
+
+(b) Group G: hurt between 0 and 0.2; helped between 0.6 and 0.8.
+Group H: hurt between 0.1 and 0.5; helped between 0 and 0.4. Overall,
+hurt between $0.6 \times 0.1 = 0.06$ and
+$0.4 \times 0.2 + 0.6 \times 0.5 = 0.38$; helped between
+$0.4 \times 0.6 = 0.24$ and $0.4 \times 0.8 + 0.6 \times 0.4 = 0.56$.
+The groups show that at least 6% are hurt, which the overall numbers
+could not.
+
+(c) $0.4 \times 0.8 + 0.6 \times 0.5 = 0.62$, against 0.56 if everyone
+gets it and 0.38 if nobody does.
+
+(d) Whoever runs the program: 18 points hides that in group H more do
+badly with it than without. Up to 40% of group H could be helped, and
+a rule by group turns them away because of the average of the people
+they are grouped with. Whether that is fair depends on whether
+anything better than the group could identify them.
+:::
+
+## In class
+
+### Discussion 1: what do you value?
+
+To value something is to think it worthwhile. A thing is valued
+**intrinsically** if it is valued for itself, and **instrumentally** if
+it is valued for what it brings.
+
+1. Alone (1 min): write down three things you value.
+2. In pairs (4 min): for each, is it valued for itself, or for what it
+   brings? If for what it brings, ask "what for?" again, until you
+   cannot answer.
+3. With the room (5 min): name two of your values that pulled in
+   different directions in a choice you actually faced. Did you find a way to serve
+   both, or did one lose? If one lost, was that the right answer, or
+   an excuse?
+4. A number often stands in for something people value: a grade, a
+   salary, a rating. When it does, who chose what it leaves out?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Chains of "what for?" often run money → security → time with people
+  one loves, or grades → a job → independence. They end where people
+  stop being able to say what for: health, the people they love,
+  freedom, fairness, knowledge. Where the chains end differs between
+  people, and one thing can be valued both ways.
+- Conflicts that come up: honesty and kindness, ambition and time with
+  family, loyalty and fairness. Sometimes a way is found to serve both,
+  and then there was no real conflict. Sometimes both values stand and
+  the choice still costs something; that is the pluralist's answer.
+  It becomes an excuse when it is used to stop looking for a way to
+  serve both, or to avoid deciding.
+- Question 4: a grade stands in for learning, a salary for what a job
+  is worth, a rating for whether a service was any good. Whoever
+  designed the number chose what it counts, often for what is easy to
+  record. The next problem is one such number.
+:::
+
+### Problem 1. Places on a training course
+
+A city's employment service has 400 places on a twelve-week course in
+digital skills, held at the central library on weekday mornings, and
+about 3,000 people registered as looking for work. It has hired a
+contractor to build a score to decide who is offered a place. Below are
+extracts from the contractor's proposal and from an email by the
+service's director. Some details in them matter and some do not.
+
+**From the proposal**
+
+1. "The score predicts whether a person will be recorded as in paid
+   work six months after the course ends. Our fee includes a bonus of
+   £150 for each course graduate recorded as in work at six months."
+2. "We trained the model on the 2,140 people who enrolled on the
+   service's courses between 2019 and 2024 and completed them. We
+   removed 37 duplicate records and corrected the spelling of district
+   names."
+3. "We compared 36 model specifications, including gradient boosting,
+   random forests and penalized regression, and selected the most
+   accurate. On the 2024 records it is 84% accurate."
+4. "Among past participants with the top fifth of scores, 81% were in
+   work at six months, against 34% of those with the bottom fifth.
+   Offering places to the highest scorers is where the course will do
+   the most good."
+5. "The score uses 14 variables, including age, postcode, months since
+   the last paid job, highest qualification, and the number of job
+   applications logged with the service. It does not use gender or
+   ethnicity."
+6. "The score is updated every month. Each person can log in to see
+   their own score and the three variables that moved it most."
+7. "At every level of the score, the share later in work is the same,
+   to within two percentage points, in each of the city's five
+   districts. The score is therefore fair to every district."
+
+**From the director's email**
+
+8. "The course costs £1,900 a place. Last year's evaluation found a
+   return of £3.20 for each pound spent, so this year's 400 places have
+   an expected social value of about £2.4 million. Participants rated
+   the course 4.6 out of 5."
+9. "Three council members have written to me. One wants the places to
+   go to those out of work longest, one to those the course would help
+   most, and one to those who have tried hardest to find work. I
+   propose a combined score, 40% time out of work, 40% the
+   contractor's score and 20% applications logged, so that every view
+   is represented."
+
+(a) Extract 1. What does the score predict, and what does the service
+want? How could the two come apart, and who gains if they do?
+
+(b) Extracts 2 and 4. Give two separate reasons why they do not show
+that the highest scorers are where the course does the most good.
+
+(c) Extract 3. Is 84% a fair estimate of how the score will do for
+this year's applicants? Give more than one reason.
+
+(d) Extracts 5 and 6. Which variable would you question first, and
+why? What changes once people can see what moves their score?
+
+(e) Extract 7. What does it show, and what does it not show? What
+would you ask for before accepting its last sentence?
+
+(f) Extract 8. What would you need to know before relying on "£2.4
+million"?
+
+(g) Extract 9. What does the combined score do that none of the three
+council members asked for? Is "every view is represented" an answer or
+an excuse?
+
+(h) Which extract would you raise with the director first? Who
+benefited from that choice being invisible? And would a more competent
+analyst have chosen differently?
+
+::: {.callout-tip .answer collapse="true" title="Hint 1"}
+For (b): what would have happened to the top fifth without the course?
+Who is not among the 2,140?
+:::
+
+::: {.callout-tip .answer collapse="true" title="Hint 2"}
+For (e): suppose the share later in work differs between districts.
+Among the people in each district who would be in work, who gets a
+low score?
+:::
+
+::: {.callout-tip .answer collapse="true" title="Hint 3"}
+For (g): the three members' values can disagree about two applicants.
+Who settles the disagreement under the combined score?
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) Goal selection. The score predicts being recorded as in paid work
+at six months, $Y$; the service wants people in work that lasts and
+pays, or simply better off, $Y^\star$. They come apart through short
+contracts that end at seven months, work that is not recorded, and
+people who would have found work anyway. The bonus pays the contractor
+per recorded success, so the contractor gains from places going to
+people likely to be recorded as in work, whether or not the course
+helped them.
+
+(b) First, conditioning is not intervening: everyone in extract 4 took
+the course, so 81% says how often high scorers were in work after it,
+not how much the course changed that. High scorers may have been in
+work at a similar rate without it, and the course may help low scorers
+most. Ranking by predicted success is ranking by risk, not by benefit.
+Second, who is in the data: only people who enrolled and completed. Those
+who dropped out, often for reasons such as caring or health, are
+missing, and they are among the 3,000 the score will be applied to;
+the 81% describes completers. A third reason: the 81% is measured on
+the people the model was trained on, which flatters it. Removing
+duplicates and fixing spellings does not matter here.
+
+(c) Honest reporting and who is in the data. The best of 36
+specifications, chosen by accuracy, overstates the accuracy to expect,
+if the 2024 records were among those used to choose; the extract does
+not say, and that is the first thing to ask. Accuracy also depends on
+the base rate: if 70% of completers were in work, predicting "in work"
+for everyone scores 70%. And the score was built on completers from
+2019 to 2024 but will be applied to everyone registered now, a
+different population in a different labor market. Which kinds of model
+were compared does not matter.
+
+(d) Several defensible answers. Postcode: not using ethnicity does not
+stop the score depending on it, or on income, through where people
+live. Months since the last paid job: gaps often come from caring,
+illness or a disability, so the score can count against people
+something outside their control, which luck egalitarianism objects to.
+Applications logged: once people can see that it moves their score,
+they log more, and the variable stops measuring what it measured
+(Goodhart's law); it also rewards people with time and internet
+access. Age and qualification raise the same question as the gaps.
+
+(e) Justice. It shows calibration by district, sufficiency: a given
+score means the same chance of being in work in every district. It
+does not show equal error rates. When the share in work differs
+between districts, a score calibrated in every district cannot also
+have equal error rates in every district unless it predicts perfectly.
+Typically, in the district with fewer in work, more of the people who
+would be in work are scored low and passed over. Ask for, in each district, the share of those later in
+work who were offered a place, and remember that "in work" is the
+recorded outcome from (a), measured on completers from (b). "Within
+two percentage points" does not matter much.
+
+(f) The arithmetic is right ($400 \times £1{,}900 \times 3.2 \approx £2.4$
+million), and checking it settles nothing. An expected value needs a
+list of outcomes, their probabilities and a value for each. What was
+counted as a return: earnings, benefits not paid, something else, and
+for whom? Against what was it measured: did last year's evaluation
+compare participants with similar people who did not take the course?
+Last year's participants were chosen differently from this year's, so
+the return need not carry over. An average return says nothing about
+who is helped and who is hurt. The 4.6 rating comes from participants,
+probably those who finished, and is not evidence of a return.
+
+(g) The three members value need, benefit and effort (a kind of
+desert). The combined score orders every pair of applicants, including
+the pairs on which the three disagree, and it settles each
+disagreement with an exchange rate, 40/40/20, that none of them chose.
+"The contractor's score" does not measure benefit, by (b): it ranks
+those likely to be in work anyway, close to the opposite of the first
+member's need. "Applications logged" is the gameable variable from (d).
+The 40% weights also depend on units, months against a probability.
+"Every view is represented" works as an excuse when it hides these
+choices in the weights. Alternatives keep the conflict visible: some
+places by need and some by benefit, a lottery among those above a
+threshold, or a decision about which value leads, with the reason and
+who loses.
+
+(h) Open. Each extract has someone who gains from it going unnoticed:
+the contractor from (a), (b) and (c), the director from a precise
+figure in (f) and a score that seems to settle (g). The cost falls on
+applicants passed over, often those with the least time, money or
+record to show.
+:::
+
+### Problem 2. No difference on average
+
+A hospital sends text reminders to half of 2,400 patients due for a
+follow-up appointment, chosen at random; each text costs 4p. In both
+halves, 55% of patients attend. The report concludes that reminders
+make no difference. Treat the percentages as the population values.
+
+(a) What share of patients could the reminders have helped attend, and
+what share could they have stopped from attending?
+
+(b) How could a reminder stop someone attending?
+
+(c) The trial also recorded whether each patient was under 65; half
+were. Under 65, 40% attend without a reminder and 60% with one. At 65
+and over, 70% attend without and 50% with. What can be said now about
+the shares helped and stopped?
+
+(d) The hospital decides to send reminders only to patients under 65.
+What share attends? Is the decision fair to patients 65 and over? Who
+gains from "no difference" being the headline, and who would have
+borne the harm if reminders went to everyone?
+
+::: {.callout-tip .answer collapse="true" title="Hint 1"}
+Each patient is one of four kinds: would attend either way, would
+attend only with a reminder, would attend only without one, would not
+attend either way. Which two kinds make up the 55% in each half?
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+(a) Without reminders, 55% = (attend either way) + (only without);
+with, 55% = (attend either way) + (only with). So as many are helped
+as are stopped. Each share can be anything from 0 to
+$\min\{0.55, 0.45\} = 0.45$: "no difference on average" fits nobody
+being affected, and also 45% helped and 45% stopped.
+
+(b) For example: a reminder with the wrong time, or one that offers to
+rebook online and so invites putting it off; a patient who feels well
+reading it as optional; a message that causes anxiety.
+
+(c) Under 65 the reminder adds 20 points, so at least 20% of them are
+helped. At 65 and over it removes 20 points, so at least 20% of them
+are stopped. Overall at least 10% are helped and at least 10% stopped;
+the upper bounds stay 45%. "No difference" hid at least one patient in
+ten helped and one in ten stopped.
+
+(d) $0.5 \times 0.6 + 0.5 \times 0.7 = 0.65$, against 0.55. The rule
+protects the over-65s on average, but up to 30% of them could be
+helped by a reminder (between 0 and $\min\{0.5, 0.3\}$), and an age
+rule turns them away for the average of their group. Whether that is
+fair depends on whether anything better than age could tell them
+apart. The headline suits anyone who would rather not decide, or a
+supplier whose product looks harmless; the harm of reminders for
+everyone falls on the older patients who would have attended without
+one.
+:::
+
+### Discussion 2: argue a principle
+
+Return to the 400 places in Problem 1. Each group takes a different
+principle:
+
+- **Most total good**: places where they raise the number in work the
+  most.
+- **Priority to the worse off**: a gain counts for more the worse off
+  the person who gets it.
+- **Enough for everyone**: first bring as many people as possible above
+  a threshold.
+- **The worst off first**: places to those worst off, whatever the gain.
+- **Desert**: places to those who have earned them by effort.
+- **Equal chances**: a lottery among everyone eligible.
+- **Luck**: places to those whose disadvantage is not of their own
+  making.
+
+1. Make the strongest case for your principle for these places
+   (4 min).
+2. What would you need to know to apply it, and could the service know
+   it (3 min)?
+3. Give the strongest objection to your principle, and say who would
+   make it (3 min).
+4. With the room: which principle would you choose, and who could it be
+   justified to (4 min)?
+
+The reading's supplemental part sets out these principles.
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Most total good needs the gain from a place for each person, which a
+  trial bounds but does not identify (Problem 2). Objection: it may
+  give places to people who need them least.
+- Priority to the worse off and the worst off first need a measure of
+  who is worse off: time out of work, income, health. Objection: places
+  may go where they change little.
+- Enough for everyone needs a threshold, and someone chooses it.
+  Objection: people just above it get nothing.
+- Desert needs a measure of effort; applications logged is one, and
+  Problem 1 (d) shows its problems. Objection: effort depends on time,
+  health and circumstances.
+- Equal chances needs only a list of who is eligible, and who is on it
+  is a choice. Objection: it ignores need and benefit; reply: it does
+  not pretend to measure them.
+- Luck needs to know which disadvantages people are responsible for,
+  which the service seldom knows. Objection: it asks the service to
+  judge people's choices.
+- In question 4, push for a named person the choice would have to be
+  justified to, and for what that person would say.
+:::
+
+## If there is time
+
+### Discussion 3: a model reads the statements
+
+The contractor offers instead a language model that reads each
+applicant's written statement, "Why I want a place on this course,"
+and rates their motivation from 1 to 10. Places go to the highest
+ratings.
+
+1. What is the rating measuring, and what is it meant to measure?
+2. Who writes a statement that rates well, and who does not?
+3. What happens once applicants know how places are given?
+4. An applicant is turned down. Who answers for it?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- The rating measures how a statement reads to a model, $Y$; the
+  intended outcome is motivation, or benefit from the course,
+  $Y^\star$.
+- It rewards fluent writing in the expected style, so it marks down
+  people who write less easily: those with less schooling, those
+  writing in a second language, some disabled applicants.
+- Once applicants know, many will have a model write their statement,
+  and the rating then measures access to a model and to advice
+  (Goodhart's law).
+- Someone gave the model its instructions and someone chose to use it:
+  the contractor and the service answer for a rejection, not the
+  model. An applicant should be able to ask a person.
+:::
+
+## References
+
+- "Values, utility and probability," reading note for this course,
+  <https://ethics4ds.com/weeks/wk10/reading.html>; its second part,
+  "Supplemental: principles of distribution."
+- Lecture notes for this course, "Value pluralism, utility, and
+  justice," <https://ethics4ds.com/weeks/wk10/notes.html>.
