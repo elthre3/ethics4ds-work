@@ -37,28 +37,28 @@ st313:
     - {label: "question before the idea: four patients, need and benefit; which pairs compare", minutes: 3, mode: production}
     - {label: "dominance leaves two pairs open; a weighted score ranks them, its weights an exchange rate", minutes: 3, mode: exposition, results: [R70]}
     - {label: "a score makes a complete order; plural values may not (incommensurable and incomparable, Chang via Mason); the score's completeness comes from an exchange rate someone chose", minutes: 2, mode: exposition, results: [R77]}
-    # part 3, utility and probability: 16
+    # part 3, utility and probability: 17
     - {label: "question before the idea: three policies for three people; which is best, and what did you assume", minutes: 3, mode: production}
     - {label: "the sum, the sum of square roots and the minimum pick T, M and E; no Pareto dominance", minutes: 2, mode: exposition, results: [R71]}
     - {label: "expected utility: an option, states, a sample space, a measure, a utility whose differences mean something", minutes: 2, mode: exposition, results: [R72]}
     - {label: "utility from lotteries: von Neumann and Morgenstern (via Briggs); the scale is made of probabilities; scales across people", minutes: 3, mode: exposition, results: [R72]}
     - {label: "the axioms of probability from the room; where does the measure come from", minutes: 2, mode: production}
     - {label: "the states underspecified (a catch-all); no grounded measure (Ellsberg's urn); no finite expectation", minutes: 2, mode: exposition, results: [R72]}
-    - {label: "longtermism and AI risk (Greaves and MacAskill); their replies; one example of a general point", minutes: 2, mode: exposition}
-    # part 4, cui bono: 22
+    - {label: "longtermism and AI risk (Greaves and MacAskill); their replies; the probability fallacy: one example of a general point", minutes: 3, mode: exposition}
+    # part 4, cui bono: 21
     - {label: "question before the idea: a thought experiment, 40% to 60%; what share did it help, could it have harmed anyone", minutes: 3, mode: production}
     - {label: "two tables of response types with the same margins; adding up over people recalled", minutes: 2, mode: exposition}
     - {label: "bounds (the Frechet bounds); helped minus hurt is the average effect; a larger trial does not narrow them; monotonicity, covariates, observational data do", minutes: 4, mode: exposition, results: [R73]}
     - {label: "question before the idea: harm counted twice; good on balance?", minutes: 2, mode: production}
     - {label: "harm twice: 0.2 in world 1, -0.2 in world 2; a utility per type; with no further assumption, identified only when the bracket is zero (Li and Pearl); any weight above 1.5 leaves the sign open", minutes: 4, mode: exposition, results: [R74]}
-    - {label: "dark: unit selection with observational data: P(hurt) <= P(took, did badly) + P(declined, did well) (Tian and Pearl, eq. 16)", minutes: 5, mode: exposition, results: [R75]}
-    - {label: "ranking by risk (one arm) or by benefit (the average effect, identified; P(helped), bounded); an A/B test of a chatbot feature", minutes: 2, mode: exposition}
+    - {label: "dark: unit selection with observational data: P(hurt) <= P(took, did badly) + P(declined, did well) (Tian and Pearl, eq. 16)", minutes: 4, mode: exposition, results: [R75]}
+    - {label: "ranking by risk (one arm) or by benefit (the average effect, identified; P(helped), bounded); which values might motivate preferring one or the other", minutes: 2, mode: exposition}
     # part 5, distributive justice: 6
     - {label: "the veil: Harsanyi's equal chances against Rawls's maximin and its conditions (Freeman)", minutes: 3, mode: exposition}
     - {label: "principles side by side: sum, priority, the difference principle, sufficiency, desert and merit; luck egalitarianism recalled", minutes: 3, mode: exposition}
     # close: 6
-    - {label: "the lenses as a question: can differing values lead to different choices in each? students supply the examples", minutes: 2, mode: production, retrieves: [S2, S4, S6]}
     - {label: "alone, in writing: a rule for 100 of 200 patients, its values, who could object; the standing question", minutes: 4, mode: production}
+    - {label: "the lenses as a question: can differing values lead to different choices in each? students supply the examples", minutes: 2, mode: production, retrieves: [S2, S4, S6]}
   history: []
   complications: []
   retrieves: [S1, S2, S4, S6]
@@ -109,13 +109,13 @@ stopifnot(all.equal(c(0.2 - 2 * 0, 0.6 - 2 * 0.4), c(0.2, -0.2)),
 ## {.inverse}
 
 ::: {.notes}
-Deck estimate 80: this slide 1; warm-up 3; difficulties 2; Part 1, 15; Part 2, 9; Part 3, 17; Part 4, 21; Part 5, 6; lenses 2; closing item 4. Dark = rush or skip.
+Deck estimate 80: this slide 1; warm-up 3; difficulties 2; Part 1, 15; Part 2, 9; Part 3, 18; Part 4, 20; Part 5, 6; closing item 4; lenses 2. Dark = rush or skip.
 
 Questions before the reveal: the four patients; the three policies; who the program helped; harm counted twice.
 
-Cut order: (1) "Unit selection" (falls back to the trial alone; frees 5); (2) "Longtermism" to its last line; (3) the second backstory slide. Do not cut the closing item, the difficulties, or Part 4 up to "A utility for each type".
+Cut order: (1) "Unit selection" (falls back to the trial alone; frees 4); (2) "Longtermism" to its last line; (3) the second backstory slide. Do not cut the closing item, the difficulties, or Part 4 up to "A utility for each type".
 
-Pace: 0:06 Part 1; 0:21 Part 2; 0:30 Part 3; 0:47 Part 4; 1:08 Part 5; 1:14 lenses; 1:16 closing item; 1:20 end.
+Pace: 0:06 Part 1; 0:21 Part 2; 0:30 Part 3; 0:48 Part 4; 1:08 Part 5; 1:14 closing item; 1:18 lenses; 1:20 end.
 :::
 
 ### Week 10
@@ -393,6 +393,8 @@ $$
 
 It needs a sample space $\Omega$, a probability measure $P$, and a utility $u$ whose differences mean something. A ranking of sure outcomes gives only an order.
 
+What if someone objects: utility functions can't be measured, they don't exist!
+
 ::: {.source}
 Briggs (2023), "Normative Theories of Rational Choice: Expected Utility," *The Stanford Encyclopedia of Philosophy*, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 1.1.
 :::
@@ -452,11 +454,19 @@ Expected future beings: main estimate $10^{24}$, restricted estimate $10^{14}$. 
 
 What is $\Omega$, and what is in "everything else"? What grounds $10^{-5}$? The authors reply on cluelessness, imprecise probabilities and fanaticism.
 
-Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable.
-
 ::: {.source}
 Greaves and MacAskill (2021), "The Case for Strong Longtermism," GPI Working Paper No. 5-2021, Global Priorities Institute, University of Oxford, sections 2, 3, 4.2, 4.3, 7 and 8, https://globalprioritiesinstitute.org/wp-content/uploads/The-Case-for-Strong-Longtermism-GPI-Working-Paper-June-2021-2-2.pdf.
 :::
+
+## The probability fallacy {minutes="1"}
+
+::: {.notes}
+Longtermism is one illustration, not singled out.
+:::
+
+Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable.
+
+People often apply probabilistic or expected utility reasoning haphazardly, using intuition only and not defining a proper mathematical model. There are many demonstrations that common intuitions about probability are flawed.
 
 # Part 4: Cui bono? Who benefits?
 
@@ -546,11 +556,14 @@ One minute, alone. Answer on the next slide.
 Suppose harming a patient counts twice as much as failing to help one. Is giving the program to everyone good on balance?
 :::
 
+Extra: what if we replace the harm multiplier 2 with some other factor $\lambda$?
+
 ## A utility for each type {minutes="3"}
 
 ::: {.notes}
 Harm twice first: 0.2 in world 1, -0.2 in world 2. Then the general formula.
 Bracket zero: Li and Pearl's gain equality. Nobody hurt, or a margin of 0 or 1, also settles it.
+W: average utility of treating everyone, utilitarian welfare per person; Li and Pearl's "benefit function".
 Why twice: weight harm by L and W = 0.2 - (L - 1) P(hurt); its sign is open for any L above 1.5.
 :::
 
@@ -572,7 +585,7 @@ Average utility under a "do no harm" utility is not identified from a trial.
 Li and Pearl (2019), "Unit Selection Based on Counterfactual Logic," *Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence*, 1793--1799, https://doi.org/10.24963/ijcai.2019/248. Ben-Michael, Imai and Jiang (2024), "Policy Learning with Asymmetric Counterfactual Utilities," *Journal of the American Statistical Association* 119(548), 3045--3058, https://doi.org/10.1080/01621459.2023.2300507.
 :::
 
-## Unit selection {.inverse minutes="5"}
+## Unit selection {.inverse minutes="4"}
 
 ::: {.notes}
 Skip if behind: the trial alone leaves the harm question open.
@@ -596,16 +609,20 @@ Tian and Pearl (2000), "Probabilities of Causation: Bounds and Identification," 
 ## Risk or benefit {minutes="2"}
 
 ::: {.notes}
+QUESTION: which values favor ranking by risk, which by benefit?
+
 Lens: Leverage. Risk is one arm; benefit is a difference, identified on average, bounded for a person.
 If unit selection was shown: 80% of decliners did badly, against 60% in the trial.
 :::
 
-$X$: what is known about a patient.
+Covariates $X$: what is known about a patient.
 
 - **Rank by risk**: who does badly without the program, $P(Y(0) = 0 \mid X)$. A trial's control arm estimates it; patients who declined the program may not.
 - **Rank by benefit**: the average effect among patients like this, $E[Y(1) - Y(0) \mid X]$, which a trial identifies; or the chance the program helps a given patient, $P(\text{helped} \mid X)$, which it only bounds.
 
-A chatbot feature raises the share of users who finish a task from 40% to 60% in an A/B test. Some users may be worse off with it, and the test cannot say how many.
+::: {.ask}
+Which values might motivate preferring one or the other?
+:::
 
 # Part 5: Distributive justice
 
@@ -642,6 +659,20 @@ Luck egalitarianism recalled from causal fairness. Merit and desert: backward ag
 Lamont and Favor (2017), "Distributive Justice," *The Stanford Encyclopedia of Philosophy*, sections 3 to 6, https://plato.stanford.edu/entries/justice-distributive/. Bidadanure and Axelsen (2025), "Egalitarianism," *The Stanford Encyclopedia of Philosophy*, sections 6.1 and 6.2, https://plato.stanford.edu/entries/egalitarianism/. Sen (2000), "Merit and Justice," chapter 1 of Arrow, Bowles and Durlauf (eds), *Meritocracy and Economic Inequality*, Princeton University Press.
 :::
 
+## Your rule {minutes="4"}
+
+::: {.notes}
+QUESTION: a rule for 100 of 200; its values; who objects?
+
+Alone, in writing. Then the standing question.
+:::
+
+::: {.ask}
+A clinic can offer the program to 100 of its 200 patients. Write down a rule for choosing them, the value or values it serves, and one person who could object to it, and why.
+:::
+
+> **Who benefited from that choice being invisible? And would a more competent analyst have chosen differently?**
+
 ## The course as value conflicts {minutes="2"}
 
 ::: {.notes}
@@ -660,17 +691,3 @@ For each lens, can differing values lead to different choices? Give an example.
 - **Justice.** Who bears the error?
 - **Ownership.** You have to choose, so choose, and defend it.
 - **Leverage.** What can be changed, and how?
-
-## Your rule {minutes="4"}
-
-::: {.notes}
-QUESTION: a rule for 100 of 200; its values; who objects?
-
-Alone, in writing. Then the standing question.
-:::
-
-::: {.ask}
-A clinic can offer the program to 100 of its 200 patients. Write down a rule for choosing them, the value or values it serves, and one person who could object to it, and why.
-:::
-
-> **Who benefited from that choice being invisible? And would a more competent analyst have chosen differently?**

@@ -469,6 +469,7 @@ Joshua Loftus
 E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \omega)\big)
 \]</span></p>
 <p>It needs a sample space <span class="math inline">\(\Omega\)</span>, a probability measure <span class="math inline">\(P\)</span>, and a utility <span class="math inline">\(u\)</span> whose differences mean something. A ranking of sure outcomes gives only an order.</p>
+<p>What if someone objects: utility functions can’t be measured, they don’t exist!</p>
 <div class="source">
 <p>Briggs (2023), “Normative Theories of Rational Choice: Expected Utility,” <em>The Stanford Encyclopedia of Philosophy</em>, substantive revision 18 September 2023, https://plato.stanford.edu/entries/rationality-normative-utility/, section 1.1.</p>
 </div>
@@ -503,10 +504,14 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 <h2>Longtermism</h2>
 <p>Expected future beings: main estimate <span class="math inline">\(10^{24}\)</span>, restricted estimate <span class="math inline">\(10^{14}\)</span>. On the restricted estimate, cutting extinction risk by <span class="math inline">\(10^{-8}\)</span> is worth <span class="math inline">\(10^{14} \times 10^{-8} = 10^6\)</span> lives. On the main estimate, $1 billion on AI safety, cutting existential risk by at least <span class="math inline">\(10^{-5}\)</span>, is worth a trillion lives per $100.</p>
 <p>What is <span class="math inline">\(\Omega\)</span>, and what is in “everything else”? What grounds <span class="math inline">\(10^{-5}\)</span>? The authors reply on cluelessness, imprecise probabilities and fanaticism.</p>
-<p>Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable.</p>
 <div class="source">
 <p>Greaves and MacAskill (2021), “The Case for Strong Longtermism,” GPI Working Paper No.&nbsp;5-2021, Global Priorities Institute, University of Oxford, sections 2, 3, 4.2, 4.3, 7 and 8, https://globalprioritiesinstitute.org/wp-content/uploads/The-Case-for-Strong-Longtermism-GPI-Working-Paper-June-2021-2-2.pdf.</p>
 </div>
+</section>
+<section id="the-probability-fallacy" class="slide level2" data-minutes="1">
+<h2>The probability fallacy</h2>
+<p>Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable.</p>
+<p>People often apply probabilistic or expected utility reasoning haphazardly, using intuition only and not defining a proper mathematical model. There are many demonstrations that common intuitions about probability are flawed.</p>
 </section></section>
 <section>
 <section id="part-4-cui-bono-who-benefits" class="title-slide slide level1 center">
@@ -605,6 +610,7 @@ p_1 &amp;= P(\text{well either way}) + P(\text{helped})
 <div class="ask">
 <p>Suppose harming a patient counts twice as much as failing to help one. Is giving the program to everyone good on balance?</p>
 </div>
+<p>Extra: what if we replace the harm multiplier 2 with some other factor <span class="math inline">\(\lambda\)</span>?</p>
 </section>
 <section id="a-utility-for-each-type" class="slide level2" data-minutes="3">
 <h2>A utility for each type</h2>
@@ -621,7 +627,7 @@ W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt}) \, (u_h + u_d - u
 </div>
 </div>
 </section>
-<section id="unit-selection" class="slide level2 inverse" data-minutes="5">
+<section id="unit-selection" class="slide level2 inverse" data-minutes="4">
 <h2>Unit selection</h2>
 <p>An observational study of the same population: half chose the program; 90% of those who took it did well, 20% of those who declined.</p>
 <p>A hurt patient who took it did badly; a hurt patient who declined did well. So</p>
@@ -635,12 +641,14 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 </section>
 <section id="risk-or-benefit" class="slide level2" data-minutes="2">
 <h2>Risk or benefit</h2>
-<p><span class="math inline">\(X\)</span>: what is known about a patient.</p>
+<p>Covariates <span class="math inline">\(X\)</span>: what is known about a patient.</p>
 <ul>
 <li><strong>Rank by risk</strong>: who does badly without the program, <span class="math inline">\(P(Y(0) = 0 \mid X)\)</span>. A trial’s control arm estimates it; patients who declined the program may not.</li>
 <li><strong>Rank by benefit</strong>: the average effect among patients like this, <span class="math inline">\(E[Y(1) - Y(0) \mid X]\)</span>, which a trial identifies; or the chance the program helps a given patient, <span class="math inline">\(P(\text{helped} \mid X)\)</span>, which it only bounds.</li>
 </ul>
-<p>A chatbot feature raises the share of users who finish a task from 40% to 60% in an A/B test. Some users may be worse off with it, and the test cannot say how many.</p>
+<div class="ask">
+<p>Which values might motivate preferring one or the other?</p>
+</div>
 </section></section>
 <section>
 <section id="part-5-distributive-justice" class="title-slide slide level1 center">
@@ -670,6 +678,15 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 <p>Lamont and Favor (2017), “Distributive Justice,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 3 to 6, https://plato.stanford.edu/entries/justice-distributive/. Bidadanure and Axelsen (2025), “Egalitarianism,” <em>The Stanford Encyclopedia of Philosophy</em>, sections 6.1 and 6.2, https://plato.stanford.edu/entries/egalitarianism/. Sen (2000), “Merit and Justice,” chapter 1 of Arrow, Bowles and Durlauf (eds), <em>Meritocracy and Economic Inequality</em>, Princeton University Press.</p>
 </div>
 </section>
+<section id="your-rule" class="slide level2" data-minutes="4">
+<h2>Your rule</h2>
+<div class="ask">
+<p>A clinic can offer the program to 100 of its 200 patients. Write down a rule for choosing them, the value or values it serves, and one person who could object to it, and why.</p>
+</div>
+<blockquote>
+<p><strong>Who benefited from that choice being invisible? And would a more competent analyst have chosen differently?</strong></p>
+</blockquote>
+</section>
 <section id="the-course-as-value-conflicts" class="slide level2" data-minutes="2">
 <h2>The course as value conflicts</h2>
 <div class="ask">
@@ -683,15 +700,6 @@ P(\text{hurt}) \le P(\text{took, badly}) + P(\text{declined, well}) = 0.05 + 0.1
 <li><strong>Ownership.</strong> You have to choose, so choose, and defend it.</li>
 <li><strong>Leverage.</strong> What can be changed, and how?</li>
 </ul>
-</section>
-<section id="your-rule" class="slide level2" data-minutes="4">
-<h2>Your rule</h2>
-<div class="ask">
-<p>A clinic can offer the program to 100 of its 200 patients. Write down a rule for choosing them, the value or values it serves, and one person who could object to it, and why.</p>
-</div>
-<blockquote>
-<p><strong>Who benefited from that choice being invisible? And would a more competent analyst have chosen differently?</strong></p>
-</blockquote>
 
 
 </section></section>

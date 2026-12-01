@@ -323,7 +323,9 @@ E_P\big[u(o(a, \omega))\big] = \sum_{\omega \in \Omega} P(\omega)\, u\big(o(a, \
 $$
 This needs a sample space $\Omega$, a probability measure $P$ on it, and a
 utility $u$ on a scale where differences mean something, since the
-formula adds utilities weighted by probabilities.
+formula adds utilities weighted by probabilities. What if someone
+objects that utility functions cannot be measured, or that they do not
+exist?
 
 ### Utility from lotteries
 
@@ -414,11 +416,16 @@ discuss these objections themselves, as cluelessness, imprecise
 probabilities, ambiguity aversion and fanaticism, and argue that their
 conclusion survives each (sections 7 and 8).
 
+### The probability fallacy
+
 Longtermism is one illustrative example, not singled out as a
 particularly weak utilitarian argument. Any application of expected
 utility theory rests on a probability model, and that model is often
 left under-specified and untested, with no attempt to falsify it, and it
-may be unfalsifiable.
+may be unfalsifiable. People often apply probabilistic or expected
+utility reasoning haphazardly, using intuition only and not defining a
+proper mathematical model, and there are many demonstrations that common
+intuitions about probability are flawed.
 
 ## Cui bono? Who benefits?
 
@@ -500,7 +507,10 @@ utility of giving the program to everyone is
 $$
 W = u_h (p_1 - p_0) + u_a p_0 + u_n (1 - p_1) + P(\text{hurt})\,(u_h + u_d - u_a - u_n).
 $$
-With no further assumption, and with $p_0$ and $p_1$ strictly between 0
+$W$ is an average utility per patient; if the utilities measure
+well-being, it is utilitarian welfare per person. Li and Pearl (2019)
+call the same kind of average, with a payoff for each response type, a
+benefit function. With no further assumption, and with $p_0$ and $p_1$ strictly between 0
 and 1, the trial identifies $W$ only when the bracket is zero, the
 condition Li and Pearl (2019) call gain equality. An assumption can
 also settle it: if nobody is hurt, $P(\text{hurt}) = 0$. The usual utility, the change in the
@@ -570,7 +580,7 @@ ggplot(hb, aes(y = info)) +
 
 ### Risk or benefit
 
-Write $X$ for what is known about a patient. Ranking patients by
+Write $X$ for the covariates, what is known about a patient. Ranking patients by
 **risk**, how likely they are to do badly without the program,
 $P(Y(0) = 0 \mid X)$, uses one arm of the comparison. A trial's control
 arm estimates it; patients who declined the program may not, since in the
@@ -582,11 +592,7 @@ the program helps a given patient, $P(\text{helped} \mid X)$, which it
 only bounds. The rankings can pick different people, and a rule that
 ranks by risk in the name of benefit answers a different question: who
 would do badly without the program, rather than who the program would
-help.
-
-The same holds for an A/B test of a chatbot feature that raises the share
-of users who finish a task from 40% to 60%. Some users may be worse off
-with the feature, and the test cannot say how many.
+help. Which values might motivate preferring one or the other?
 
 ## Distributive justice
 
