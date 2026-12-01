@@ -14,10 +14,6 @@ execute:
 This is the student version of the class sheet. The exercises are for your own time; the class works through everything under "In class". Answers are revealed in class.
 :::
 
-```{r setup, include=FALSE}
-library(stats)
-```
-
 ## How this sheet works
 
 Exercises rederive or apply the lecture's results. Do them on your own
@@ -25,9 +21,9 @@ time; they are not worked in class. The class works the items under
 "In class," in that order, then what it can of "If there is time."
 The items in class need only this sheet.
 
-Every item is about a decision with too few places to go round: who
-gets one, by a score, a rule or a lottery, and what the choice says
-about what is valued. Each item ends by asking who bears the error,
+Most items are about who gets something that cannot go to everyone, or
+whether a program should go to everyone: by a score, a rule or a
+lottery, and what the choice says about what is valued. Each item ends by asking who bears the error,
 who gains from it going unnoticed, or who the choice could be
 justified to.
 
@@ -81,9 +77,9 @@ Three policies give three people these amounts of a good:
 
 | Policy | Person 1 | Person 2 | Person 3 |
 |:---|---:|---:|---:|
-| X | 9 | 9 | 9 |
-| Y | 16 | 16 | 4 |
-| Z | 49 | 1 | 0 |
+| J | 9 | 9 | 9 |
+| K | 16 | 16 | 4 |
+| L | 49 | 1 | 0 |
 
 (a) Which policy does each rule pick: the largest sum, the largest sum
 of square roots, the largest minimum?
@@ -99,8 +95,8 @@ chance of being each of the three people and maximizes their expected
 utility. Which policy do they pick if utility is the amount, and which
 if it is the square root of the amount?
 
-(e) Person 3 gets nothing under Z. Who decided the units in (c), and
-could policy Z be justified to person 3?
+(e) Person 3 gets nothing under L. Who decided the units in (c), and
+could policy L be justified to person 3?
 
 ::: {.callout-tip collapse="true" title="Hint 1"}
 For (d): an equal chance of being each person makes expected utility
@@ -109,19 +105,20 @@ the average over the three people.
 
 ### Exercise 3. Utility from a lottery
 
-A person cannot choose between £30 for sure and a ticket that pays
+A person is indifferent between £30 for sure and a ticket that pays
 £100 with probability 0.6 and nothing otherwise. Set
-$u(£0) = 0$ and $u(£100) = 1$.
+$u(\text{£0}) = 0$ and $u(\text{£100}) = 1$.
 
-(a) Find $u(£30)$, if the person ranks the two options by expected
-utility.
+(a) Find $u(\text{£30})$, if the person ranks the two options by
+expected utility.
 
 (b) Without asking anything more, would they prefer £60 for sure or
 the ticket? What are you assuming?
 
-(c) A second person cannot choose between £30 for sure and a ticket
-that pays £100 with probability 0.3. Which of the two is more averse
-to risk?
+(c) A second person is indifferent between £30 for sure and a ticket
+that pays £100 with probability 0.3. Would each of the two take a
+ticket that pays £100 with probability 0.45 over £30 for sure? Which of
+the two is more averse to risk, at these stakes?
 
 (d) Can you tell from this which of the two people would gain more
 from being given £30?
@@ -131,8 +128,8 @@ policy's outcomes come with no stated probabilities. Who supplies
 them, and who bears it if they are wrong?
 
 ::: {.callout-tip collapse="true" title="Hint 1"}
-For (d): the scale was fixed by choosing $u(£0) = 0$ and
-$u(£100) = 1$ for each person. Was that choice forced?
+For (d): the scale was fixed by choosing $u(\text{£0}) = 0$ and
+$u(\text{£100}) = 1$ for each person. Was that choice forced?
 :::
 
 ### Exercise 4. Bounds and a harm weight
@@ -187,7 +184,7 @@ the bounds overall. Do the same for the share helped.
 
 (d) The overall average effect is 18 points. Who gains if that is the
 only number reported? Is giving the program to group G only fair to
-the people in group H whom it would help?
+the people in group H who it would help?
 
 ::: {.callout-tip collapse="true" title="Hint 1"}
 For (b): the overall share hurt is $0.4$ times group G's share plus
@@ -234,7 +231,7 @@ service's director. Some details in them matter and some do not.
    names."
 3. "We compared 36 model specifications, including gradient boosting,
    random forests and penalized regression, and selected the most
-   accurate. On the 2024 records it is 84% accurate."
+   accurate. On the 2024 records it is 74% accurate."
 4. "Among past participants with the top fifth of scores, 81% were in
    work at six months, against 34% of those with the bottom fifth.
    Offering places to the highest scorers is where the course will do
@@ -262,17 +259,16 @@ service's director. Some details in them matter and some do not.
    contractor's score and 20% applications logged, so that every view
    is represented."
 
-(a) Extract 1. What does the score predict, and what does the service
-want? How could the two come apart, and who gains if they do?
+(a) Extract 1. What could go wrong here, and who gains if it does?
 
 (b) Extracts 2 and 4. Give two separate reasons why they do not show
 that the highest scorers are where the course does the most good.
 
-(c) Extract 3. Is 84% a fair estimate of how the score will do for
+(c) Extract 3. Is 74% a fair estimate of how the score will do for
 this year's applicants? Give more than one reason.
 
 (d) Extracts 5 and 6. Which variable would you question first, and
-why? What changes once people can see what moves their score?
+why? What do the two extracts together make possible?
 
 (e) Extract 7. What does it show, and what does it not show? What
 would you ask for before accepting its last sentence?
@@ -284,9 +280,9 @@ million"?
 council members asked for? Is "every view is represented" an answer or
 an excuse?
 
-(h) Which extract would you raise with the director first? Who
-benefited from that choice being invisible? And would a more competent
-analyst have chosen differently?
+(h) Which hidden choice in the extracts would you raise with the
+director first? Who benefited from that choice being invisible? And
+would a more competent analyst have chosen differently?
 
 ### Problem 2. No difference on average
 
@@ -327,16 +323,16 @@ principle:
 - **Luck**: places to those whose disadvantage is not of their own
   making.
 
+The reading's supplemental part sets out most of these principles.
+
 1. Make the strongest case for your principle for these places
    (4 min).
 2. What would you need to know to apply it, and could the service know
    it (3 min)?
-3. Give the strongest objection to your principle, and say who would
-   make it (3 min).
+3. Give the strongest objection to your principle, and name one
+   applicant who could reasonably make it (3 min).
 4. With the room: which principle would you choose, and who could it be
    justified to (4 min)?
-
-The reading's supplemental part sets out these principles.
 
 ## If there is time
 
