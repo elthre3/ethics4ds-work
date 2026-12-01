@@ -18,7 +18,7 @@ People disagree about which values are intrinsic. Privacy can be valued for itse
 
 Value **monism** holds that there is one ultimate value, which every other value serves or is part of. Value **pluralism** holds that there are several, none reducible to another or to a single higher value (Mason, 2023). The clearest monists are utilitarians who take well-being, pleasure or happiness to be the only thing good in itself. A pluralist might list well-being, knowledge, fairness, freedom and friendship, each good in its own right. A monist can agree that people value many different things, provided each is explained by the one ultimate value; a pluralist about the foundations denies that any such explanation exists.
 
-One argument for pluralism that Mason sets out is regret that remains after a choice that was correct. Suppose a hospital gives its last bed to the patient who will benefit most, and turns away a patient who has waited longest. If that was the right decision, a monist may say that the only loss was a smaller amount of the one good. Many people feel instead that something of a different kind was given up: a claim of fairness, set against a claim of benefit. Monists reply that such regret can be explained without plural values, for instance by who bears the loss, or by diminishing returns (Mason, 2023, section 3).
+One argument for pluralism that Mason sets out is regret that remains after a choice that was correct. Suppose a hospital gives its last bed to the patient who will benefit most, and turns away a patient who has waited longest. If that was the right decision, a monist may say that the only loss was a smaller amount of the one good. Many people feel instead that something of a different kind was given up: a claim of fairness, set against a claim of benefit. Monists reply that such regret can be explained without plural values, for instance by who bears the loss, or by diminishing returns (Mason, 2023, section 3.1).
 
 A single loss function is monist in form: every consideration is converted into one number. Fairness constraints, budget limits and requirements of consent are plural in form: they keep some values out of the trade.
 
@@ -26,7 +26,7 @@ A single loss function is monist in form: every consideration is converted into 
 
 ### Incommensurable and incomparable values
 
-Pluralism raises the question of how to choose when values conflict. Mason (2023, section 4) separates two claims. Two values are **incommensurable** if there is no common unit in which to measure them exactly. Two options are **incomparable** if none of "better than", "worse than" and "equally good" holds between them. The first does not imply the second. Two job offers, one better paid and the other more interesting, have no common unit, and a person can still judge that one of them is better.
+Pluralism raises the question of how to choose when values conflict. Chang (1997), as Mason (2023, section 4) reports, separates two claims that are often run together. Two values are **incommensurable** if there is no common unit in which to measure them exactly. Two options are **incomparable** if none of "better than", "worse than" and "equally good" holds between them. The first does not imply the second. Two job offers, one better paid and the other more interesting, have no common unit, and a person can still judge that one of them is better.
 
 The difference shows in what a number assumes. If one option is at least as good as another on every value, it dominates the other; if it is better on one value and worse on another, dominance says nothing. A score that adds two values with weights, $s = w_1 v_1 + w_2 v_2$, ranks every pair, including the pairs dominance leaves open, and its weights are an exchange rate: one unit of the first value is worth $w_1 / w_2$ units of the second. A ranking of every pair needs every pair to be comparable. A weighted score needs more, a common unit, and whoever chose the weights chose the unit.
 
@@ -52,7 +52,7 @@ a sum when there are finitely many states and an integral in general. The formul
 - a **probability measure** $P$ on it, satisfying the axioms: $P(E) \ge 0$ for every event $E$, $P(\Omega) = 1$, and $P(E_1 \cup E_2 \cup \cdots) = P(E_1) + P(E_2) + \cdots$ for disjoint events;
 - a **utility** $u$ on outcomes, on a scale where differences mean something, since the formula adds utilities weighted by probabilities.
 
-Where does such a scale come from? In von Neumann and Morgenstern's theory, as Briggs (2023, section 2.2) presents it, a person ranks lotteries, gambles whose probabilities are given. If the ranking satisfies the theory's axioms, there is a utility $u$ such that lotteries are ranked by their expected utility, and $u$ is unique up to $a u + c$ with $a > 0$. The scale is defined by the probabilities: an outcome $B$ lies halfway in utility between $A$ and $C$ when the person is indifferent between $B$ for sure and an even chance of $A$ or $C$. A ranking of sure outcomes alone gives only an order, and any increasing function of a utility that represents it represents it equally well.
+Where does such a scale come from? In von Neumann and Morgenstern's theory, as Briggs (2023, section 2.2) presents it, a person ranks lotteries, gambles whose probabilities are given. If the ranking satisfies the theory's axioms, there is a utility $u$ such that lotteries are ranked by their expected utility, and $u$ is unique up to $a u + c$ with $a > 0$. The scale is defined by the probabilities: an outcome $B$ lies halfway in utility between $A$ and $C$ when the person is indifferent between $B$ for sure and an even chance of $A$ or $C$. A ranking of sure outcomes alone gives only an order, and any strictly increasing function of a utility that represents it represents it equally well.
 
 So expected utility uses probability twice: to weight the states, and, through the lotteries, to define the utility scale itself. And any utility that represents a ranking requires the ranking to be complete, so that any two options compare, because any two numbers do. A pluralist who holds that some options are incomparable rejects completeness for values. The same assumption can fail for beliefs.
 
@@ -62,23 +62,23 @@ So expected utility uses probability twice: to weight the states, and, through t
 
 Knight (1921, part III, chapter VIII, paragraph 1) separated "the measurable uncertainty and an unmeasurable one", calling the first risk and the second uncertainty. Games of chance and randomized trials are on the measurable side: the measure comes from the symmetry of a die, or from the coin that assigned each person's treatment. Elsewhere an application of expected utility can lack what it needs in three different ways (the labels are this course's, not Knight's).
 
-1. **No sample space.** The possible outcomes cannot be listed in advance, so there is nothing for $P(\Omega) = 1$ to refer to.
+1. **The states are underspecified.** The possible outcomes cannot be listed in advance. A catch-all state, "everything else", always completes the list, and Greaves and MacAskill (2021, section 7.2) model unawareness that way; but the catch-all then needs a probability and a utility, and nothing grounds either.
 2. **A sample space but no grounded measure (optional reading).** Numbers that satisfy the axioms can be written down, but nothing ties them to frequencies, a design or a symmetry. In an example due to Ellsberg (1961), as Briggs (2023, section 3.2) presents it, an urn holds 30 red balls and 60 balls that are white or yellow in unknown proportion. Many people would rather bet on red than on white, and on white-or-yellow than on red-or-yellow. For someone maximizing expected utility, the first preference means $P(\text{red}) > P(\text{white})$, and the second means $P(\text{white}) + P(\text{yellow}) > P(\text{red}) + P(\text{yellow})$, so $P(\text{white}) > P(\text{red})$. No single probability measure fits both preferences.
-3. **A measure but no expectation.** A game that pays $2^k$ pounds with probability $2^{-k}$, for $k = 1, 2, \ldots$, has expected payoff $\sum_k 2^{-k} \, 2^k = 1 + 1 + \cdots$, which is infinite. More often an expectation exists but is decided by a tiny probability multiplied by an enormous value.
+3. **A measure but no finite expectation.** A game that pays $2^k$ pounds with probability $2^{-k}$, for $k = 1, 2, \ldots$, has expected payoff $\sum_k 2^{-k} \, 2^k = 1 + 1 + \cdots$, which is infinite. A concave utility can make this game's expected utility finite: with $u(x) = \log_2 x$ it is $\sum_k k \, 2^{-k} = 2$. If utility is unbounded, though, a game with larger prizes makes it infinite again; with $\log_2$, prizes of $2^{2^k}$ pounds do. More often an expectation exists but is decided by a tiny probability multiplied by an enormous value.
 
-**Summary:** Probabilities are well grounded for games of chance and randomized designs; elsewhere there may be no list of outcomes, no grounds for the numbers, or an expectation decided by a tail nobody can check.
+**Summary:** Probabilities are well grounded for games of chance and randomized designs; elsewhere the list of outcomes may end in a catch-all nobody can describe, the numbers may have no grounds, or an expectation may be infinite or decided by a tail nobody can check.
 
 ### Longtermism
 
 Greaves and MacAskill (2021, section 2) defend **axiological strong longtermism**: in the most important decisions facing agents today, every option that is near-best overall is near-best for the far future. Their argument is an expected-value calculation. Their main estimate of the expected number of future beings is $10^{24}$, with a low estimate of $10^{18}$ and a restricted one of $10^{14}$ (section 3). On the restricted estimate, they write, reducing the near-term risk of human extinction by one millionth of one percentage point is worth as much as saving a million lives (section 4.2): $10^{14} \times 10^{-8} = 10^{6}$. One of their main examples is artificial intelligence: they suggest that \$1 billion spent on the safety of artificial superintelligence would reduce existential risk by at least 0.001 percentage points, which on their main estimate is worth a trillion lives for every \$100 spent (section 4.3).
 
-The three ways a calculation can lack what it needs can each be asked of this one. What is the sample space: histories of the next billion years, listed how? What grounds a probability of $10^{-5}$ for the effect of a billion dollars, when no frequencies or designs bear on it? And the answer is decided by the size of the future multiplied by that probability, the least grounded number in the calculation.
+The three ways a calculation can lack what it needs can each be asked of this one. What are the states: histories of the next billion years, listed how, and what is in "everything else"? What grounds a probability of $10^{-5}$ for the effect of a billion dollars, when no frequencies or designs bear on it? And the answer is decided by the size of the future multiplied by that probability, the least grounded number in the calculation.
 
 The authors discuss these objections themselves, as cluelessness, imprecise probabilities, ambiguity aversion and fanaticism, and argue that their conclusion survives each. They argue, for instance, that their case needs only a lower bound on the benefits (section 7.2), and that avoiding fanaticism "might come at too high a price" (section 8). A Bayesian has a general reply: declining to state a probability does not avoid a choice, and whatever is chosen can be read as if some probabilities had been used.
 
 Longtermism is meant only as one illustrative example. It is not singled out here as a particularly weak utilitarian argument. Any application of expected utility theory rests on a probability model, and that model is often left under-specified and untested, with no attempt to falsify it, and it may be unfalsifiable. In data science and related fields, utilitarianism is the dominant ideology, and it is practiced without appropriate epistemic humility, often without recognizing that other stakeholders may have different values.
 
-**Summary:** A leading argument for longtermism multiplies an estimate of up to $10^{24}$ future beings by small changes in probability, including from spending on AI safety; it is one example of a general point, that every application of expected utility rests on a probability model that is seldom specified, tested or open to falsification.
+**Summary:** A leading argument for longtermism multiplies a main estimate of $10^{24}$ future beings by small changes in probability, including from spending on AI safety; it is one example of a general point, that every application of expected utility rests on a probability model that is often under-specified and untested, and may be unfalsifiable.
 
 ## Supplemental: principles of distribution
 
@@ -90,17 +90,17 @@ Welfare-based principles, of which utilitarianism is the best known, take welfar
 
 ### Priority to the worse off
 
-**Prioritarianism** holds that a benefit counts for more the worse off the person who receives it (Axelsen, 2025, section 6.1). It differs from valuing equality itself. Making the better off worse off, with no gain to anyone, reduces inequality, so someone who values equality for its own sake must count it as an improvement in one respect; a prioritarian need not, since it benefits nobody.
+**Prioritarianism** holds that a benefit counts for more the worse off the person who receives it (Bidadanure and Axelsen, 2025, section 6.1). It differs from valuing equality itself. Making the better off worse off, with no gain to anyone, reduces inequality, so someone who values equality for its own sake must count it as an improvement in one respect; a prioritarian need not, since it benefits nobody.
 
 ### Enough for everyone
 
-**Sufficientarianism** holds that what justice requires is that everyone has enough (Axelsen, 2025, section 6.2). Its critics object to its claim that inequalities above the threshold of enough do not matter to justice, and find it hard to locate a threshold that would justify absolute priority below it and no concern above it.
+**Sufficientarianism** holds that what justice requires is that everyone has enough (Bidadanure and Axelsen, 2025, section 6.2). Its critics object to its claim that inequalities above the threshold of enough do not matter to justice, and find it hard to locate a threshold that would justify absolute priority below it and no concern above it.
 
 ### The difference principle
 
 Rawls's second principle permits inequalities of income and wealth only if they are attached to positions open to all under fair equality of opportunity, and only if they work to the greatest benefit of the least advantaged (Lamont and Favor, 2017, section 3). If strict equality would leave the least advantaged best off, the principle requires equality; if some inequality, through its incentives, would raise their position further, it permits that inequality.
 
-Rawls argued for his principles by asking what people would choose behind a veil of ignorance, not knowing which position in society they would occupy. Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi argued that, with no other information, the parties should give themselves an equal chance of being anyone, and would then choose to maximize average utility. Rawls held that the parties have no basis, or only a very insecure one, for estimating such probabilities, and that the choice is grave and cannot be repeated; then it is rational to choose as if by maximin, making the worst position as good as possible. The disagreement is over where the probabilities come from.
+Rawls argued for his principles by asking what people would choose behind a veil of ignorance, not knowing which position in society they would occupy. Freeman (2023, section 6.2) sets out the dispute with Harsanyi. Harsanyi argued that, with no other information, the parties should give themselves an equal chance of being anyone, and would then choose to maximize average utility. Rawls held that it is rational to choose as if by maximin, making the worst position as good as possible, under three conditions: the parties have no basis, or only a very insecure one, for estimating such probabilities; the option maximin picks guarantees a minimum they can accept, so that what could be gained above it matters little to them; and the other options risk outcomes they could not accept. So Rawls and Harsanyi disagree about the probabilities, and about whether a gain above an acceptable minimum is worth the risk of an outcome nobody could accept.
 
 ### Luck egalitarianism
 
@@ -112,13 +112,15 @@ Desert-based principles hold that people deserve economic benefits for what they
 
 ### Merit
 
-Sen (2000) separates merit from desert. On the view of merit most common in economics, which he calls the incentive view, an action has merit because of the good it does, judged against what a society is trying to achieve (p. 8). Rewarding merit is then forward-looking and instrumental, and says nothing about what anyone deserves: a blackmailer may have to be paid to hand over documents without deserving the money (p. 13). A score used to hire or admit people is usually defended as a measure of merit. If Sen is right, what it measures has instrumental value: it is worth rewarding only through an objective that someone chose.
+Sen (2000) separates merit from desert. On the view of merit most common in economics, which he calls the incentive view, an action has merit because of the good it does, judged against what a society is trying to achieve. Rewarding merit is then forward-looking and instrumental, and says nothing about what anyone deserves: a blackmailer may have to be paid to hand over documents without deserving the money. A score used to hire or admit people is usually defended as a measure of merit. If Sen is right, what it measures has instrumental value: it is worth rewarding only through an objective that someone chose.
 
 ## References
 
-Axelsen, D. (2025). Egalitarianism. *The Stanford Encyclopedia of Philosophy*, first published 12 March 2025. <https://plato.stanford.edu/entries/egalitarianism/>
+Bidadanure, J., and Axelsen, D. (2025). Egalitarianism. *The Stanford Encyclopedia of Philosophy*, first published 12 March 2025. <https://plato.stanford.edu/entries/egalitarianism/>
 
 Briggs, R. A. (2023). Normative theories of rational choice: Expected utility. *The Stanford Encyclopedia of Philosophy*, first published 8 August 2014, substantive revision 18 September 2023. <https://plato.stanford.edu/entries/rationality-normative-utility/>
+
+Chang, R. (1997). Introduction. In R. Chang (Ed.), *Incommensurability, Incomparability, and Practical Reason* (pp. 1--34). Harvard University Press. As Mason (2023, section 4) presents it.
 
 Ellsberg, D. (1961). Risk, ambiguity, and the Savage axioms. *The Quarterly Journal of Economics*, 75(4), 643--669. <https://doi.org/10.2307/1884324>
 
@@ -140,6 +142,6 @@ Obermeyer, Z., Powers, B., Vogeli, C., and Mullainathan, S. (2019). Dissecting r
 
 Rawls, J. (1971). *A Theory of Justice*. Harvard University Press.
 
-Sen, A. (2000). Merit and justice. In K. Arrow, S. Bowles and S. Durlauf (Eds.), *Meritocracy and Economic Inequality* (pp. 5--16). Princeton University Press.
+Sen, A. (2000). Merit and justice. In K. Arrow, S. Bowles and S. Durlauf (Eds.), *Meritocracy and Economic Inequality* (chapter 1). Princeton University Press.
 
-von Neumann, J., and Morgenstern, O. (1947). *Theory of Games and Economic Behavior* (2nd ed.). Princeton University Press.
+von Neumann, J., and Morgenstern, O. (1944). *Theory of Games and Economic Behavior*. Princeton University Press.
