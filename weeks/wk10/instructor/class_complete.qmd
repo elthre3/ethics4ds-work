@@ -14,12 +14,12 @@ st313:
   week: 10
   session: class
   register: 1
-  segments:                        # sums to 80: 70 of material and 10 of slack; production 70 (88%). Plan: wk10-class.md (convenor, 1 December): a conceptual problem that needs no calculation, its parts drawing on earlier weeks and this one, not too easy, with irrelevant details; most students missed the lecture, so nothing in class assumes it. No "For next time": week 11 may be a guest lecture. Every item ends with who bears the error, who gains, or who the choice could be justified to (convenor, 26 October)
+  segments:                        # sums to 80: 80 of material and no slack; production 80 (100%); discussion 4 only if time is left. Plan: wk10-class.md (convenor, 1 December): a conceptual problem that needs no calculation, its parts drawing on earlier weeks and this one, not too easy, with irrelevant details; most students missed the lecture, so nothing in class assumes it. No "For next time": week 11 may be a guest lecture. Every item ends with who bears the error, who gains, or who the choice could be justified to (convenor, 26 October)
     - {label: "discussion 1, what do you value: three values alone; for itself or for what it brings, 'what for?' until you cannot answer; two values that pulled apart in a real choice; an answer or an excuse; who chose what a score leaves out", minutes: 12, mode: production, retrieves: [S2, S6]}
     - {label: "problem 1, places on a training course: nine extracts from a proposal and an email, with irrelevant details; eight parts, none naming the idea: measured and intended, who is missing, conditioning is not intervening, the best of many, proxies and luck, Goodhart's law, sufficiency against separation, what an expectation needs, need, benefit and desert under one score", minutes: 30, mode: production, retrieves: [S1, S2, S3, S4, S5, S6]}
     - {label: "problem 2, no difference on average: 55% attend in both arms; helped and stopped each 0 to 45%; by age, at least 10% each; reminders to under-65s only, 65%; is the age rule fair", minutes: 14, mode: production, retrieves: [S4], results: [R73, R76]}
-    - {label: "discussion 2, argue a principle for the 400 places: each group a different principle; what it needs to know; the strongest objection to it; who it could be justified to", minutes: 14, mode: production, retrieves: [S6]}
-    - {label: "slack: overrun, or discussion 3 under If there is time", minutes: 10, mode: exposition}
+    - {label: "discussion 2, chances nobody defined and things that may not compare (convenor, 1 December): a probability or expected value used with no stated model, perhaps none definable; two things put on one scale that may be incomparable; how many cases in the course so far; who gained and who bore the cost", minutes: 10, mode: production, retrieves: [S5, S6]}
+    - {label: "discussion 3, argue a principle for the 400 places: each group a different principle; what it needs to know; the strongest objection to it; who it could be justified to", minutes: 14, mode: production, retrieves: [S6]}
   history: []
   complications: []
   retrieves: [S1, S2, S3, S4, S5, S6]
@@ -419,7 +419,7 @@ digital skills, held at the central library on weekday mornings, and
 about 3,000 people registered as looking for work. It has hired a
 contractor to build a score to decide who is offered a place. Below are
 extracts from the contractor's proposal and from an email by the
-service's director. Some details in them matter and some do not.
+service's director.
 
 **From the proposal**
 
@@ -603,6 +603,74 @@ statistics settles (a) or (g): what counts as success, and how need is
 traded against benefit, are choices someone has to make and defend.
 :::
 
+### Discussion 2: chances nobody defined, things that may not compare
+
+An expected value needs the possible outcomes, a probability for each,
+and a value for each on one scale; Problem 1 (f) asked about one such
+value. A single scale assumes that any two options compare: one is
+better than the other, or they are equally good. Two options are
+**incomparable** if none of "better than", "worse than" and "equally
+good" holds between them. Problem 1 (g) put need, benefit and effort on
+one scale. A probability model and a single scale are often assumed
+without anyone saying so.
+
+1. Find a case where a probability, an expected value or an expected
+   utility was used to justify a decision, but nobody said what the
+   possible outcomes were or where the probabilities came from, and
+   perhaps nobody could have. What would someone have to state to make
+   the number well defined (3 min)?
+2. Find a case where two things were put on one scale, or traded at a
+   fixed rate, though they may be incomparable. What did the single
+   scale decide that nobody argued for (2 min)?
+3. How many cases of either kind can you find in the course so far,
+   from the first week to this one? List them as a group (3 min).
+4. Take one case from your list. Who gained from the missing model or
+   the forced comparison, and who bore the cost (2 min)?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- The two gaps are linked. Expected utility needs both a probability
+  model and one scale for every outcome, and the theory's completeness
+  axiom assumes that any two outcomes compare. Exercise 3's method works
+  only if a person can compare each outcome with some ticket.
+- A probability can always be defined as someone's degree of belief.
+  The questions are then whose belief it is, what it rests on, and why
+  the people affected should act on it.
+- Probabilities without a stated model, from the course: the nurse
+  Lucia de Berk, convicted partly on a "1 in 342 million" chance of
+  coincidence, computed from a model nobody stated (recomputed with
+  corrected data, it came out between about 1 in 9 and 1 in 50,
+  depending on how incident rates are assumed to vary between nurses),
+  and which would also need the prior probability that a nurse is a
+  murderer to say anything about her guilt; a risk score read as one
+  defendant's chance of rearrest, when it is a frequency among people
+  with similar scores, and who counts as similar is a choice; what a
+  driver would have paid had she been a man, which needs a causal model
+  of her unobserved traits that data cannot fully check; an ethics
+  code's "maximize probable benefits" for a study not yet run;
+  Problem 1 (f)'s "expected social value"; the veil of ignorance's equal chance of
+  being each person (Exercise 2 (d)), though no process could make
+  anyone someone else; and estimates of the chance of an AI catastrophe, or expected
+  values summed over vast numbers of future people.
+- Things put on one scale that may be incomparable: need, benefit and
+  effort at 40/40/20 (Problem 1 (g)); one person's utility added to
+  another's, which Exercise 2 (c) and Exercise 3 (d) show depends on a
+  choice of units; a cutoff on a risk score, which sets an exchange rate
+  between detaining someone who would not reoffend and releasing someone
+  who would; risks to research participants against benefits to others;
+  one benchmark average ranking models that are good at different
+  things; fairness against accuracy, drawn as points on one curve; and,
+  outside the course, lives against money.
+- Not every case is of this kind. Medical cost standing for how ill a
+  patient is was a proxy: the two could be compared, and the trouble
+  was that one was measured and the other intended. Telling the kinds
+  apart is part of the question.
+- These lists give more than ten cases and are not complete. Who gains:
+  often whoever needed the number to look settled, such as the
+  prosecution with "1 in 342 million" or the director with "£2.4
+  million". Who pays: the person the number was used against, who could
+  not see the model or the exchange rate to contest it.
+:::
+
 ### Problem 2. No difference on average
 
 A hospital sends text reminders to half of 2,400 patients due for a
@@ -640,7 +708,7 @@ being affected, and also 45% helped and 45% stopped.
 
 (b) For example: a reminder with the wrong time, or one that offers to
 rebook online and so invites putting it off; a patient who feels well
-reading it as optional; a message that causes anxiety.
+reading it as optional.
 
 (c) Under 65 the reminder adds 20 points: helped between 0.2 and
 $\min\{0.6, 0.6\} = 0.6$, stopped between 0 and
@@ -664,7 +732,7 @@ shows that at least 20% of patients 65 and over are among them; up to
 reminders.
 :::
 
-### Discussion 2: argue a principle
+### Discussion 3: argue a principle
 
 Return to the 400 places in Problem 1. Each group takes a different
 principle:
@@ -715,7 +783,7 @@ The reading's supplemental part sets out most of these principles.
 
 ## If there is time
 
-### Discussion 3: a model reads the statements
+### Discussion 4: a model reads the statements
 
 The contractor offers instead a language model that reads each
 applicant's written statement, "Why I want a place on this course,"

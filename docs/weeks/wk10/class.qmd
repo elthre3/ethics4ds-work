@@ -218,7 +218,7 @@ digital skills, held at the central library on weekday mornings, and
 about 3,000 people registered as looking for work. It has hired a
 contractor to build a score to decide who is offered a place. Below are
 extracts from the contractor's proposal and from an email by the
-service's director. Some details in them matter and some do not.
+service's director.
 
 **From the proposal**
 
@@ -284,6 +284,30 @@ an excuse?
 director first? Who benefited from that choice being invisible? And
 would a more competent analyst have chosen differently?
 
+### Discussion 2: chances nobody defined, things that may not compare
+
+An expected value needs the possible outcomes, a probability for each,
+and a value for each on one scale; Problem 1 (f) asked about one such
+value. A single scale assumes that any two options compare: one is
+better than the other, or they are equally good. Two options are
+**incomparable** if none of "better than", "worse than" and "equally
+good" holds between them. Problem 1 (g) put need, benefit and effort on
+one scale. A probability model and a single scale are often assumed
+without anyone saying so.
+
+1. Find a case where a probability, an expected value or an expected
+   utility was used to justify a decision, but nobody said what the
+   possible outcomes were or where the probabilities came from, and
+   perhaps nobody could have. What would someone have to state to make
+   the number well defined (3 min)?
+2. Find a case where two things were put on one scale, or traded at a
+   fixed rate, though they may be incomparable. What did the single
+   scale decide that nobody argued for (2 min)?
+3. How many cases of either kind can you find in the course so far,
+   from the first week to this one? List them as a group (3 min).
+4. Take one case from your list. Who gained from the missing model or
+   the forced comparison, and who bore the cost (2 min)?
+
 ### Problem 2. No difference on average
 
 A hospital sends text reminders to half of 2,400 patients due for a
@@ -306,7 +330,7 @@ What share attends? Is the decision fair to patients 65 and over? Who
 gains from "no difference" being the headline, and who would have
 borne the harm if reminders went to everyone?
 
-### Discussion 2: argue a principle
+### Discussion 3: argue a principle
 
 Return to the 400 places in Problem 1. Each group takes a different
 principle:
@@ -336,7 +360,7 @@ The reading's supplemental part sets out most of these principles.
 
 ## If there is time
 
-### Discussion 3: a model reads the statements
+### Discussion 4: a model reads the statements
 
 The contractor offers instead a language model that reads each
 applicant's written statement, "Why I want a place on this course,"

@@ -9,7 +9,8 @@ format:
 
 ## Keep or rush
 
-In class order. Planned total 70 of the 80 minutes. Most students
+In class order. Planned total 80 of the 80 minutes, with no slack: if
+an item runs over, use the last column. Most students
 missed the lecture, so nothing in class assumes it: every item works
 from the sheet alone.
 
@@ -17,12 +18,13 @@ from the sheet alone.
 |---|---:|---|---|
 | Discussion 1, what do you value? | 12 | Keep | Skip the pairs; go from the three values to two that pulled apart, then question 4 |
 | Problem 1, places on a training course: nine extracts, eight parts | 30 | Keep | Parts (b), (e), (g) and (h) only |
+| Discussion 2, chances nobody defined, things that may not compare | 10 | Keep | Questions 3 and 4 with the whole room |
 | Problem 2, no difference on average | 14 | Keep | (a), (c) and (d); keep the 65% in (d) |
-| Discussion 2, argue a principle | 14 | Rush | Three groups: most total good, priority to the worse off, equal chances; questions 1 and 4 |
+| Discussion 3, argue a principle | 14 | Rush | Three groups: most total good, priority to the worse off, equal chances; questions 1 and 4 |
 
 : {tbl-colwidths="[44,6,10,40]"}
 
-Minimum class: discussion 1 to its last question, Problem 1's parts (b), (e), (g) and (h), and Problem 2's (a), (c) and (d).
+Minimum class: discussion 1 to its last question, Problem 1's parts (b), (e), (g) and (h), Discussion 2's questions 3 and 4, and Problem 2's (a), (c) and (d).
 
 ## If you read on
 
@@ -53,10 +55,23 @@ Minimum class: discussion 1 to its last question, Problem 1's parts (b), (e), (g
 - Part (e) recalls the fairness criteria. The extract shows roughly
   sufficiency for the score; the question is the offer at the cutoff.
   If the room does not reach it, ask the hint's question.
+- Discussion 2 follows from Problem 1 (f) and (g), and asks students
+  to look back over the whole course. Push for more than five cases. The
+  answer box lists cases without week numbers; by week: 1, Lucia de
+  Berk's "1 in 342 million"; 3, the Menlo Report's "maximize probable
+  benefits" and its weighing of risks against benefits; 4, medical cost
+  for illness, a proxy and not this kind; 7, a COMPAS decile read as one
+  defendant's chance, a cutoff as an exchange rate between errors, and
+  fairness criteria against accuracy or profit; 8, the counterfactual
+  driver; 9, a benchmark average; 10, longtermism and AI risk, the veil, adding
+  utilities across people, and Problem 1 (f) and (g). A group that
+  lists a proxy should say why it is a different problem. If a student
+  says any probability can be defined as a degree of belief, agree, and
+  ask whose belief and why the people affected should act on it.
 - Problem 2 needs only the four kinds of patient, which hint 1 gives.
   Let the room find that as many are helped as are stopped before
   opening it. The 2,400 patients and the 4p a text do not matter.
-- Discussion 2: seven principles; with fewer groups, drop luck and
+- Discussion 3: seven principles; with fewer groups, drop luck and
   enough for everyone. Each group argues for its principle and then
   against it, naming an applicant who could object. The reading's
   supplemental part describes most of them. In question 4, push for a
