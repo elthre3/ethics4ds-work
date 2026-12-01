@@ -1,0 +1,83 @@
+---
+title: "Teacher note: week 10 class"
+subtitle: "For class teachers"
+format:
+  html:
+    toc: false
+    embed-resources: true
+---
+
+## Keep or rush
+
+In class order. Planned total 80 of the 80 minutes, with no slack: if
+an item runs over, use the last column. Most students
+missed the lecture, so nothing in class assumes it: every item works
+from the sheet alone.
+
+| Item | Min | | If short |
+|---|---:|---|---|
+| Discussion 1, what do you value? | 12 | Keep | Skip the pairs; go from the three values to two that pulled apart, then question 4 |
+| Problem 1, places on a training course: nine extracts, eight parts | 30 | Keep | Parts (b), (e), (g) and (h) only |
+| Discussion 2, chances nobody defined, things that may not compare | 10 | Keep | Questions 3 and 4 with the whole room |
+| Problem 2, no difference on average | 14 | Keep | (a), (c) and (d); keep the 65% in (d) |
+| Discussion 3, argue a principle | 14 | Rush | Three groups: most total good, priority to the worse off, equal chances; questions 1 and 4 |
+
+: {tbl-colwidths="[44,6,10,40]"}
+
+Minimum class: discussion 1 to its last question, Problem 1's parts (b), (e), (g) and (h), Discussion 2's questions 3 and 4, and Problem 2's (a), (c) and (d).
+
+## If you read on
+
+- Open the
+  [complete class sheet](https://ethics4ds.com/teachers/wk10/class_complete.html)
+  on screen: green boxes are hints, blue boxes are answers and
+  directions. The exercises at the top are for students' own time.
+- Discussion 1 sets up the rest. Keep question 3 on choices they actually faced, and
+  push on the last sentence: when one value lost, was that the right
+  answer, or a way of not deciding? Question 4 leads into Problem 1.
+- Problem 1 tests recognizing ideas from the whole course in a new
+  setting; the parts do not name them, and that is deliberate. Some
+  details are irrelevant (the duplicate records, the model families,
+  the course rating), and a student who spends time on one has learned
+  something. Others matter more than they look: "weekday mornings"
+  decides who can attend and finish, and "within two percentage points"
+  means little without the counts. Give groups 3 minutes to read the
+  extracts, then (a) and (b) for everyone, then two of the parts from (c)
+  to (g) per group so every part is taken, then (h) together. Open a
+  hint only for a group that is stuck. Each solution opens by naming
+  the lens or the idea; ask groups to name it before you open the box.
+- Part (a) is the job center and its placement rate from "What's the
+  score?" (week 4) in a new form, cream skimming included; a student who
+  recalls it should still say what the bonus adds.
+- Part (c): extract 2 already shows that the 74% was measured on records
+  the model was built from. What the extracts leave open is how the 36
+  versions were compared; the answer should say to ask.
+- Part (e) recalls the fairness criteria. The extract shows roughly
+  sufficiency for the score; the question is the offer at the cutoff.
+  If the room does not reach it, ask the hint's question.
+- Discussion 2 follows from Problem 1 (f) and (g), and asks students
+  to look back over the whole course. Push for more than five cases. The
+  answer box lists cases without week numbers; by week: 1, Lucia de
+  Berk's "1 in 342 million"; 3, the Menlo Report's "maximize probable
+  benefits" and its weighing of risks against benefits; 4, medical cost
+  for illness, a proxy and not this kind; 7, a COMPAS decile read as one
+  defendant's chance, a cutoff as an exchange rate between errors, and
+  fairness criteria against accuracy or profit; 8, the counterfactual
+  driver; 9, a benchmark average; 10, longtermism and AI risk, the veil, adding
+  utilities across people, and Problem 1 (f) and (g). A group that
+  lists a proxy should say why it is a different problem. If a student
+  says any probability can be defined as a degree of belief, agree, and
+  ask whose belief and why the people affected should act on it.
+- Problem 2 needs only the four kinds of patient, which hint 1 gives.
+  Let the room find that as many are helped as are stopped before
+  opening it. The 2,400 patients and the 4p a text do not matter.
+- Discussion 3: seven principles; with fewer groups, drop luck and
+  enough for everyone. Each group argues for its principle and then
+  against it, naming an applicant who could object. The reading's
+  supplemental part describes most of them. In question 4, push for a
+  named person the choice would have to be justified to, and for what
+  that person would say.
+- Every item ends with a question about who bears the error, who
+  gains, or who the choice could be justified to. A group that has an
+  answer and skips that question has not finished.
+- The sheet has no task for next time.
