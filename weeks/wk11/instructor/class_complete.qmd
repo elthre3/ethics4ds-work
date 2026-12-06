@@ -35,8 +35,10 @@ exam asks: two of the practice questions, answered alone and then
 marked. Then a start on the group project, made in the room, with
 other students to test the plan on.
 
-Bring the practice questions. Questions 1 to 5 are for your own time.
-Nothing in class is handed in.
+Bring the practice questions and the project instructions. The sheet
+has no exercises or answers of its own: questions 6 and 7 of the
+practice questions are marked in class, and questions 1 to 5 are for
+your own time. Nothing in class is handed in.
 
 Each item ends by asking who bears the error, who gains, or who a
 choice could be justified to. The project asks the same of the system
@@ -59,17 +61,15 @@ your group writes about.
    would object to it?
 
 ::: {.callout-note .answer title="Some directions" collapse="true"}
-- Mark from the solutions to the practice questions, sent to class
-  teachers separately. Do not put them on the screen; read out what
-  each part needs and let students check their own.
-- In question 6, the most common loss is a sentence that names the
-  right idea and does not answer the question asked: "this is
-  confounding" earns less than naming the common cause and the design
-  that removes it. Each part has one answer; say what it is.
+- Mark from the solutions to the practice questions and the note on
+  marking them in class, both sent to class teachers separately. Do
+  not put the solutions on the screen; read out what each part needs
+  and let students check their own.
+- The common loss is a sentence that names an idea and does not
+  answer the question asked. Each part has one answer; say what it is.
 - In question 7, take two volunteers' answers and mark them aloud,
-  sentence by sentence, against the printed marking. Pick one answer
-  for each choice if you can: either choice can earn full marks.
-- Question 4 asks who the choice could be justified to. Push for a
+  sentence by sentence, against the marking printed in the question.
+- The last step asks who the choice could be justified to. Push for a
   named group and what they would say.
 :::
 
@@ -89,20 +89,16 @@ your group writes about.
      bound, a calculation, a simulation?
    - Which two options might you choose between?
    - What do you need to find out, and where will you look?
-3. Of the two options, which could you justify to the people the
-   system decides about, and which only to the people who run it?
+3. Among the people the system decides about, who would you need to
+   hear from before choosing between your two options?
 
 ::: {.callout-note .answer title="Some directions" collapse="true"}
 - Settle groups first. Ask the convenor before the class what to do
   with a group of two or four.
-- Walk round. A group that cannot answer "what decision does it make,
-  and about who?" has a topic, not a system; ask them to name one
-  decision and one person it is made about.
-- A kind of system, not one example: the project expects groups to
-  combine several sources. A group that has found one well-documented
-  case can use it as the anchor.
-- The project is written without AI tools. If a group asks, say so,
-  and point them to the instructions for what that includes.
+- Walk around. A group that cannot answer "what decision does it
+  make, and about who?" has a topic, not a system; ask them to name
+  one decision and one person it is made about.
+- Questions about the project's rules go to the project instructions.
 :::
 
 ### Discussion 2: two groups meet
@@ -113,10 +109,10 @@ Pair up with another group.
    chose, the decision it makes, one course idea you will use and
    what it shows about this system, and the formal ideas you might
    use.
-2. The other group then asks one question you could not answer from
-   what you said (2 min each).
+2. The other group then asks one question that it could not answer
+   from what it heard (2 min each).
 3. What evidence would change your mind about the option you are
-   leaning toward?
+   leaning toward, and who bears the cost if you are wrong?
 
 ::: {.callout-note .answer title="Some directions" collapse="true"}
 - Keep time: 3 minutes to say, 2 to ask, then swap.
@@ -124,15 +120,14 @@ Pair up with another group.
   you will find?", "what would the number look like if the system did
   nothing?", "is that a measure of what you care about, or of what is
   easy to count?"
-- Question 3 is the start of the choice the project asks for. A group
+- The last step is the start of the choice the project asks for. A group
   that cannot name any evidence that would change its mind has not
   yet found two options that are both defensible.
 :::
 
 ### Discussion 3: with the room
 
-Three or four groups say where they have got to. For each, the room
-asks:
+Three or four groups say where they are. For each, the room asks:
 
 - Is the kind of system narrow enough to research in a few weeks?
 - Does each course idea show something about this system, or is it
@@ -149,20 +144,16 @@ decided about?
   healthcare"); course ideas listed and not used; formal ideas the
   argument does not need (a graph drawn and never referred to); two
   options of which one is a straw man.
-- The project's marking gives the same weight to five things: the
-  system, the course ideas, the formal ideas, the choice, and the
-  sources and writing. Remind groups that each must be easy to find
-  in the report, under a heading or in bold.
 :::
 
 ## If there is time
 
 ### A further short answer
 
-Your teacher gives one more three-sentence question in the form of
-question 7. Answer it alone, then the room marks two answers aloud.
+A further short answer, from your teacher. Answer it alone; the room
+then marks two answers aloud.
 
 ::: {.callout-note .answer title="Some directions" collapse="true"}
-The wording is in the note sent to class teachers with the solutions
-to the practice questions. Mark it as question 7 was marked.
+The question and its marking are in the note on marking the practice
+questions in class, sent to class teachers with the solutions.
 :::

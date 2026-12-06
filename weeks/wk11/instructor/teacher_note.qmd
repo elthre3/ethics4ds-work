@@ -11,13 +11,14 @@ format:
 
 In class order. Planned total 75 of the 80 minutes, with 5 of slack.
 The lecture this week is a guest's, so nothing in class assumes it.
-Students bring the practice questions; you mark from their solutions,
-sent to you separately with a note holding the extra question. Nothing
-is handed in.
+Students bring the practice questions and the project instructions;
+bring paper copies of both for those who forget. You mark from the
+practice questions' solutions and a note on marking them in class,
+both sent to you separately. Nothing is handed in.
 
 | Item | Min | | If short |
 |---|---:|---|---|
-| Practice: questions 6 and 7, alone, in pairs, marked with the room | 30 | Keep | Question 6 only, attempted and marked; show question 7's marking without the attempt |
+| Practice: questions 6 and 7, alone, in pairs, marked with the room | 30 | Keep | Question 6 only, attempted and marked; read out question 7's marking without the attempt |
 | Discussion 1, start your project: groups of three, the eight questions | 23 | Keep | The first four questions and the last |
 | Discussion 2, two groups meet | 10 | Keep | Each group says its system and decision only; one question each |
 | Discussion 3, with the room | 12 | Rush | Two groups |
@@ -42,16 +43,16 @@ to someone outside the group.
   loss is a sentence that names an idea and does not answer the
   question asked. Then mark two volunteers' question 7 aloud.
 - Discussion 1: settle groups of three first (ask the convenor before
-  the class about leftovers). Walk round; a group that cannot name one
+  the class about leftovers). Walk around; a group that cannot name one
   decision and one person it is made about has a topic, not a system.
 - Discussion 2: keep time, 3 minutes to say and 2 to ask, then swap.
 - Discussion 3: choose groups whose plans show a common problem, and
   name it: too broad, ideas named and not used, formal ideas the
   argument does not need, a straw-man option.
-- The project is written without AI tools. If students ask, say so
-  and point them to the instructions.
-- If there is time: the extra three-sentence question, from the note
-  sent with the solutions, marked as question 7 was.
+- Questions about the project's rules go to the project
+  instructions.
+- If there is time: the further short answer, from the note on
+  marking the practice questions, marked as question 7 was.
 - Every item ends with a question about who bears the error, who
   gains, or who a choice could be justified to. A group that has an
   answer and skips that question has not finished.

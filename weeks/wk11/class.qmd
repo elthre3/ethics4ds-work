@@ -18,8 +18,10 @@ exam asks: two of the practice questions, answered alone and then
 marked. Then a start on the group project, made in the room, with
 other students to test the plan on.
 
-Bring the practice questions. Questions 1 to 5 are for your own time.
-Nothing in class is handed in.
+Bring the practice questions and the project instructions. The sheet
+has no exercises or answers of its own: questions 6 and 7 of the
+practice questions are marked in class, and questions 1 to 5 are for
+your own time. Nothing in class is handed in.
 
 Each item ends by asking who bears the error, who gains, or who a
 choice could be justified to. The project asks the same of the system
@@ -57,8 +59,8 @@ your group writes about.
      bound, a calculation, a simulation?
    - Which two options might you choose between?
    - What do you need to find out, and where will you look?
-3. Of the two options, which could you justify to the people the
-   system decides about, and which only to the people who run it?
+3. Among the people the system decides about, who would you need to
+   hear from before choosing between your two options?
 
 ### Discussion 2: two groups meet
 
@@ -68,15 +70,14 @@ Pair up with another group.
    chose, the decision it makes, one course idea you will use and
    what it shows about this system, and the formal ideas you might
    use.
-2. The other group then asks one question you could not answer from
-   what you said (2 min each).
+2. The other group then asks one question that it could not answer
+   from what it heard (2 min each).
 3. What evidence would change your mind about the option you are
-   leaning toward?
+   leaning toward, and who bears the cost if you are wrong?
 
 ### Discussion 3: with the room
 
-Three or four groups say where they have got to. For each, the room
-asks:
+Three or four groups say where they are. For each, the room asks:
 
 - Is the kind of system narrow enough to research in a few weeks?
 - Does each course idea show something about this system, or is it
@@ -91,6 +92,6 @@ decided about?
 
 ### A further short answer
 
-Your teacher gives one more three-sentence question in the form of
-question 7. Answer it alone, then the room marks two answers aloud.
+A further short answer, from your teacher. Answer it alone; the room
+then marks two answers aloud.
 
