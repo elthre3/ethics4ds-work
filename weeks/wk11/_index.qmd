@@ -1,0 +1,5 @@
+## Week 11: Practice and project planning
+
+The class works questions of the kind the exam asks, marks them, and then starts the group project: each group chooses a kind of data-driven system or study and tries its plan out on other students.
+
+**Class:** [class sheet](weeks/wk11/class.html) ([.qmd](https://ethics4ds.com/weeks/wk11/class.qmd){download="class.qmd"})

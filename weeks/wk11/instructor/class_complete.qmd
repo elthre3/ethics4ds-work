@@ -1,0 +1,168 @@
+---
+title: "Practice and project planning"
+subtitle: "Class"
+author: "Joshua Loftus"
+format:
+  html:
+    toc: true
+# ---- instructor-side front matter (CONTRACT.md), nested under st313: so that Quarto
+# ---- ignores it (Quarto reserves top-level keys such as `history`); stripped from output
+st313:
+  week: 11
+  session: class
+  register: 1
+  segments:                        # sums to 80: 75 of material and 5 of slack; production 75 (94%). Plan: wk11-class.md (convenor, 6 December): the lecture is a guest's, so the course supplies no slides or notes; the class is 30 minutes on two practice questions and 45 on starting the group project, talked through, with nothing written or handed in. Nothing from the practice questions is in this file: students bring them, and teachers mark from the solutions sent to them. Every item ends with who bears the error, who gains, or who the choice could be justified to (convenor, 26 October)
+    - {label: "practice: questions 6 and 7 of the practice questions, alone in silence (12), pairs compare and mark (6), the marking with the room (12); who could question 7's choice be justified to", minutes: 30, mode: production, retrieves: [S1, S2, S3, S4, S5, S6]}
+    - {label: "discussion 1, start your project: groups of three (5), the eight questions talked through (18); who you would have to justify your choice to", minutes: 23, mode: production, retrieves: [S6]}
+    - {label: "discussion 2, two groups meet: each says its system, decision, one course idea and its formal ideas; the other asks one question; what would change your mind", minutes: 10, mode: production, retrieves: [S6]}
+    - {label: "discussion 3, with the room: three or four plans; narrow enough, ideas used and not only named, formal ideas the argument needs, two options both defensible to the people decided about", minutes: 12, mode: production, retrieves: [S2, S6]}
+    - {label: "slack: overrun", minutes: 5, mode: exposition}
+  history: []
+  complications: []
+  retrieves: [S1, S2, S3, S4, S5, S6]
+  lenses: [A, B, C, D, E, F]
+  readings: []
+  results: []
+  assumes: [ST102]
+  solutions: complete             # this file carries teacher directions only; the practice questions' solutions are not in the repository
+# ---------------------------------------------------------------------------------
+---
+
+## How this sheet works
+
+The class has two parts. First, practice at the kind of question the
+exam asks: two of the practice questions, answered alone and then
+marked. Then a start on the group project, made in the room, with
+other students to test the plan on.
+
+Bring the practice questions. Questions 1 to 5 are for your own time.
+Nothing in class is handed in.
+
+Each item ends by asking who bears the error, who gains, or who a
+choice could be justified to. The project asks the same of the system
+your group writes about.
+
+## In class
+
+### Practice: questions 6 and 7
+
+1. Alone, in silence (12 min): answer questions 6 and 7 of the
+   practice questions as you would in the exam. Write no more
+   sentences than each part asks for.
+2. In pairs (6 min): swap answers. For each part of question 6, does
+   your partner's sentence answer the question that was asked, or
+   only name an idea? Mark your partner's question 7 against the
+   marking printed in the question.
+3. With the room (12 min): your teacher goes through the marking.
+   Check your own answers as you go.
+4. In question 7, who could your choice be justified to, and who
+   would object to it?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Mark from the solutions to the practice questions, sent to class
+  teachers separately. Do not put them on the screen; read out what
+  each part needs and let students check their own.
+- In question 6, the most common loss is a sentence that names the
+  right idea and does not answer the question asked: "this is
+  confounding" earns less than naming the common cause and the design
+  that removes it. Each part has one answer; say what it is.
+- In question 7, take two volunteers' answers and mark them aloud,
+  sentence by sentence, against the printed marking. Pick one answer
+  for each choice if you can: either choice can earn full marks.
+- Question 4 asks who the choice could be justified to. Push for a
+  named group and what they would say.
+:::
+
+### Discussion 1: start your project
+
+1. Form groups of three for the project (5 min).
+2. Talk through these questions (18 min). Nothing needs to be written
+   down. If your group has no topic yet, start from one of the kinds
+   of system listed in the project instructions.
+   - What kind of system or study?
+   - What decision does it make or inform, and about who?
+   - What does it measure, and what is that meant to stand for?
+   - Who gains and who loses when it is wrong?
+   - Which three course ideas might you use, and what might each one
+     show?
+   - What formal ideas could you use: a graph, a table of rates, a
+     bound, a calculation, a simulation?
+   - Which two options might you choose between?
+   - What do you need to find out, and where will you look?
+3. Of the two options, which could you justify to the people the
+   system decides about, and which only to the people who run it?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Settle groups first. Ask the convenor before the class what to do
+  with a group of two or four.
+- Walk round. A group that cannot answer "what decision does it make,
+  and about who?" has a topic, not a system; ask them to name one
+  decision and one person it is made about.
+- A kind of system, not one example: the project expects groups to
+  combine several sources. A group that has found one well-documented
+  case can use it as the anchor.
+- The project is written without AI tools. If a group asks, say so,
+  and point them to the instructions for what that includes.
+:::
+
+### Discussion 2: two groups meet
+
+Pair up with another group.
+
+1. Each group in turn (3 min each): say what kind of system you
+   chose, the decision it makes, one course idea you will use and
+   what it shows about this system, and the formal ideas you might
+   use.
+2. The other group then asks one question you could not answer from
+   what you said (2 min each).
+3. What evidence would change your mind about the option you are
+   leaning toward?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Keep time: 3 minutes to say, 2 to ask, then swap.
+- Good questions from the other group: "who is missing from the data
+  you will find?", "what would the number look like if the system did
+  nothing?", "is that a measure of what you care about, or of what is
+  easy to count?"
+- Question 3 is the start of the choice the project asks for. A group
+  that cannot name any evidence that would change its mind has not
+  yet found two options that are both defensible.
+:::
+
+### Discussion 3: with the room
+
+Three or four groups say where they have got to. For each, the room
+asks:
+
+- Is the kind of system narrow enough to research in a few weeks?
+- Does each course idea show something about this system, or is it
+  only named?
+- Would the argument change if the formal ideas were taken out?
+- Are both options defensible, or is one there to be knocked down?
+
+Last: which of your two options could be defended to the people it is
+decided about?
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+- Choose groups whose plans show the common problems, and say which
+  problem each shows: a topic too broad to research ("AI in
+  healthcare"); course ideas listed and not used; formal ideas the
+  argument does not need (a graph drawn and never referred to); two
+  options of which one is a straw man.
+- The project's marking gives the same weight to five things: the
+  system, the course ideas, the formal ideas, the choice, and the
+  sources and writing. Remind groups that each must be easy to find
+  in the report, under a heading or in bold.
+:::
+
+## If there is time
+
+### A further short answer
+
+Your teacher gives one more three-sentence question in the form of
+question 7. Answer it alone, then the room marks two answers aloud.
+
+::: {.callout-note .answer title="Some directions" collapse="true"}
+The wording is in the note sent to class teachers with the solutions
+to the practice questions. Mark it as question 7 was marked.
+:::
