@@ -33,24 +33,26 @@ your group writes about.
 
 1. Alone, in silence (12 min): answer questions 6 and 7 of the
    practice questions as you would in the exam. Write no more
-   sentences than each part asks for.
+   sentences than each part asks for. Question 7 uses a result from
+   question 4; your teacher gives it to you at the start.
 2. In pairs (6 min): swap answers. For each part of question 6, does
    your partner's sentence answer the question that was asked, or
    only name an idea? Mark your partner's question 7 against the
    marking printed in the question.
 3. With the room (12 min): your teacher goes through the marking.
-   Check your own answers as you go.
-4. In question 7, who could your choice be justified to, and who
-   would object to it?
+   Check your own answers as you go. Last: in question 7, who could
+   your choice be justified to, and who would object to it?
 
 ### Discussion 1: start your project
 
 1. Form groups of three for the project (5 min).
-2. Talk through these questions (18 min). Nothing needs to be written
-   down. If your group has no topic yet, start from one of the kinds
-   of system listed in the project instructions.
+2. Talk through these questions (18 min), then the one after the
+   list. Nothing needs to be written down. If your group has no topic
+   yet, start from one of the kinds of system listed in the project
+   instructions.
    - What kind of system or study?
-   - What decision does it make or inform, and about who?
+   - What decision does it make or inform, who makes it, and who does
+     it affect?
    - What does it measure, and what is that meant to stand for?
    - Who gains and who loses when it is wrong?
    - Which three course ideas might you use, and what might each one
@@ -59,7 +61,8 @@ your group writes about.
      bound, a calculation, a simulation?
    - Which two options might you choose between?
    - What do you need to find out, and where will you look?
-3. Among the people the system decides about, who would you need to
+
+   Last: among the people the system affects, who would you need to
    hear from before choosing between your two options?
 
 ### Discussion 2: two groups meet
@@ -71,22 +74,25 @@ Pair up with another group.
    what it shows about this system, and the formal ideas you might
    use.
 2. The other group then asks one question that it could not answer
-   from what it heard (2 min each).
-3. What evidence would change your mind about the option you are
-   leaning toward, and who bears the cost if you are wrong?
+   from what it heard (1 min each).
+3. Together (2 min): for each group's two options, who has the
+   strongest case for each? Which factual assumption could change
+   the choice, and what disagreement would remain if everyone agreed
+   on the facts?
 
 ### Discussion 3: with the room
 
 Three or four groups say where they are. For each, the room asks:
 
-- Is the kind of system narrow enough to research in a few weeks?
+- Is the kind of system narrow enough to research in the time you
+  have?
 - Does each course idea show something about this system, or is it
   only named?
 - Would the argument change if the formal ideas were taken out?
 - Are both options defensible, or is one there to be knocked down?
 
-Last: which of your two options could be defended to the people it is
-decided about?
+Last: for each of your two options, what is the best argument you
+could give to the people it affects?
 
 ## If there is time
 
