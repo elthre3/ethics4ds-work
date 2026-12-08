@@ -11,12 +11,13 @@ st313:
   week: 11
   session: class
   register: 1
-  segments:                        # sums to 80: 72 of material and 8 of slack; production 72 (90%). Plan: wk11-class.r3.md (convenor, 8 December): the lecture is a guest's, so the course supplies no slides or notes; short questions with one clear answer or several to rank, in varied settings; project plans, alone or in groups; open discussion of the plans; a closing exercise on the hardest ethical challenge of a student's first years at work. Teacher directions are in the teacher note, so the class sheet with solutions shows only solutions. The problems and discussion 1 end with who bears a cost, who gains, or who a choice could be justified to (convenor, 26 October); discussion 2 is open (convenor, 8 December) and discussion 3 ends on goals and habits
+  segments:                        # sums to 80: 76 of material and 4 of slack; production 76 (95%). Plan: wk11-class.r3.md and the convenor's addition of 8 December, 16:41 (two open-ended questions in the style of ST310's week 11 seminar problem 3, answers ranked by how directly they address the core of the question): the lecture is a guest's, so the course supplies no slides or notes; short questions with one clear answer or several to rank, in varied settings; project plans, alone or in groups; open discussion of the plans; a closing exercise on the hardest ethical challenge of a student's first years at work. Teacher directions are in the teacher note, so the class sheet with solutions shows only solutions. The problems and discussion 1 end with who bears a cost, who gains, or who a choice could be justified to (convenor, 26 October); discussion 2 is open (convenor, 8 December) and discussion 3 ends on goals and habits
     - {label: "problem 1, short questions: alone, parts (a) to (g) (13), check the clear answers (3), rank the candidates for (f) and (g) and answer (h) (6); who bears the cost if the weakest candidate goes in the report", minutes: 22, mode: production, retrieves: [S1, S2, S3, S5, S6]}
-    - {label: "discussion 1, plan your project, alone or in project groups: nine questions; who in the affected group you would need to hear from", minutes: 15, mode: production, retrieves: [S6]}
-    - {label: "discussion 2, initial plans: open discussion with the room", minutes: 10, mode: production, retrieves: [S6]}
+    - {label: "problem 2, what do these have in common: alone, one of two pairs (3), the room ranks answers read aloud (5); who is hurt when the similarity goes unnoticed", minutes: 8, mode: production, retrieves: [S2, S3, S5, S6]}
+    - {label: "discussion 1, plan your project, alone or in project groups: nine questions; who in the affected group you would need to hear from", minutes: 13, mode: production, retrieves: [S6]}
+    - {label: "discussion 2, initial plans: open discussion with the room", minutes: 8, mode: production, retrieves: [S6]}
     - {label: "discussion 3, your hardest case: alone (6), pairs (8), alone (5), room (6); goals and habits to start now", minutes: 25, mode: production, retrieves: [S6]}
-    - {label: "slack: overrun", minutes: 8, mode: exposition}
+    - {label: "slack: overrun", minutes: 4, mode: exposition}
   history: []
   complications: []
   retrieves: [S1, S2, S3, S4, S5, S6]
@@ -36,7 +37,8 @@ future work. Nothing is handed in.
 
 Problem 1 mixes questions with one clear answer and questions with
 several acceptable answers, some better than others. For those, write
-your own answer before you open the candidates. Answers are shown in
+your own answer before you open the candidates. Problem 2 asks an
+open question; many answers are right, and the room ranks them. Answers are shown in
 class. The practice questions are for your own time.
 
 The problems and the first discussion end by asking who bears a cost,
@@ -230,9 +232,108 @@ firm, whose engagement figures rise.
 A full answer names who bears the cost and who gains.
 :::
 
+### Problem 2: what do these have in common?
+
+Choose one of the two pairs. Alone (3 min), name a similarity between
+the two ideas in two or three sentences. Then the room hears some
+answers and ranks them (5 min): which says most directly what the two
+have in common?
+
+(a) The impossibility result for fairness criteria, and value
+pluralism.
+
+(b) A proxy outcome, such as health-care cost standing in for health
+need, and an analysis of complete cases only.
+
+::: {.callout-tip .answer collapse="true" title="Hint"}
+For each idea, say what question it answers or what it shows, and
+under what condition. Then compare.
+:::
+
+::: {.callout-note .answer title="Solution to (a)" collapse="true"}
+Answers from strongest to weakest, each true:
+
+1. Both say that things we want cannot all be had, so a choice remains
+   that the analysis cannot make for us. When base rates differ between
+   groups, a predictor whose false positive rate is strictly between 0
+   and 1 cannot have both equal error rates and calibration by group;
+   plural values, such as need and benefit, can conflict with no
+   common measure to settle it. The similarity stops at the condition:
+   the impossibility holds only when base rates differ and prediction
+   is imperfect, while pluralism holds whatever the data. This answer
+   says what each idea is about, names the shared point, gives an
+   instance of each, and says where the similarity stops.
+2. Both force a choice in which something someone values is given up,
+   and each says what: an error-rate criterion or calibration; need or
+   benefit. Instances, but no limit.
+3. In both, giving one thing up can be the right choice and still a
+   loss to the people who valued it. True and to the point, but
+   without instances it could describe any hard decision.
+4. Both mean that a single score or criterion takes a side, whether or
+   not it says so. True, but it describes a consequence, not what the
+   two ideas share.
+5. In both, more data does not settle the disagreement. True, but a
+   property, not the reason.
+6. Both come up when deciding what is fair. True of the topic, not of
+   the ideas.
+
+Common errors: "both show there is no right answer", which is too
+strong, since each leaves choices that can be defended, and treating
+pluralism as an excuse is the mistake the notes warn about; "the
+impossibility result shows fairness is impossible", which drops its
+condition; "one is mathematical and the other philosophical", which is
+a difference offered as a similarity.
+:::
+
+::: {.callout-note .answer title="Solution to (b)" collapse="true"}
+Answers from strongest to weakest, each true:
+
+1. Both make an analysis answer a different question from the one
+   intended, in a direction set by who is affected, and neither shows
+   up in how well the model fits the data it has. Cost understates
+   need for patients who receive less care; complete cases misstate
+   the average when the people with holes in their records differ from
+   the rest. The similarity stops at what goes wrong: a proxy changes
+   what is recorded about everyone, a column, while complete cases
+   change who is in the data, rows; checking a proxy needs the
+   intended outcome for some people, and checking complete cases needs
+   to know about the people left out.
+2. Both make the data answer a different question from the one asked,
+   with an instance of each. Mechanism and instances, but no limit.
+3. Both can make a model accurate on the data it has and wrong for a
+   group of people. True, and says who bears it, but not why.
+4. Neither shows up in the model's accuracy or in cross-validation on
+   the same data. True, but a symptom, not the mechanism.
+5. Both can lead to some groups being treated worse than others. True,
+   but says nothing about either idea.
+6. Both are kinds of bias. A shared word.
+
+A tool-only answer, such as "both can be checked against a small
+sample of full records", moves up if it says why: the full records
+give the intended outcome for the proxy, and the people left out for
+complete cases. Common errors: "both are fixed by collecting more
+data", which is too strong, since more of the same data repeats the
+proxy and the selection; "both are measurement error", which confuses
+them with random noise; "a proxy affects only some people", a
+difference that is also wrong.
+:::
+
+(c) For the pair you chose, who is hurt when an analyst does not see
+what the two have in common?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+For (a): the people on the side of whichever criterion or value is
+given up without anyone saying so, such as the group whose error rates
+differ under a calibrated score. For (b): the people the proxy or the
+sample understates, such as patients who received less care, or people
+whose records were incomplete.
+
+A full answer names a specific group and says why it is hurt.
+:::
+
 ### Discussion 1: plan your project
 
-Alone or in your project groups (15 min), talk through these questions.
+Alone or in your project groups (13 min), talk through these questions.
 Nothing needs to be written down. If you have no topic yet, start from
 a kind of system such as a risk score, a recommender, a benchmark, a
 screening check, an experiment on users, or a kind of published study.
@@ -256,7 +357,7 @@ screening check, an experiment on users, or a kind of published study.
 ### Discussion 2: initial plans
 
 Open discussion of groups' initial plans, with questions and feedback
-from the room (10 min).
+from the room (8 min).
 
 ### Discussion 3: your hardest case
 
@@ -279,7 +380,7 @@ a few years.
 
 ## If there is time
 
-### Problem 2: more short questions
+### Problem 3: more short questions
 
 (a) A government scores proposed conservation projects as
 $0.5 \times \text{species protected} + 0.5 \times \text{local jobs}$,

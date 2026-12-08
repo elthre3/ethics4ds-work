@@ -19,7 +19,8 @@ future work. Nothing is handed in.
 
 Problem 1 mixes questions with one clear answer and questions with
 several acceptable answers, some better than others. For those, write
-your own answer before you open the candidates. Answers are shown in
+your own answer before you open the candidates. Problem 2 asks an
+open question; many answers are right, and the room ranks them. Answers are shown in
 class. The practice questions are for your own time.
 
 The problems and the first discussion end by asking who bears a cost,
@@ -109,9 +110,25 @@ the candidates and rank them, best first.
 in the report, who bears the cost, and who gains from the problem going
 unnoticed?
 
+### Problem 2: what do these have in common?
+
+Choose one of the two pairs. Alone (3 min), name a similarity between
+the two ideas in two or three sentences. Then the room hears some
+answers and ranks them (5 min): which says most directly what the two
+have in common?
+
+(a) The impossibility result for fairness criteria, and value
+pluralism.
+
+(b) A proxy outcome, such as health-care cost standing in for health
+need, and an analysis of complete cases only.
+
+(c) For the pair you chose, who is hurt when an analyst does not see
+what the two have in common?
+
 ### Discussion 1: plan your project
 
-Alone or in your project groups (15 min), talk through these questions.
+Alone or in your project groups (13 min), talk through these questions.
 Nothing needs to be written down. If you have no topic yet, start from
 a kind of system such as a risk score, a recommender, a benchmark, a
 screening check, an experiment on users, or a kind of published study.
@@ -135,7 +152,7 @@ screening check, an experiment on users, or a kind of published study.
 ### Discussion 2: initial plans
 
 Open discussion of groups' initial plans, with questions and feedback
-from the room (10 min).
+from the room (8 min).
 
 ### Discussion 3: your hardest case
 
@@ -158,7 +175,7 @@ a few years.
 
 ## If there is time
 
-### Problem 2: more short questions
+### Problem 3: more short questions
 
 (a) A government scores proposed conservation projects as
 $0.5 \times \text{species protected} + 0.5 \times \text{local jobs}$,
