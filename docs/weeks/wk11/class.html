@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Joshua Loftus">
+
+<title>Practice and project planning – ethics 4 data science</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-bb5ce4f09c3d713477d34b1921f208f7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title"><i class="fa-solid fa-chart-simple fa-large" aria-label="chart-simple"></i> ethics 4 data science</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-references" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">references</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-references">    
+        <li>
+    <a class="dropdown-item" href="https://www.bitbybitbook.com/en/1st-ed/ethics/">
+ <span class="dropdown-text">Bit by Bit</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://fairmlbook.org/">
+ <span class="dropdown-text">Fairness and Machine Learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://data-feminism.mitpress.mit.edu/">
+ <span class="dropdown-text">Data Feminism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://rss.org.uk/RSS/media/News-and-publications/Publications/Reports%20and%20guides/A-Guide-for-Ethical-Data-Science-Final-Oct-2019.pdf">
+ <span class="dropdown-text">RSS Guidelines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice">
+ <span class="dropdown-text">ASA Guidelines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.acm.org/code-of-ethics">
+ <span class="dropdown-text">ACM Guidelines</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text"><i class="fa-solid fa-house fa-large" aria-label="house"></i> content</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text"><i class="fa-solid fa-user fa-large" aria-label="user"></i> about</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#how-this-sheet-works" id="toc-how-this-sheet-works" class="nav-link active" data-scroll-target="#how-this-sheet-works">How this sheet works</a></li>
+  <li><a href="#in-class" id="toc-in-class" class="nav-link" data-scroll-target="#in-class">In class</a>
+  <ul class="collapse">
+  <li><a href="#problem-1-short-questions" id="toc-problem-1-short-questions" class="nav-link" data-scroll-target="#problem-1-short-questions">Problem 1: short questions</a></li>
+  <li><a href="#problem-2-what-do-these-have-in-common" id="toc-problem-2-what-do-these-have-in-common" class="nav-link" data-scroll-target="#problem-2-what-do-these-have-in-common">Problem 2: what do these have in common?</a></li>
+  <li><a href="#discussion-1-plan-your-project" id="toc-discussion-1-plan-your-project" class="nav-link" data-scroll-target="#discussion-1-plan-your-project">Discussion 1: plan your project</a></li>
+  <li><a href="#discussion-2-initial-plans" id="toc-discussion-2-initial-plans" class="nav-link" data-scroll-target="#discussion-2-initial-plans">Discussion 2: initial plans</a></li>
+  <li><a href="#discussion-3-your-hardest-case" id="toc-discussion-3-your-hardest-case" class="nav-link" data-scroll-target="#discussion-3-your-hardest-case">Discussion 3: your hardest case</a></li>
+  </ul></li>
+  <li><a href="#if-there-is-time" id="toc-if-there-is-time" class="nav-link" data-scroll-target="#if-there-is-time">If there is time</a>
+  <ul class="collapse">
+  <li><a href="#problem-3-more-short-questions" id="toc-problem-3-more-short-questions" class="nav-link" data-scroll-target="#problem-3-more-short-questions">Problem 3: more short questions</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Practice and project planning</h1>
+<p class="subtitle lead">Class</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Joshua Loftus </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This is the student version of the class sheet. The exercises are for your own time; the class works through everything under “In class”. Answers are revealed in class.</p>
+</div>
+</div>
+<section id="how-this-sheet-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-this-sheet-works">How this sheet works</h2>
+<p>The class has three parts: short questions of the kind the exam asks, a start on the group project, and a last exercise about your own future work. Nothing is handed in.</p>
+<p>Problem 1 mixes questions with one clear answer and questions with several acceptable answers, some better than others. For those, write your own answer before you open the candidates. Problem 2 asks an open question; many answers are right, and the room ranks them. Answers are shown in class. The practice questions are for your own time.</p>
+<p>The problems and the first discussion end by asking who bears a cost, who gains, or who a choice could be justified to. The last discussion asks what you will do.</p>
+</section>
+<section id="in-class" class="level2">
+<h2 class="anchored" data-anchor-id="in-class">In class</h2>
+<section id="problem-1-short-questions" class="level3">
+<h3 class="anchored" data-anchor-id="problem-1-short-questions">Problem 1: short questions</h3>
+<p>Alone (13 min), answer parts (a) to (g) in a sentence or two each. Then check parts (a) to (e) against the answers (3 min). In pairs, rank the candidates for (f) and (g), and answer (h) (6 min).</p>
+<ol type="a">
+<li><p>A regulator uses an algorithm to choose factories for pollution inspections. The vendor says: “Of the factories our algorithm flags, 90% turn out to be breaking the limits.” People living near a factory that is breaking the limits ask: of factories breaking the limits, what share does the algorithm miss? Which rate is that? Suppose the share of factories breaking the limits is higher in one region than in another, and the vendor’s figure is 90% in both. Can the rate the residents ask about, and the share of factories within the limits that are flagged anyway, both be the same in the two regions?</p></li>
+<li><p>A bank tests a new credit-scoring model on loan applicants from low-income areas first, because they are cheaper to recruit. If the model works, the bank will use it mainly for customers in wealthier areas. Every applicant in the test gave informed and freely given consent, and nobody in the test turned out worse off than under the old model. What objection is left that neither the consent nor “nobody turned out worse off” answers?</p></li>
+<li><p>A police force reports that the gap in arrest rates between residents of two neighborhoods “disappears once the number of times each person was stopped is controlled for.” Suppose the neighborhood a person lives in affects how often they are stopped, and that being stopped more often makes an arrest more likely. What does the comparison at equal numbers of stops estimate? Does it show that where someone lives has no effect on whether they are arrested?</p></li>
+<li><p>A government ranks its regions by GDP per head. A critic says the ranking’s only problem is that regional GDP is measured badly. Suppose instead that it is measured exactly. In one region, many people choose to work four days a week and spend the fifth caring for family or volunteering. How does the ranking count that choice, and what does it show about the critic’s claim?</p></li>
+<li><p>A health insurer charges more to customers who smoke and to customers with a family history of heart disease. Take the view that people should bear the costs of their choices but not of their circumstances. Which of the two charges does the view accept? One customer started smoking at 14, in a home where everyone smoked. What does that case show about the view?</p></li>
+<li><p>A food bank network sends deliveries to neighborhoods in proportion to the number of visits each had last year. Write one sentence on the most important problem with this rule. Then open the candidates and rank them, best first.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (f): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (f): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. Neighborhoods could inflate their visit counts to get more deliveries.</li>
+<li>B. Visits depend on how much food arrived the year before, so the rule sends food where it went before, and a missed neighborhood stays missed.</li>
+<li>C. Visits are a proxy for need, and every proxy is imperfect.</li>
+<li>D. Visits depend on whether a food bank is nearby, so a neighborhood with great need but no food bank nearby has few visits.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="7" type="a">
+<li>A randomized test finds that a new feed design raises users’ time on the app by 4%, and the product lead concludes that “users prefer the new design.” Write one sentence on the best objection. Then open the candidates and rank them, best first.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (g): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (g): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. The average can hide users who are worse off with the new design.</li>
+<li>B. The users who saw the new design may differ from those who did not.</li>
+<li>C. Time on the app is what was measured, not whether users prefer the design; a design that is harder to put down also raises it.</li>
+<li>D. The rise may come from novelty: users explore a new design, and the effect may fade.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="8" type="a">
+<li>Choose (f) or (g). If the weakest candidate is the answer that goes in the report, who bears the cost, and who gains from the problem going unnoticed?</li>
+</ol>
+</section>
+<section id="problem-2-what-do-these-have-in-common" class="level3">
+<h3 class="anchored" data-anchor-id="problem-2-what-do-these-have-in-common">Problem 2: what do these have in common?</h3>
+<p>Choose one of the two pairs. Alone (3 min), name a similarity between the two ideas in two or three sentences. Then the room hears some answers to one pair and ranks them (5 min): which says most directly what the two have in common? Last, the room answers (c) (2 min).</p>
+<ol type="a">
+<li><p>The impossibility result for fairness criteria, and value pluralism.</p></li>
+<li><p>A proxy outcome, such as health-care cost standing in for health need, and an analysis of complete cases only.</p></li>
+<li><p>For the pair you chose, who bears the cost when the problem the two share goes unnoticed, and who gains?</p></li>
+</ol>
+</section>
+<section id="discussion-1-plan-your-project" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-1-plan-your-project">Discussion 1: plan your project</h3>
+<p>Alone or in your project groups (13 min), talk through these questions. Nothing needs to be written down. If you have no topic yet, start from a kind of system such as a risk score, a recommender, a benchmark, a screening check, an experiment on users, or a kind of published study.</p>
+<ol type="1">
+<li>What kind of system or study?</li>
+<li>What decision does it make or inform, who makes it, and who does it affect?</li>
+<li>What does it measure, and what is that meant to stand for?</li>
+<li>Who gains and who loses when it is wrong?</li>
+<li>Which three course ideas might you use, and what might each one show?</li>
+<li>What formal ideas could you use: a graph, a table of rates, a bound, a calculation, a simulation?</li>
+<li>The project ends with a choice between two options that could each be defended, such as two designs, two rules, or using the system and not using it. What might your two options be?</li>
+<li>What do you need to find out, and where will you look?</li>
+<li>Among the people the system affects, who would you need to hear from before choosing between your two options?</li>
+</ol>
+</section>
+<section id="discussion-2-initial-plans" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-2-initial-plans">Discussion 2: initial plans</h3>
+<p>Open discussion of groups’ initial plans, with questions and feedback from the room (8 min).</p>
+</section>
+<section id="discussion-3-your-hardest-case" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-3-your-hardest-case">Discussion 3: your hardest case</h3>
+<ol type="1">
+<li>Alone, in writing (6 min). Imagine yourself a year or two into the career you hope for. What ethical challenge might you face in that role that would be the hardest for you to handle? It might be one where doing the right thing could really cost you, or one where it is very uncertain what the right thing is. Be specific about the role and the situation, and leave out real names.</li>
+<li>In pairs (8 min). Share as much as you want to, and no more. Ask each other: what makes it hard?</li>
+<li>Alone, in writing (5 min). What can you start doing now, in terms of goals or habits, to become the sort of person you would want to be in that scenario? Keep what you write.</li>
+<li>With the room (6 min). Volunteers share a goal or a habit, not their scenario.</li>
+</ol>
+<p>Ask yourself the same questions again when you have been in a job for a few years.</p>
+</section>
+</section>
+<section id="if-there-is-time" class="level2">
+<h2 class="anchored" data-anchor-id="if-there-is-time">If there is time</h2>
+<section id="problem-3-more-short-questions" class="level3">
+<h3 class="anchored" data-anchor-id="problem-3-more-short-questions">Problem 3: more short questions</h3>
+<ol type="a">
+<li>A government scores proposed conservation projects as <span class="math inline">\(0.5 \times \text{species protected} + 0.5 \times \text{local jobs}\)</span>, each scored from 0 to 100, and calls the score “balanced.” What has it decided without saying so? Write one sentence, then open the candidates and rank them, best first.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (a): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (a): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. That species and jobs matter equally.</li>
+<li>B. An exchange rate: how many points of jobs one point of species is worth; how much each then decides depends on how widely projects differ on it.</li>
+<li>C. That species protected and jobs created can be put on one scale at all.</li>
+<li>D. That the two scores measure species and jobs accurately.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li><p>An orchestra fills its places by blind audition: candidates play behind a screen and the best playing wins. Some candidates could never afford lessons. The orchestra says it treats everyone the same. In what sense is that true? What would it do differently if it held that differences in playing caused by unequal access to lessons should be discounted?</p></li>
+<li><p>A city defends each of its speed cameras: at each site, the injuries the camera prevents are worth more than the fines drivers pay. A critic replies that once cities follow the rule of putting a camera wherever that sum comes out ahead, drivers learn where cameras are, slow down only there, and speed up between them to make up time. The city and the critic are judging two different things. What are they, and why can they give different answers?</p></li>
+<li><p>A benchmark of 10,000 items gives a model a score of 71.2%, with a 95% interval of <span class="math inline">\(\pm 0.9\)</span> points computed from the items. Rewording the prompt in ways that should not matter moves the score by about 3 points. Would a benchmark of 100,000 items give an interval that accounts for how much the score depends on the prompt’s wording?</p></li>
+<li><p>Choose (b) or (c). Who bears the cost of the choice the orchestra or the city made, and who could it be justified to?</p></li>
+</ol>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ethics4ds\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

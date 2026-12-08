@@ -1,0 +1,540 @@
+---
+title: "Practice and project planning"
+subtitle: "Class"
+author: "Joshua Loftus"
+format:
+  html:
+    toc: true
+# ---- instructor-side front matter (CONTRACT.md), nested under st313: so that Quarto
+# ---- ignores it (Quarto reserves top-level keys such as `history`); stripped from output
+st313:
+  week: 11
+  session: class
+  register: 1
+  segments:                        # sums to 80: 78 of material and 2 of slack; production 78 (98%). Plan: wk11-class.r3.md and the convenor's addition of 8 December, 16:41 (an open-ended question in the style of ST310's week 11 seminar problem 3, two pairs to choose from, answers ranked by how directly they address the core of the question): the lecture is a guest's, so the course supplies no slides or notes; short questions with one clear answer or several to rank, in varied settings; project plans, alone or in groups; open discussion of the plans; a closing exercise on the hardest ethical challenge of a student's first years at work. Teacher directions are in the teacher note, so the class sheet with solutions shows only solutions. The problems and discussion 1 end with who bears a cost, who gains, or who a choice could be justified to (convenor, 26 October); discussion 2 is open (convenor, 8 December) and discussion 3 ends on goals and habits
+    - {label: "problem 1, short questions: alone, parts (a) to (g) (13), check the clear answers (3), rank the candidates for (f) and (g) and answer (h) (6); who bears the cost if the weakest candidate goes in the report", minutes: 22, mode: production, retrieves: [S1, S2, S3, S5, S6]}
+    - {label: "problem 2, what do these have in common: alone, one of two pairs (3), the room ranks answers to one pair (5), then (c) (2); who bears the cost when the shared problem goes unnoticed", minutes: 10, mode: production, retrieves: [S2, S3, S5, S6]}
+    - {label: "discussion 1, plan your project, alone or in project groups: nine questions; who in the affected group you would need to hear from", minutes: 13, mode: production, retrieves: [S6]}
+    - {label: "discussion 2, initial plans: open discussion with the room", minutes: 8, mode: production, retrieves: [S6]}
+    - {label: "discussion 3, your hardest case: alone (6), pairs (8), alone (5), room (6); goals and habits to start now", minutes: 25, mode: production, retrieves: [S6]}
+    - {label: "slack: overrun", minutes: 2, mode: exposition}
+  history: []
+  complications: []
+  retrieves: [S1, S2, S3, S4, S5, S6]
+  lenses: [A, B, C, D, E, F]
+  readings: []
+  results: []
+  assumes: [ST102]
+  solutions: complete
+# ---------------------------------------------------------------------------------
+---
+
+## How this sheet works
+
+The class has three parts: short questions of the kind the exam asks,
+a start on the group project, and a last exercise about your own
+future work. Nothing is handed in.
+
+Problem 1 mixes questions with one clear answer and questions with
+several acceptable answers, some better than others. For those, write
+your own answer before you open the candidates. Problem 2 asks an
+open question; many answers are right, and the room ranks them. Answers are shown in
+class. The practice questions are for your own time.
+
+The problems and the first discussion end by asking who bears a cost,
+who gains, or who a choice could be justified to. The last discussion
+asks what you will do.
+
+## In class
+
+### Problem 1: short questions
+
+Alone (13 min), answer parts (a) to (g) in a sentence or two each.
+Then check parts (a) to (e) against the answers (3 min). In pairs, rank
+the candidates for (f) and (g), and answer (h) (6 min).
+
+(a) A regulator uses an algorithm to choose factories for pollution
+inspections. The vendor says: "Of the factories our algorithm flags,
+90% turn out to be breaking the limits." People living near a factory
+that is breaking the limits ask: of factories breaking the limits,
+what share does the algorithm miss? Which rate is that? Suppose the
+share of factories breaking the limits is higher in one region than in
+another, and the vendor's figure is 90% in both. Can the rate the
+residents ask about, and the share of factories within the limits that
+are flagged anyway, both be the same in the two regions?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+The residents ask about
+$P(\text{not flagged} \mid \text{breaking the limits})$, the false
+negative rate. No: with equal PPV and different shares of factories
+breaking the limits, the false negative and false positive rates cannot
+both be equal, since
+$\text{FPR} = \frac{p}{1-p} \cdot \frac{1 - \text{PPV}}{\text{PPV}} \cdot (1 - \text{FNR})$,
+and equal PPV and FNR make the FPRs differ by the ratio of the regions'
+odds.
+
+A full answer names the false negative rate (or writes it as that
+conditional probability) and says no, because the shares differ. A
+remark that the missed rate is hard to measure, since factories that
+are not flagged are not inspected, is correct and earns credit.
+:::
+
+(b) A bank tests a new credit-scoring model on loan applicants from
+low-income areas first, because they are cheaper to recruit. If the
+model works, the bank will use it mainly for customers in wealthier
+areas. Every applicant in the test gave informed and freely given
+consent, and nobody in the test turned out worse off than under the
+old model. What objection is left that neither the consent nor
+"nobody turned out worse off" answers?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+Who carries the burdens of the test and who gets its benefits: one
+group gives its data and bears the risks of being tested, whether or
+not they came to pass, and another group gets the benefit. Consent
+answers whether each person agreed, and "nobody worse off" answers
+whether anyone was harmed; neither says whether it was fair to choose
+this group to bear the test for that one.
+
+A full answer says the burdens fall on one group and the benefits on
+another. "Justice" is a fair name for it; naming it is not required.
+:::
+
+(c) A police force reports that the gap in arrest rates between
+residents of two neighborhoods "disappears once the number of times
+each person was stopped is controlled for." Suppose the neighborhood a
+person lives in affects how often they are stopped, and that being
+stopped more often makes an arrest more likely. What does the
+comparison at equal numbers of stops estimate? Does it show that where
+someone lives has no effect on whether they are arrested?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+On its own, an association: among people stopped equally often,
+arrest rates do not differ by neighborhood. It can be read as the effect
+of neighborhood on arrest that does not go through stops, a direct
+effect, only under assumptions: nothing unmeasured, such as age, affects
+both where people live and arrest, and nothing unmeasured, such as what
+a person was doing, affects both stops and arrest, since stops would
+then be a collider. Either way, it does not show that neighborhood has
+no effect: the effect through stops, which the question supposes, is
+left out, and that path is where a difference in policing between the
+neighborhoods would act.
+
+A full answer says no, because the path through stops is left out, and
+either names the direct effect with an assumption it needs, or says
+that the comparison on its own is an association that settles neither
+the direct nor the total effect.
+:::
+
+(d) A government ranks its regions by GDP per head. A critic says the
+ranking's only problem is that regional GDP is measured badly. Suppose
+instead that it is measured exactly. In one region, many people choose
+to work four days a week and spend the fifth caring for family or
+volunteering. How does the ranking count that choice, and what does it
+show about the critic's claim?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+As a worse result for the region, although its people chose what they
+value more. GDP is valued for what it brings, so a ranking by GDP ranks
+by a means, and measuring GDP exactly does not change that. The critic
+treats the problem as measurement, when the outcome being measured is
+itself only a stand-in for what matters.
+
+A full answer says the ranking counts the choice against the region,
+and that the problem is what is measured, not how well. A remark that
+GDP does not count unpaid care or volunteering at all earns credit.
+:::
+
+(e) A health insurer charges more to customers who smoke and to
+customers with a family history of heart disease. Take the view that
+people should bear the costs of their choices but not of their
+circumstances. Which of the two charges does the view accept? One
+customer started smoking at 14, in a home where everyone smoked. What
+does that case show about the view?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+The view accepts the charge for smoking, a choice, and rejects the
+charge for family history, a circumstance. The customer who started at
+14 shows that the line is hard to draw: the habit began as a child, in
+circumstances nobody chose, and addiction makes it less of a choice
+since. Whether the charge counts against her depends on how far back
+the cause is traced, a judgment the view does not make for us.
+
+A full answer gives the two verdicts, and says that in the second case
+the view needs a rule for where choice ends and circumstance begins.
+Calling her smoking a circumstance, or a choice, earns full marks if
+the answer also says what the other reading would be.
+:::
+
+(f) A food bank network sends deliveries to neighborhoods in
+proportion to the number of visits each had last year. Write one
+sentence on the most important problem with this rule. Then open the
+candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (f): open after writing your own"}
+- A. Neighborhoods could inflate their visit counts to get more
+  deliveries.
+- B. Visits depend on how much food arrived the year before, so the
+  rule sends food where it went before, and a missed neighborhood
+  stays missed.
+- C. Visits are a proxy for need, and every proxy is imperfect.
+- D. Visits depend on whether a food bank is nearby, so a neighborhood
+  with great need but no food bank nearby has few visits.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+B or D first, then A, then C. B and D each name a way visits come
+apart from need: D through access, B through the rule's own past
+choices, which shape next year's data, so the error lasts. Either can
+be argued for first place; B says why the problem does not fix itself,
+but it assumes deliveries drive visits. A could happen, but it assumes
+bad faith and is not the main problem. C is true of every measure, so
+it says nothing about this one.
+
+A full answer puts B or D first, says why, and says why C tells the
+network nothing.
+:::
+
+(g) A randomized test finds that a new feed design raises users' time
+on the app by 4%, and the product lead concludes that "users prefer
+the new design." Write one sentence on the best objection. Then open
+the candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (g): open after writing your own"}
+- A. The average can hide users who are worse off with the new
+  design.
+- B. The users who saw the new design may differ from those who did
+  not.
+- C. Time on the app is what was measured, not whether users prefer
+  the design; a design that is harder to put down also raises it.
+- D. The rise may come from novelty: users explore a new design, and
+  the effect may fade.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+C first, then A and D in either order, then B. C goes to the core:
+time on the app stands in for what the product lead claims, and it can
+rise without it. A and D are real but narrower: A says the average
+hides some users, and D that the rise may not last; neither says
+whether time measures preference. B is the weakest: the test was
+randomized, so the two groups differ only by chance, and even a
+significant rise in time would not show a preference.
+
+A full answer puts C first and says why B misses that the test was
+randomized.
+:::
+
+(h) Choose (f) or (g). If the weakest candidate is the answer that goes
+in the report, who bears the cost, and who gains from the problem going
+unnoticed?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+For (f): people in neighborhoods without a food bank nearby, who stay
+missed; the network keeps a rule that looks fair because it follows
+the data. For (g): users who spend time they would rather not; the
+firm, whose engagement figures rise.
+
+A full answer names who bears the cost and who gains.
+:::
+
+### Problem 2: what do these have in common?
+
+Choose one of the two pairs. Alone (3 min), name a similarity between
+the two ideas in two or three sentences. Then the room hears some
+answers to one pair and ranks them (5 min): which says most directly
+what the two have in common? Last, the room answers (c) (2 min).
+
+(a) The impossibility result for fairness criteria, and value
+pluralism.
+
+(b) A proxy outcome, such as health-care cost standing in for health
+need, and an analysis of complete cases only.
+
+::: {.callout-tip .answer collapse="true" title="Hint"}
+For each idea, say what question it answers, what it shows or what it
+assumes, and under what condition. Then compare.
+:::
+
+::: {.callout-note .answer title="Solution to (a)" collapse="true"}
+Answers from strongest to weakest, each true, with the reason for its
+place:
+
+1. *Both show that things we want can conflict, so that a choice
+   remains which no analysis makes for us. With different base rates,
+   a flag whose PPV is the same in two groups and strictly between 0
+   and 1 cannot also have equal false positive and false negative
+   rates; need and benefit can pull apart, with no common unit to
+   weigh them. The theorem holds only under its condition and a monist
+   accepts it too, while pluralism is a contested claim about values,
+   whatever the data.* Says what each idea is about, names the shared
+   point, gives an instance of each, and says where the similarity
+   stops.
+2. *Both can force a choice in which something someone values is given
+   up: equal PPV or equal error rates; need or benefit.* The shared
+   point with an instance of each, but no limit.
+3. *The impossibility result can be read as a case of value pluralism,
+   if each criterion stands for a different value.* Close to the core.
+   It moves up if it says which values, such as a flag meaning the
+   same in each group, and an equal share of the mistakes. Without the
+   "if" it claims too much: a monist accepts the theorem and denies
+   that the criteria stand for separate values.
+4. *In both, a single score or criterion takes a side, whether or not
+   it says so.* Specific to both ideas, but does not say why: no
+   criterion or value can be met without giving up another.
+5. *In both, giving one thing up can be the right choice and still a
+   loss.* True, but it could describe any hard decision.
+6. *In both, more observations of the same kind do not settle the
+   conflict.* True, but a property, not the reason.
+7. *Both involve trade-offs.* A shared word. It moves up if it says
+   what is traded and why no option avoids the trade.
+
+A tool-only answer, such as "both are handled in practice by choosing
+weights", moves up if it says what the weights do: set how much of one
+criterion or value is worth giving up for another, which no analysis
+fixes.
+
+A strong answer: *Both say that things we want can conflict, so a
+choice remains that no analysis makes for us. With different base
+rates, a flag cannot have both equal PPV and equal error rates in two
+groups, and need and benefit can pull apart with no common unit. The
+theorem holds only under its condition, while pluralism is a claim
+about values, whatever the data.*
+
+Common errors:
+
+- "Both show there is no right answer." This does not follow: some
+  choices can still be criticized and others defended, and values with
+  no common unit can still be compared.
+- "The impossibility result shows fairness is impossible." This drops
+  the condition, and each criterion can still be met on its own.
+- "One is mathematical and the other philosophical." A difference
+  offered as a similarity.
+:::
+
+::: {.callout-note .answer title="Solution to (b)" collapse="true"}
+Answers from strongest to weakest, each true, with the reason for its
+place:
+
+1. *Both can make an analysis answer a different question from the one
+   intended, through an error that is not random but depends on who the
+   person is, and neither shows in how well the model fits the data it
+   has. Cost understates need for patients who received less care;
+   complete cases misstate the average when the people with gaps in
+   their records differ from the rest. A proxy changes which outcome is
+   recorded, a column; complete cases change whose outcomes are
+   averaged, the rows.* Says what each is about, names the mechanism,
+   gives an instance of each, and says where the similarity stops.
+2. *Both are defaults nobody decided, each resting on an assumption the
+   data in hand cannot fully check: that cost stands for need, and that
+   the people with complete records are like those without.* Names the
+   shared assumption; checking either fully needs information from
+   outside the data.
+3. *Both can understate the people a system has seen less of: less
+   care means lower cost, and people seen less often can have more gaps
+   in their records.* Specific, and points to who bears it, but holds
+   only in some settings.
+4. *Both can make a model accurate on the data it has and wrong for
+   some people.* Says someone bears it, but not why.
+5. *Neither shows up in accuracy checked on held-out rows of the same
+   data.* True, but a symptom, not the mechanism.
+6. *Both can lead to some groups being treated worse than others.*
+   True of the consequence only.
+7. *Both can be sources of bias.* A shared word, and the "can" matters:
+   complete cases give an unbiased mean when the gaps are unrelated to
+   anything, and a proxy that differs from the outcome only by noise
+   is right on average.
+
+A tool-only answer, such as "both can be checked against a small
+sample of full records", moves up if it says why: full records give the
+intended outcome for the proxy, and the missing values of the people
+complete cases leave out.
+
+A strong answer: *A proxy can change which outcome we measure, and
+restricting to complete cases can change whose outcomes we average.
+Either can matter even when the model fits the available data well,
+because each rests on an assumption the data cannot fully check: that
+the proxy stands for the outcome intended, and that the people left
+out are like the rest.*
+
+Common errors:
+
+- "Both are fixed by collecting more data." Too strong: more of the
+  same data repeats the proxy and the selection.
+- "Both are measurement error." True of the proxy, false of complete
+  cases: there the recorded values can be exact and the mix of people
+  wrong.
+- "One is about columns and the other about rows." A difference
+  offered as a similarity.
+:::
+
+(c) For the pair you chose, who bears the cost when the problem the two
+share goes unnoticed, and who gains?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+For (a): the people on the side of whichever criterion or value is
+given up without anyone saying so, such as the group with the higher
+base rate, which gets the higher false positive rate when a flag has
+equal PPV and equal false negative rates; the organization gains a
+rule it can call fair on the criterion it kept. For (b): patients who
+received less care, scored as less in need, or people whose records
+have gaps, when they differ from the rest; those the analysis
+represents well gain the resources it steers to them.
+
+A full answer names a group that bears the cost and a group that
+gains.
+:::
+
+### Discussion 1: plan your project
+
+Alone or in your project groups (13 min), talk through these questions.
+Nothing needs to be written down. If you have no topic yet, start from
+a kind of system such as a risk score, a recommender, a benchmark, a
+screening check, an experiment on users, or a kind of published study.
+
+1. What kind of system or study?
+2. What decision does it make or inform, who makes it, and who does it
+   affect?
+3. What does it measure, and what is that meant to stand for?
+4. Who gains and who loses when it is wrong?
+5. Which three course ideas might you use, and what might each one
+   show?
+6. What formal ideas could you use: a graph, a table of rates, a
+   bound, a calculation, a simulation?
+7. The project ends with a choice between two options that could each
+   be defended, such as two designs, two rules, or using the system
+   and not using it. What might your two options be?
+8. What do you need to find out, and where will you look?
+9. Among the people the system affects, who would you need to hear
+   from before choosing between your two options?
+
+### Discussion 2: initial plans
+
+Open discussion of groups' initial plans, with questions and feedback
+from the room (8 min).
+
+### Discussion 3: your hardest case
+
+1. Alone, in writing (6 min). Imagine yourself a year or two into the
+   career you hope for. What ethical challenge might you face in that
+   role that would be the hardest for you to handle? It might be one
+   where doing the right thing could really cost you, or one where it
+   is very uncertain what the right thing is. Be specific about the
+   role and the situation, and leave out real names.
+2. In pairs (8 min). Share as much as you want to, and no more. Ask
+   each other: what makes it hard?
+3. Alone, in writing (5 min). What can you start doing now, in terms
+   of goals or habits, to become the sort of person you would want to
+   be in that scenario? Keep what you write.
+4. With the room (6 min). Volunteers share a goal or a habit, not
+   their scenario.
+
+Ask yourself the same questions again when you have been in a job for
+a few years.
+
+## If there is time
+
+### Problem 3: more short questions
+
+(a) A government scores proposed conservation projects as
+$0.5 \times \text{species protected} + 0.5 \times \text{local jobs}$,
+each scored from 0 to 100, and calls the score "balanced." What has it
+decided without saying so? Write one sentence, then open the
+candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (a): open after writing your own"}
+- A. That species and jobs matter equally.
+- B. An exchange rate: how many points of jobs one point of species is
+  worth; how much each then decides depends on how widely projects
+  differ on it.
+- C. That species protected and jobs created can be put on one scale
+  at all.
+- D. That the two scores measure species and jobs accurately.
+:::
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+B, C, D, A. B names the decision the weights hide. C is a strong answer
+to a different question, whether to combine the two at all, and can be
+argued for first place if the government could choose some other way.
+D may be so, but it concerns the inputs, not the weights. A is what the
+government claims, not what it decided: equal weights are equal only
+in the units chosen, and if species scores range over 0 to 100 among
+the projects while job scores range over 60 to 80, species decide most
+of the ranking.
+
+A full answer puts B or C first, and says why A is the claim, not the
+decision.
+:::
+
+(b) An orchestra fills its places by blind audition: candidates play
+behind a screen and the best playing wins. Some candidates could never
+afford lessons. The orchestra says it treats everyone the same. In what
+sense is that true? What would it do differently if it held that
+differences in playing caused by unequal access to lessons should be
+discounted?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+It applies one rule to everyone's playing on the day: candidates who
+play equally well have the same chance. It would compare candidates
+after allowing for their access to lessons, for example by comparing
+each candidate with others who had similar access, so that candidates
+who seem dissimilar are treated alike when the difference comes from
+lessons. Funding lessons for children who cannot afford them is a
+further, different answer: it changes the conditions before the
+audition rather than the decision.
+
+A full answer gives the same rule on playing on the day, and an
+adjustment at the decision for the part of the difference due to
+lessons.
+:::
+
+(c) A city defends each of its speed cameras: at each site, the
+injuries the camera prevents are worth more than the fines drivers
+pay. A critic replies that once cities follow the rule of putting a
+camera wherever that sum comes out ahead, drivers learn where cameras
+are, slow down only there, and speed up between them to make up
+time. The city and the critic are judging two
+different things. What are they, and why can they give different
+answers?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+The city judges each act, each camera on its own consequences. The
+critic judges the rule, the practice of installing a camera wherever
+the sum is positive. They can differ because people respond to a rule
+once they know it: drivers who slow only near cameras speed up
+between them, so the injuries the rule prevents are fewer than the sum
+over cameras.
+
+A full answer names act and rule (or policy, or practice), and says
+that the difference comes from people responding to the rule.
+:::
+
+(d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
+95% interval of $\pm 0.9$ points computed from the items. Rewording the
+prompt in ways that should not matter moves the score by about 3
+points. Would a benchmark of 100,000 items give an interval that
+accounts for how much the score depends on the prompt's wording?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+No. Ten times the items shrinks the interval from the items to about
+$\pm 0.3$ points ($0.9 / \sqrt{10} \approx 0.28$). It is then a
+narrower interval for the score at this one prompt; the variation
+between prompts is not in it, so as a statement about performance over
+reasonable prompts it is further from the real uncertainty.
+
+A full answer says no, because more items do not reduce the variation
+that comes from the prompt. A remark that the interval is right for
+the score at this one prompt earns credit.
+:::
+
+(e) Choose (b) or (c). Who bears the cost of the choice the orchestra
+or the city made, and who could it be justified to?
+
+::: {.callout-note .answer title="Solution" collapse="true"}
+For (b): candidates who could not afford lessons bear the cost; the
+rule can be justified to candidates who play best on the day, and to
+audiences who want the best playing. For (c): people on roads away
+from the cameras, where drivers speed, bear the cost; the rule can be
+justified to people who live near camera sites.
+
+A full answer names a group that bears the cost and a group the choice
+could be justified to.
+:::

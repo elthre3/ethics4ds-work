@@ -1,0 +1,221 @@
+---
+title: "Practice and project planning"
+subtitle: "Class"
+author: "Joshua Loftus"
+format:
+  html:
+    toc: true
+---
+
+::: {.callout-note}
+This is the student version of the class sheet. The exercises are for your own time; the class works through everything under "In class". Answers are revealed in class.
+:::
+
+## How this sheet works
+
+The class has three parts: short questions of the kind the exam asks,
+a start on the group project, and a last exercise about your own
+future work. Nothing is handed in.
+
+Problem 1 mixes questions with one clear answer and questions with
+several acceptable answers, some better than others. For those, write
+your own answer before you open the candidates. Problem 2 asks an
+open question; many answers are right, and the room ranks them. Answers are shown in
+class. The practice questions are for your own time.
+
+The problems and the first discussion end by asking who bears a cost,
+who gains, or who a choice could be justified to. The last discussion
+asks what you will do.
+
+## In class
+
+### Problem 1: short questions
+
+Alone (13 min), answer parts (a) to (g) in a sentence or two each.
+Then check parts (a) to (e) against the answers (3 min). In pairs, rank
+the candidates for (f) and (g), and answer (h) (6 min).
+
+(a) A regulator uses an algorithm to choose factories for pollution
+inspections. The vendor says: "Of the factories our algorithm flags,
+90% turn out to be breaking the limits." People living near a factory
+that is breaking the limits ask: of factories breaking the limits,
+what share does the algorithm miss? Which rate is that? Suppose the
+share of factories breaking the limits is higher in one region than in
+another, and the vendor's figure is 90% in both. Can the rate the
+residents ask about, and the share of factories within the limits that
+are flagged anyway, both be the same in the two regions?
+
+(b) A bank tests a new credit-scoring model on loan applicants from
+low-income areas first, because they are cheaper to recruit. If the
+model works, the bank will use it mainly for customers in wealthier
+areas. Every applicant in the test gave informed and freely given
+consent, and nobody in the test turned out worse off than under the
+old model. What objection is left that neither the consent nor
+"nobody turned out worse off" answers?
+
+(c) A police force reports that the gap in arrest rates between
+residents of two neighborhoods "disappears once the number of times
+each person was stopped is controlled for." Suppose the neighborhood a
+person lives in affects how often they are stopped, and that being
+stopped more often makes an arrest more likely. What does the
+comparison at equal numbers of stops estimate? Does it show that where
+someone lives has no effect on whether they are arrested?
+
+(d) A government ranks its regions by GDP per head. A critic says the
+ranking's only problem is that regional GDP is measured badly. Suppose
+instead that it is measured exactly. In one region, many people choose
+to work four days a week and spend the fifth caring for family or
+volunteering. How does the ranking count that choice, and what does it
+show about the critic's claim?
+
+(e) A health insurer charges more to customers who smoke and to
+customers with a family history of heart disease. Take the view that
+people should bear the costs of their choices but not of their
+circumstances. Which of the two charges does the view accept? One
+customer started smoking at 14, in a home where everyone smoked. What
+does that case show about the view?
+
+(f) A food bank network sends deliveries to neighborhoods in
+proportion to the number of visits each had last year. Write one
+sentence on the most important problem with this rule. Then open the
+candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (f): open after writing your own"}
+- A. Neighborhoods could inflate their visit counts to get more
+  deliveries.
+- B. Visits depend on how much food arrived the year before, so the
+  rule sends food where it went before, and a missed neighborhood
+  stays missed.
+- C. Visits are a proxy for need, and every proxy is imperfect.
+- D. Visits depend on whether a food bank is nearby, so a neighborhood
+  with great need but no food bank nearby has few visits.
+:::
+
+(g) A randomized test finds that a new feed design raises users' time
+on the app by 4%, and the product lead concludes that "users prefer
+the new design." Write one sentence on the best objection. Then open
+the candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (g): open after writing your own"}
+- A. The average can hide users who are worse off with the new
+  design.
+- B. The users who saw the new design may differ from those who did
+  not.
+- C. Time on the app is what was measured, not whether users prefer
+  the design; a design that is harder to put down also raises it.
+- D. The rise may come from novelty: users explore a new design, and
+  the effect may fade.
+:::
+
+(h) Choose (f) or (g). If the weakest candidate is the answer that goes
+in the report, who bears the cost, and who gains from the problem going
+unnoticed?
+
+### Problem 2: what do these have in common?
+
+Choose one of the two pairs. Alone (3 min), name a similarity between
+the two ideas in two or three sentences. Then the room hears some
+answers to one pair and ranks them (5 min): which says most directly
+what the two have in common? Last, the room answers (c) (2 min).
+
+(a) The impossibility result for fairness criteria, and value
+pluralism.
+
+(b) A proxy outcome, such as health-care cost standing in for health
+need, and an analysis of complete cases only.
+
+(c) For the pair you chose, who bears the cost when the problem the two
+share goes unnoticed, and who gains?
+
+### Discussion 1: plan your project
+
+Alone or in your project groups (13 min), talk through these questions.
+Nothing needs to be written down. If you have no topic yet, start from
+a kind of system such as a risk score, a recommender, a benchmark, a
+screening check, an experiment on users, or a kind of published study.
+
+1. What kind of system or study?
+2. What decision does it make or inform, who makes it, and who does it
+   affect?
+3. What does it measure, and what is that meant to stand for?
+4. Who gains and who loses when it is wrong?
+5. Which three course ideas might you use, and what might each one
+   show?
+6. What formal ideas could you use: a graph, a table of rates, a
+   bound, a calculation, a simulation?
+7. The project ends with a choice between two options that could each
+   be defended, such as two designs, two rules, or using the system
+   and not using it. What might your two options be?
+8. What do you need to find out, and where will you look?
+9. Among the people the system affects, who would you need to hear
+   from before choosing between your two options?
+
+### Discussion 2: initial plans
+
+Open discussion of groups' initial plans, with questions and feedback
+from the room (8 min).
+
+### Discussion 3: your hardest case
+
+1. Alone, in writing (6 min). Imagine yourself a year or two into the
+   career you hope for. What ethical challenge might you face in that
+   role that would be the hardest for you to handle? It might be one
+   where doing the right thing could really cost you, or one where it
+   is very uncertain what the right thing is. Be specific about the
+   role and the situation, and leave out real names.
+2. In pairs (8 min). Share as much as you want to, and no more. Ask
+   each other: what makes it hard?
+3. Alone, in writing (5 min). What can you start doing now, in terms
+   of goals or habits, to become the sort of person you would want to
+   be in that scenario? Keep what you write.
+4. With the room (6 min). Volunteers share a goal or a habit, not
+   their scenario.
+
+Ask yourself the same questions again when you have been in a job for
+a few years.
+
+## If there is time
+
+### Problem 3: more short questions
+
+(a) A government scores proposed conservation projects as
+$0.5 \times \text{species protected} + 0.5 \times \text{local jobs}$,
+each scored from 0 to 100, and calls the score "balanced." What has it
+decided without saying so? Write one sentence, then open the
+candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (a): open after writing your own"}
+- A. That species and jobs matter equally.
+- B. An exchange rate: how many points of jobs one point of species is
+  worth; how much each then decides depends on how widely projects
+  differ on it.
+- C. That species protected and jobs created can be put on one scale
+  at all.
+- D. That the two scores measure species and jobs accurately.
+:::
+
+(b) An orchestra fills its places by blind audition: candidates play
+behind a screen and the best playing wins. Some candidates could never
+afford lessons. The orchestra says it treats everyone the same. In what
+sense is that true? What would it do differently if it held that
+differences in playing caused by unequal access to lessons should be
+discounted?
+
+(c) A city defends each of its speed cameras: at each site, the
+injuries the camera prevents are worth more than the fines drivers
+pay. A critic replies that once cities follow the rule of putting a
+camera wherever that sum comes out ahead, drivers learn where cameras
+are, slow down only there, and speed up between them to make up
+time. The city and the critic are judging two
+different things. What are they, and why can they give different
+answers?
+
+(d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
+95% interval of $\pm 0.9$ points computed from the items. Rewording the
+prompt in ways that should not matter moves the score by about 3
+points. Would a benchmark of 100,000 items give an interval that
+accounts for how much the score depends on the prompt's wording?
+
+(e) Choose (b) or (c). Who bears the cost of the choice the orchestra
+or the city made, and who could it be justified to?
+
