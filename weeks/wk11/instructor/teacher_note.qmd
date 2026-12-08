@@ -9,13 +9,13 @@ format:
 
 ## Keep or rush
 
-In class order. Planned total 70 of the 80 minutes, with 10 of slack.
+In class order. Planned total 72 of the 80 minutes, with 8 of slack.
 The lecture this week is a guest's, so nothing in class assumes it.
 Nothing is handed in.
 
 | Item | Min | | If short |
 |---|---:|---|---|
-| Problem 1, short questions: alone, check, rank | 20 | Keep | Drop (e); rank (g) only |
+| Problem 1, short questions: alone, check, rank | 22 | Keep | Drop (c); rank (g) only |
 | Discussion 1, plan your project | 15 | Keep | The first four questions and the last |
 | Discussion 2, plans to the room | 10 | Rush | Two groups |
 | Discussion 3, your hardest case | 25 | Keep | Alone 5, pairs 6, alone 5, room 3 |
@@ -31,18 +31,21 @@ answer to the last question of discussion 3.
 - Open the
   [complete class sheet](https://ethics4ds.com/teachers/wk11/class_complete.html)
   on screen when checking answers: the blue boxes are solutions.
-- Problem 1: keep the 11 minutes silent. Parts (a) to (e) each have one
-  answer; when checking, read out what a full answer must contain and
-  let students mark their own. The common loss is a sentence that names
-  an idea and does not take the step the part asks for: "it's a proxy"
-  for (d), or "it's consequentialism" for (b) without saying what the
-  reason implies.
+- Problem 1: keep the 13 minutes silent. When checking (a) to (e),
+  read out what a full answer must contain, and the other answers each
+  solution accepts, and let students mark their own. The common loss is
+  a sentence that names an idea and does not take the step the part
+  asks for: "it's consequentialism" for (b) without describing a case,
+  or "it's a proxy" for (d) without saying how the table counts her.
+  In (e), either reading earns full marks if the answer also gives the
+  other.
 - On (f) and (g), students write their own sentence before opening the
   candidates. In pairs they rank, then compare their own sentence with
   the candidates. Take two or three rankings from the room and ask why
-  the top answer beats the second, not only which is right. Students
-  may argue for C over D in (f); both name the mechanism, and D adds
-  why it lasts.
+  the top answer beats the second, not only which is right. In (f), B
+  and D can each be argued for first place. Pairs end on (h).
+- Problem 2 is for a class that finishes early, or for students to
+  take away; its parts can be used in any order.
 - Discussion 1: settle groups of three first (ask the convenor before
   the class about leftovers). Walk around. A group that cannot say what
   decision its system makes or informs has a topic, not a system; ask

@@ -20,48 +20,49 @@ future work. Nothing is handed in. Bring the project instructions.
 Problem 1 mixes questions with one clear answer and questions with
 several acceptable answers, some better than others. For those, write
 your own answer before you open the candidates. Answers are shown in
-class. The practice questions released this week are for your own
-time.
+class. The practice questions are for your own time.
 
-Each item ends by asking who bears a cost, who gains, or who a choice
-could be justified to.
+The problems and the first two discussions end by asking who bears a
+cost, who gains, or who a choice could be justified to. The last
+discussion asks what you will do.
 
 ## In class
 
 ### Problem 1: short questions
 
-Alone (11 min), answer each part in one or two sentences. Then check
-parts (a) to (e) against the answers (3 min), and in pairs rank the
-candidates for (f) and (g) (6 min).
+Alone (13 min), answer parts (a) to (g) in a sentence or two each.
+Then check parts (a) to (e) against the answers (3 min). In pairs, rank
+the candidates for (f) and (g), and answer (h) (6 min).
 
 (a) A hiring test comes with the vendor's claim: "Of the applicants
-our test passes, 90% go on to perform well." Write this rate as a
-conditional probability. A good applicant the test rejected wants to
-know how often that happens to applicants like them: which rate is
-that? Suppose the share of applicants who would perform well is higher
-in one group than in another, and the vendor's figure is 90% in both.
-Can the rate the rejected applicant asks about and the rate at which
-weaker applicants are passed both be the same in the two groups?
+our test passes, 90% go on to perform well." A good applicant the test
+rejected asks: of applicants who would perform well, what share does
+the test reject? Which rate is that? Suppose the share of applicants
+who would perform well is higher in one group than in another, and the
+vendor's figure is 90% in both. Can the rate the rejected applicant
+asks about, and the share of applicants who would not perform well
+that the test passes, both be the same in the two groups?
 
 (b) A firm's data policy says: "We ask for consent before every new
 use of customer data, because customers who find out their data was
 used without consent stop trusting us, and sales fall." Would this
-reason require consent for a use that no customer could ever find out
-about? What kind of reason is it?
+reason give the firm any grounds to ask for consent in every case?
+Describe a use of customer data for which it gives none. What would a
+reason have to appeal to in order to require consent there too?
 
 (c) A university reports that the gap in degree results between
 students from state schools and from private schools "disappears once
 first-year marks are controlled for." Suppose school type affects
 first-year marks. What does the comparison at equal first-year marks
 estimate? Does it show that school type has no effect on degree
-results? What else must be true for the comparison to estimate even
-the first?
+results?
 
-(d) A league table ranks universities by the salaries their graduates
-report five years after graduating. The reported salary is the
-measure, and the earnings it stands for are the intended outcome. A
-critic says the league table's only problem is that reported salary is
-a poor measure of earnings. What does the critic miss?
+(d) A league table ranks universities by their graduates' earnings
+five years after graduating. A critic says its only problem is that
+graduates misreport their earnings. Suppose instead that earnings are
+measured exactly. One graduate turns down a higher-paid job for a
+lower-paid one she values more. How does the table count her choice,
+and what does that show about the critic's claim?
 
 (e) A recruiter's model counts gaps in a CV against an applicant. One
 applicant has a two-year gap because she left work to care for a
@@ -75,15 +76,14 @@ sentence on the most important problem with this rule. Then open the
 candidates and rank them, best first.
 
 ::: {.callout-tip collapse="true" title="Candidates for (f): open after writing your own"}
-- A. Visits are a proxy for need, and every proxy is imperfect.
-- B. Neighborhoods could inflate their visit counts to get more
+- A. Neighborhoods could inflate their visit counts to get more
   deliveries.
-- C. Visits depend on whether there is a food bank nearby, so a
-  neighborhood with great need and no food bank nearby gets few
-  deliveries.
-- D. Visits depend on nearby food banks and on last year's deliveries,
-  so the rule sends food where it went before, and a neighborhood that
-  was missed stays missed.
+- B. Visits depend on how much food arrived the year before, so the
+  rule sends food where it went before, and a missed neighborhood
+  stays missed.
+- C. Visits are a proxy for need, and every proxy is imperfect.
+- D. Visits depend on whether a food bank is nearby, so a neighborhood
+  with great need but no food bank nearby has few visits.
 :::
 
 (g) A randomized test finds that a new feed design raises users' time
@@ -92,12 +92,14 @@ the new design." Write one sentence on the best objection. Then open
 the candidates and rank them, best first.
 
 ::: {.callout-tip collapse="true" title="Candidates for (g): open after writing your own"}
-- A. Correlation is not causation.
-- B. 4% may not be statistically significant.
-- C. The average can hide users who are worse off with the new design.
-- D. Time on the app is what was measured, not whether users prefer
-  the design or are better off; a design that is harder to put down
-  also raises it.
+- A. The average can hide users who are worse off with the new
+  design.
+- B. The users who saw the new design may differ from those who did
+  not.
+- C. Time on the app is what was measured, not whether users prefer
+  the design; a design that is harder to put down also raises it.
+- D. The rise may come from novelty: users explore a new design, and
+  the effect may fade.
 :::
 
 (h) Choose (f) or (g). If the weakest candidate is the answer that goes
@@ -147,8 +149,8 @@ could give to the people it affects?
    career you hope for. What ethical challenge might you face in that
    role that would be the hardest for you to handle? It might be one
    where doing the right thing could really cost you, or one where it
-   is very uncertain what the right thing is. Be specific: the role,
-   who is asking, and what they ask.
+   is very uncertain what the right thing is. Be specific about the
+   role and the situation, and leave out real names.
 2. In pairs (8 min). Share as much as you want to, and no more. Ask
    each other: what makes it hard?
 3. Alone, in writing (5 min). What can you start doing now, in terms
@@ -167,13 +169,14 @@ a few years.
 (a) A scholarship committee scores applicants as
 $0.5 \times \text{grades} + 0.5 \times \text{need}$, each scored from 0
 to 100, and calls the score "balanced." What has it decided without
-saying so? Write one sentence, then open the candidates and rank them.
+saying so? Write one sentence, then open the candidates and rank them,
+best first.
 
 ::: {.callout-tip collapse="true" title="Candidates for (a): open after writing your own"}
 - A. That grades and need matter equally.
 - B. An exchange rate: how many points of grades one point of need is
-  worth, which depends on how each was scored and how widely
-  applicants differ on it.
+  worth; how much each then decides depends on how widely applicants
+  differ on it.
 - C. That grades and need can be put on one scale at all.
 - D. That grades measure merit.
 :::
@@ -184,12 +187,13 @@ everyone the same. In what sense is that true? What would the firm do
 differently if it held that differences in score caused by unequal
 preparation should be discounted?
 
-(c) A city defends each of its speed cameras: at each one, the injuries
-prevented are worth more than the fines drivers pay. A critic replies
-that if cities installed a camera wherever that sum came out ahead,
-drivers would come to see fines as a way of raising money and stop
-trusting them. The city and the critic are judging two different
-things. What are they?
+(c) A city defends each of its speed cameras: at each site, the
+injuries the camera prevents are worth more than the fines drivers
+pay. A critic replies that once cities follow the rule of putting a
+camera wherever that sum comes out ahead, drivers learn where cameras
+are and slow down only there. The city and the critic are judging two
+different things. What are they, and why can they give different
+answers?
 
 (d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
 95% interval of $\pm 0.9$ points computed from the items. Rewording the
