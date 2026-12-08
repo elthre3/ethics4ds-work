@@ -2320,7 +2320,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#problem-1-short-questions" id="toc-problem-1-short-questions" class="nav-link" data-scroll-target="#problem-1-short-questions">Problem 1: short questions</a></li>
   <li><a href="#discussion-1-plan-your-project" id="toc-discussion-1-plan-your-project" class="nav-link" data-scroll-target="#discussion-1-plan-your-project">Discussion 1: plan your project</a></li>
-  <li><a href="#discussion-2-plans-to-the-room" id="toc-discussion-2-plans-to-the-room" class="nav-link" data-scroll-target="#discussion-2-plans-to-the-room">Discussion 2: plans to the room</a></li>
+  <li><a href="#discussion-2-initial-plans" id="toc-discussion-2-initial-plans" class="nav-link" data-scroll-target="#discussion-2-initial-plans">Discussion 2: initial plans</a></li>
   <li><a href="#discussion-3-your-hardest-case" id="toc-discussion-3-your-hardest-case" class="nav-link" data-scroll-target="#discussion-3-your-hardest-case">Discussion 3: your hardest case</a></li>
   </ul></li>
   <li><a href="#if-there-is-time" id="toc-if-there-is-time" class="nav-link" data-scroll-target="#if-there-is-time">If there is time</a>
@@ -2360,9 +2360,9 @@ window.Quarto = {
 
 <section id="how-this-sheet-works" class="level2">
 <h2 class="anchored" data-anchor-id="how-this-sheet-works">How this sheet works</h2>
-<p>The class has three parts: short questions of the kind the exam asks, a start on the group project, and a last exercise about your own future work. Nothing is handed in. Bring the project instructions.</p>
+<p>The class has three parts: short questions of the kind the exam asks, a start on the group project, and a last exercise about your own future work. Nothing is handed in.</p>
 <p>Problem 1 mixes questions with one clear answer and questions with several acceptable answers, some better than others. For those, write your own answer before you open the candidates. Answers are shown in class. The practice questions are for your own time.</p>
-<p>The problems and the first two discussions end by asking who bears a cost, who gains, or who a choice could be justified to. The last discussion asks what you will do.</p>
+<p>The problems and the first discussion end by asking who bears a cost, who gains, or who a choice could be justified to. The last discussion asks what you will do.</p>
 </section>
 <section id="in-class" class="level2">
 <h2 class="anchored" data-anchor-id="in-class">In class</h2>
@@ -2370,7 +2370,7 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="problem-1-short-questions">Problem 1: short questions</h3>
 <p>Alone (13 min), answer parts (a) to (g) in a sentence or two each. Then check parts (a) to (e) against the answers (3 min). In pairs, rank the candidates for (f) and (g), and answer (h) (6 min).</p>
 <ol type="a">
-<li>A hiring test comes with the vendor’s claim: “Of the applicants our test passes, 90% go on to perform well.” A good applicant the test rejected asks: of applicants who would perform well, what share does the test reject? Which rate is that? Suppose the share of applicants who would perform well is higher in one group than in another, and the vendor’s figure is 90% in both. Can the rate the rejected applicant asks about, and the share of applicants who would not perform well that the test passes, both be the same in the two groups?</li>
+<li>A regulator uses an algorithm to choose factories for pollution inspections. The vendor says: “Of the factories our algorithm flags, 90% turn out to be breaking the limits.” People living near a factory that is breaking the limits ask: of factories breaking the limits, what share does the algorithm miss? Which rate is that? Suppose the share of factories breaking the limits is higher in one region than in another, and the vendor’s figure is 90% in both. Can the rate the residents ask about, and the share of factories within the limits that are flagged anyway, both be the same in the two regions?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
@@ -2384,13 +2384,13 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>The vendor’s rate is <span class="math inline">\(P(\text{perform well} \mid \text{pass})\)</span>, the positive predictive value. The rejected applicant asks about <span class="math inline">\(P(\text{rejected} \mid \text{would perform well})\)</span>, the false negative rate. No: with equal PPV and different shares who would perform well, the false negative and false positive rates cannot both be equal, since <span class="math inline">\(\text{FPR} = \frac{p}{1-p} \cdot \frac{1 - \text{PPV}}{\text{PPV}} \cdot (1 - \text{FNR})\)</span>, and equal PPV and FNR make the FPRs differ by the ratio of the groups’ odds.</p>
-<p>A full answer names the false negative rate (or writes it as that conditional probability) and says no, because the shares differ. A remark that the rejected applicant’s rate is hard to measure, since nobody sees how rejected applicants would have performed, is correct and earns credit.</p>
+<p>The residents ask about <span class="math inline">\(P(\text{not flagged} \mid \text{breaking the limits})\)</span>, the false negative rate. No: with equal PPV and different shares of factories breaking the limits, the false negative and false positive rates cannot both be equal, since <span class="math inline">\(\text{FPR} = \frac{p}{1-p} \cdot \frac{1 - \text{PPV}}{\text{PPV}} \cdot (1 - \text{FNR})\)</span>, and equal PPV and FNR make the FPRs differ by the ratio of the regions’ odds.</p>
+<p>A full answer names the false negative rate (or writes it as that conditional probability) and says no, because the shares differ. A remark that the missed rate is hard to measure, since factories that are not flagged are not inspected, is correct and earns credit.</p>
 </div>
 </div>
 </div>
 <ol start="2" type="a">
-<li>A firm’s data policy says: “We ask for consent before every new use of customer data, because customers who find out their data was used without consent stop trusting us, and sales fall.” Would this reason give the firm any grounds to ask for consent in every case? Describe a use of customer data for which it gives none. What would a reason have to appeal to in order to require consent there too?</li>
+<li>A bank tests a new credit-scoring model on loan applicants from low-income areas first, because they are cheaper to recruit. If the model works, the bank will use it mainly for customers in wealthier areas. Every applicant in the test gave informed and freely given consent, and nobody in the test turned out worse off than under the old model. What objection is left that neither the consent nor “nobody turned out worse off” answers?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
@@ -2404,13 +2404,13 @@ window.Quarto = {
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>No. The reason gives no grounds wherever its consequence does not follow: a use no customer could ever find out about; a use customers would not mind if they did find out; or a firm whose customers cannot take their business elsewhere, so that sales do not fall. To require consent there too, a reason would have to appeal to something owed to the customers themselves, such as their right to decide how their own data is used, whatever the consequences for the firm.</p>
-<p>A full answer describes a use where the consequence does not follow, and appeals to something owed to the customers rather than to the firm’s interests. “A reason from consequences”, “instrumental” or “prudential” are fair names for the firm’s reason; naming it is not required.</p>
+<p>Who carries the burdens of the test and who gets its benefits: one group gives its data and bears the risks of being tested, whether or not they came to pass, and another group gets the benefit. Consent answers whether each person agreed, and “nobody worse off” answers whether anyone was harmed; neither says whether it was fair to choose this group to bear the test for that one.</p>
+<p>A full answer says the burdens fall on one group and the benefits on another. “Justice” is a fair name for it; naming it is not required.</p>
 </div>
 </div>
 </div>
 <ol start="3" type="a">
-<li>A university reports that the gap in degree results between students from state schools and from private schools “disappears once first-year marks are controlled for.” Suppose school type affects first-year marks. What does the comparison at equal first-year marks estimate? Does it show that school type has no effect on degree results?</li>
+<li>A police force reports that the gap in arrest rates between residents of two neighborhoods “disappears once the number of times each person was stopped is controlled for.” Suppose the neighborhood a person lives in affects how often they are stopped. What does the comparison at equal numbers of stops estimate? Does it show that where someone lives has no effect on whether they are arrested?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -2424,13 +2424,13 @@ window.Quarto = {
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>It estimates the effect of school type on degree results that does not go through first-year marks, a direct effect. It does not show that school type has no effect: the effect through first-year marks, which exists by supposition, is left out, and the total effect can be large.</p>
-<p>A full answer gives the effect not through first-year marks and says no, because the path through first-year marks is left out. Two further points earn credit: the comparison estimates even the direct effect only if nothing unmeasured, such as family income, affects both school type and degree results; and only if nothing unmeasured, such as health, affects both first-year marks and degree results, since first-year marks would then be a collider.</p>
+<p>It estimates the effect of neighborhood on arrest that does not go through stops, a direct effect. It does not show that neighborhood has no effect: the effect through stops, which exists by supposition, is left out, and that path is exactly where a difference in policing between the neighborhoods would act.</p>
+<p>A full answer gives the effect not through stops and says no, because the path through stops is left out. Two further points earn credit: the comparison estimates even the direct effect only if nothing unmeasured, such as age, affects both where people live and whether they are arrested; and only if nothing unmeasured, such as what a person was doing when stopped, affects both stops and arrests, since stops would then be a collider.</p>
 </div>
 </div>
 </div>
 <ol start="4" type="a">
-<li>A league table ranks universities by their graduates’ earnings five years after graduating. A critic says its only problem is that graduates misreport their earnings. Suppose instead that earnings are measured exactly. One graduate turns down a higher-paid job for a lower-paid one she values more. How does the table count her choice, and what does that show about the critic’s claim?</li>
+<li>A government ranks its regions by GDP per head. A critic says the ranking’s only problem is that regional GDP is measured badly. Suppose instead that it is measured exactly. In one region, many people choose to work four days a week and spend the fifth caring for family or volunteering. How does the ranking count that choice, and what does it show about the critic’s claim?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
@@ -2444,13 +2444,13 @@ window.Quarto = {
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>As a worse result for her university, although she got what she valued more. Earnings are valued for what they bring, so a table that ranks by earnings ranks by a means, and measuring earnings exactly does not change that. The critic treats the problem as measurement, when the outcome being measured is itself only a stand-in for what matters.</p>
-<p>A full answer says the table counts her choice against the university, and that the problem is what is measured, not how well. A further point earns credit: earnings also reflect who the university admits and which subjects it teaches, not only what it did for its graduates.</p>
+<p>As a worse result for the region, although its people chose what they value more. GDP is valued for what it brings, so a ranking by GDP ranks by a means, and measuring GDP exactly does not change that. The critic treats the problem as measurement, when the outcome being measured is itself only a stand-in for what matters.</p>
+<p>A full answer says the ranking counts the choice against the region, and that the problem is what is measured, not how well. A remark that GDP does not count unpaid care or volunteering at all earns credit.</p>
 </div>
 </div>
 </div>
 <ol start="5" type="a">
-<li>A recruiter’s model counts gaps in a CV against an applicant. One applicant has a two-year gap because she left work to care for a parent with a serious illness. Take the view that people should bear the costs of their choices but not of their circumstances. Is the gap a choice or a circumstance? What does the case show about the view?</li>
+<li>A health insurer charges more to customers who smoke and to customers with a family history of heart disease. Take the view that people should bear the costs of their choices but not of their circumstances. Which of the two charges does the view accept? One customer started smoking at 14, in a home where everyone smoked. What does that case show about the view?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
@@ -2464,8 +2464,8 @@ window.Quarto = {
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Leaving work was her choice, made because of a circumstance nobody chose, her parent’s illness. The view gives a verdict only once someone decides how far back to trace the cause: stopping at her decision, the gap counts against her; going back to the illness, it does not. Where to draw that line is a judgment the view does not make for us.</p>
-<p>A full answer says what was chosen and what was not, and that the view does not itself say which one decides. Calling the gap a circumstance, because a choice made under such pressure is barely hers, or a choice, because she could have done otherwise, earns full marks if the answer also says what the other reading would be.</p>
+<p>The view accepts the charge for smoking, a choice, and rejects the charge for family history, a circumstance. The customer who started at 14 shows that the line is hard to draw: the habit began as a child, in circumstances nobody chose, and addiction makes it less of a choice since. Whether the charge counts against her depends on how far back the cause is traced, a judgment the view does not make for us.</p>
+<p>A full answer gives the two verdicts, and says that in the second case the view needs a rule for where choice ends and circumstance begins. Calling her smoking a circumstance, or a choice, earns full marks if the answer also says what the other reading would be.</p>
 </div>
 </div>
 </div>
@@ -2574,32 +2574,22 @@ window.Quarto = {
 </section>
 <section id="discussion-1-plan-your-project" class="level3">
 <h3 class="anchored" data-anchor-id="discussion-1-plan-your-project">Discussion 1: plan your project</h3>
+<p>Alone or in your project groups (15 min), talk through these questions. Nothing needs to be written down. If you have no topic yet, start from a kind of system such as a risk score, a recommender, a benchmark, a screening check, an experiment on users, or a kind of published study.</p>
 <ol type="1">
-<li>Form groups of three for the project (3 min).</li>
-<li>Talk through these questions (12 min). Nothing needs to be written down. If your group has no topic yet, start from one of the kinds of system listed in the project instructions.
-<ul>
 <li>What kind of system or study?</li>
 <li>What decision does it make or inform, who makes it, and who does it affect?</li>
 <li>What does it measure, and what is that meant to stand for?</li>
 <li>Who gains and who loses when it is wrong?</li>
 <li>Which three course ideas might you use, and what might each one show?</li>
 <li>What formal ideas could you use: a graph, a table of rates, a bound, a calculation, a simulation?</li>
-<li>Which two options might you choose between?</li>
+<li>The project ends with a choice between two options that could each be defended, such as two designs, two rules, or using the system and not using it. What might your two options be?</li>
 <li>What do you need to find out, and where will you look?</li>
-</ul>
-Last: among the people the system affects, who would you need to hear from before choosing between your two options?</li>
+<li>Among the people the system affects, who would you need to hear from before choosing between your two options?</li>
 </ol>
 </section>
-<section id="discussion-2-plans-to-the-room" class="level3">
-<h3 class="anchored" data-anchor-id="discussion-2-plans-to-the-room">Discussion 2: plans to the room</h3>
-<p>Four or five groups each say, in about two minutes, their system, its decision, the course ideas they will use and their two options. For each, the room asks:</p>
-<ul>
-<li>Is the kind of system narrow enough to research in the time you have?</li>
-<li>Does each course idea show something about this system, or is it only named?</li>
-<li>Would the argument change if the formal ideas were taken out?</li>
-<li>Are both options defensible, or is one there to be knocked down?</li>
-</ul>
-<p>Last: for each of your two options, what is the best argument you could give to the people it affects?</p>
+<section id="discussion-2-initial-plans" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-2-initial-plans">Discussion 2: initial plans</h3>
+<p>Open discussion of groups’ initial plans, with questions and feedback from the room (10 min).</p>
 </section>
 <section id="discussion-3-your-hardest-case" class="level3">
 <h3 class="anchored" data-anchor-id="discussion-3-your-hardest-case">Discussion 3: your hardest case</h3>
@@ -2617,7 +2607,7 @@ Last: among the people the system affects, who would you need to hear from befor
 <section id="problem-2-more-short-questions" class="level3">
 <h3 class="anchored" data-anchor-id="problem-2-more-short-questions">Problem 2: more short questions</h3>
 <ol type="a">
-<li>A scholarship committee scores applicants as <span class="math inline">\(0.5 \times \text{grades} + 0.5 \times \text{need}\)</span>, each scored from 0 to 100, and calls the score “balanced.” What has it decided without saying so? Write one sentence, then open the candidates and rank them, best first.</li>
+<li>A government scores proposed conservation projects as <span class="math inline">\(0.5 \times \text{species protected} + 0.5 \times \text{local jobs}\)</span>, each scored from 0 to 100, and calls the score “balanced.” What has it decided without saying so? Write one sentence, then open the candidates and rank them, best first.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (a): open after writing your own">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
@@ -2632,10 +2622,10 @@ Last: among the people the system affects, who would you need to hear from befor
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
-<li>A. That grades and need matter equally.</li>
-<li>B. An exchange rate: how many points of grades one point of need is worth; how much each then decides depends on how widely applicants differ on it.</li>
-<li>C. That grades and need can be put on one scale at all.</li>
-<li>D. That grades measure merit.</li>
+<li>A. That species and jobs matter equally.</li>
+<li>B. An exchange rate: how many points of jobs one point of species is worth; how much each then decides depends on how widely projects differ on it.</li>
+<li>C. That species protected and jobs created can be put on one scale at all.</li>
+<li>D. That the two scores measure species and jobs accurately.</li>
 </ul>
 </div>
 </div>
@@ -2652,13 +2642,13 @@ Last: among the people the system affects, who would you need to hear from befor
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>B, C, D, A. B names the decision the weights hide. C is a strong answer to a different question, whether to combine the two at all, and can be argued for first place if the committee could choose some other way. D may be so, but it concerns an input, not the weights. A is what the committee claims, not what it decided: equal weights are equal only in the units chosen, and if need ranges over 0 to 100 among applicants while grades range over 60 to 80, need decides most of the ranking.</p>
+<p>B, C, D, A. B names the decision the weights hide. C is a strong answer to a different question, whether to combine the two at all, and can be argued for first place if the government could choose some other way. D may be so, but it concerns the inputs, not the weights. A is what the government claims, not what it decided: equal weights are equal only in the units chosen, and if species scores range over 0 to 100 among the projects while job scores range over 60 to 80, species decide most of the ranking.</p>
 <p>A full answer puts B or C first, and says why A is the claim, not the decision.</p>
 </div>
 </div>
 </div>
 <ol start="2" type="a">
-<li>A firm hires strictly by test score. Some applicants had no access to the test preparation that others paid for. The firm says it treats everyone the same. In what sense is that true? What would the firm do differently if it held that differences in score caused by unequal preparation should be discounted?</li>
+<li>An orchestra fills its places by blind audition: candidates play behind a screen and the best playing wins. Some candidates could never afford lessons. The orchestra says it treats everyone the same. In what sense is that true? What would it do differently if it held that differences in playing caused by unequal access to lessons should be discounted?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
@@ -2672,8 +2662,8 @@ Last: among the people the system affects, who would you need to hear from befor
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>It applies one rule to everyone’s current scores: applicants with the same score have the same chance. It would compare applicants after allowing for their access to preparation, for example by comparing each applicant with others who had similar access, so that applicants who seem dissimilar are treated alike when the difference comes from preparation. Offering free preparation before the test is a further, different answer: it changes the conditions before the decision rather than the decision.</p>
-<p>A full answer gives the same rule on current scores, and an adjustment at the decision for the part of the difference due to preparation.</p>
+<p>It applies one rule to everyone’s playing on the day: candidates who play equally well have the same chance. It would compare candidates after allowing for their access to lessons, for example by comparing each candidate with others who had similar access, so that candidates who seem dissimilar are treated alike when the difference comes from lessons. Funding lessons for children who cannot afford them is a further, different answer: it changes the conditions before the audition rather than the decision.</p>
+<p>A full answer gives the same rule on playing on the day, and an adjustment at the decision for the part of the difference due to lessons.</p>
 </div>
 </div>
 </div>
@@ -2718,7 +2708,7 @@ Last: among the people the system affects, who would you need to hear from befor
 </div>
 </div>
 <ol start="5" type="a">
-<li>Choose (b) or (c). Who bears the cost of the choice the firm or the city made, and who could it be justified to?</li>
+<li>Choose (b) or (c). Who bears the cost of the choice the orchestra or the city made, and who could it be justified to?</li>
 </ol>
 <div class="answer callout callout-style-default callout-note callout-titled" title="Solution">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
@@ -2732,7 +2722,7 @@ Last: among the people the system affects, who would you need to hear from befor
 </div>
 <div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>For (b): applicants who had no preparation bear the cost; the rule can be justified to applicants who did, and to the firm, which wants the highest scorers. For (c): people on roads away from the cameras, where drivers speed, bear the cost; the rule can be justified to people who live near camera sites.</p>
+<p>For (b): candidates who could not afford lessons bear the cost; the rule can be justified to candidates who play best on the day, and to audiences who want the best playing. For (c): people on roads away from the cameras, where drivers speed, bear the cost; the rule can be justified to people who live near camera sites.</p>
 <p>A full answer names a group that bears the cost and a group the choice could be justified to.</p>
 </div>
 </div>
