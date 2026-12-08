@@ -13,43 +13,103 @@ This is the student version of the class sheet. The exercises are for your own t
 
 ## How this sheet works
 
-The class has two parts. First, practice at the kind of question the
-exam asks: two of the practice questions, answered alone and then
-marked. Then a start on the group project, made in the room, with
-other students to test the plan on.
+The class has three parts: short questions of the kind the exam asks,
+a start on the group project, and a last exercise about your own
+future work. Nothing is handed in. Bring the project instructions.
 
-Bring the practice questions and the project instructions. The sheet
-has no exercises or answers of its own: questions 6 and 7 of the
-practice questions are marked in class, and questions 1 to 5 are for
-your own time. Nothing in class is handed in.
+Problem 1 mixes questions with one clear answer and questions with
+several acceptable answers, some better than others. For those, write
+your own answer before you open the candidates. Answers are shown in
+class. The practice questions released this week are for your own
+time.
 
-Each item ends by asking who bears the error, who gains, or who a
-choice could be justified to. The project asks the same of the system
-your group writes about.
+Each item ends by asking who bears a cost, who gains, or who a choice
+could be justified to.
 
 ## In class
 
-### Practice: questions 6 and 7
+### Problem 1: short questions
 
-1. Alone, in silence (12 min): answer questions 6 and 7 of the
-   practice questions as you would in the exam. Write no more
-   sentences than each part asks for. Question 7 uses a result from
-   question 4; your teacher gives it to you at the start.
-2. In pairs (6 min): swap answers. For each part of question 6, does
-   your partner's sentence answer the question that was asked, or
-   only name an idea? Mark your partner's question 7 against the
-   marking printed in the question.
-3. With the room (12 min): your teacher goes through the marking.
-   Check your own answers as you go. Last: in question 7, who could
-   your choice be justified to, and who would object to it?
+Alone (11 min), answer each part in one or two sentences. Then check
+parts (a) to (e) against the answers (3 min), and in pairs rank the
+candidates for (f) and (g) (6 min).
 
-### Discussion 1: start your project
+(a) A hiring test comes with the vendor's claim: "Of the applicants
+our test passes, 90% go on to perform well." Write this rate as a
+conditional probability. A good applicant the test rejected wants to
+know how often that happens to applicants like them: which rate is
+that? Suppose the share of applicants who would perform well is higher
+in one group than in another, and the vendor's figure is 90% in both.
+Can the rate the rejected applicant asks about and the rate at which
+weaker applicants are passed both be the same in the two groups?
 
-1. Form groups of three for the project (5 min).
-2. Talk through these questions (18 min), then the one after the
-   list. Nothing needs to be written down. If your group has no topic
-   yet, start from one of the kinds of system listed in the project
-   instructions.
+(b) A firm's data policy says: "We ask for consent before every new
+use of customer data, because customers who find out their data was
+used without consent stop trusting us, and sales fall." Would this
+reason require consent for a use that no customer could ever find out
+about? What kind of reason is it?
+
+(c) A university reports that the gap in degree results between
+students from state schools and from private schools "disappears once
+first-year marks are controlled for." Suppose school type affects
+first-year marks. What does the comparison at equal first-year marks
+estimate? Does it show that school type has no effect on degree
+results? What else must be true for the comparison to estimate even
+the first?
+
+(d) A league table ranks universities by the salaries their graduates
+report five years after graduating. The reported salary is the
+measure, and the earnings it stands for are the intended outcome. A
+critic says the league table's only problem is that reported salary is
+a poor measure of earnings. What does the critic miss?
+
+(e) A recruiter's model counts gaps in a CV against an applicant. One
+applicant has a two-year gap because she left work to care for a
+parent with a serious illness. Take the view that people should bear
+the costs of their choices but not of their circumstances. Is the gap
+a choice or a circumstance? What does the case show about the view?
+
+(f) A food bank network sends deliveries to neighborhoods in
+proportion to the number of visits each had last year. Write one
+sentence on the most important problem with this rule. Then open the
+candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (f): open after writing your own"}
+- A. Visits are a proxy for need, and every proxy is imperfect.
+- B. Neighborhoods could inflate their visit counts to get more
+  deliveries.
+- C. Visits depend on whether there is a food bank nearby, so a
+  neighborhood with great need and no food bank nearby gets few
+  deliveries.
+- D. Visits depend on nearby food banks and on last year's deliveries,
+  so the rule sends food where it went before, and a neighborhood that
+  was missed stays missed.
+:::
+
+(g) A randomized test finds that a new feed design raises users' time
+on the app by 4%, and the product lead concludes that "users prefer
+the new design." Write one sentence on the best objection. Then open
+the candidates and rank them, best first.
+
+::: {.callout-tip collapse="true" title="Candidates for (g): open after writing your own"}
+- A. Correlation is not causation.
+- B. 4% may not be statistically significant.
+- C. The average can hide users who are worse off with the new design.
+- D. Time on the app is what was measured, not whether users prefer
+  the design or are better off; a design that is harder to put down
+  also raises it.
+:::
+
+(h) Choose (f) or (g). If the weakest candidate is the answer that goes
+in the report, who bears the cost, and who gains from the problem going
+unnoticed?
+
+### Discussion 1: plan your project
+
+1. Form groups of three for the project (3 min).
+2. Talk through these questions (12 min). Nothing needs to be written
+   down. If your group has no topic yet, start from one of the kinds
+   of system listed in the project instructions.
    - What kind of system or study?
    - What decision does it make or inform, who makes it, and who does
      it affect?
@@ -65,24 +125,11 @@ your group writes about.
    Last: among the people the system affects, who would you need to
    hear from before choosing between your two options?
 
-### Discussion 2: two groups meet
+### Discussion 2: plans to the room
 
-Pair up with another group.
-
-1. Each group in turn (3 min each): say what kind of system you
-   chose, the decision it makes, one course idea you will use and
-   what it shows about this system, and the formal ideas you might
-   use.
-2. The other group then asks one question that it could not answer
-   from what it heard (1 min each).
-3. Together (2 min): for each group's two options, who has the
-   strongest case for each? Which factual assumption could change
-   the choice, and what disagreement would remain if everyone agreed
-   on the facts?
-
-### Discussion 3: with the room
-
-Three or four groups say where they are. For each, the room asks:
+Four or five groups each say, in about two minutes, their system, its
+decision, the course ideas they will use and their two options. For
+each, the room asks:
 
 - Is the kind of system narrow enough to research in the time you
   have?
@@ -94,10 +141,61 @@ Three or four groups say where they are. For each, the room asks:
 Last: for each of your two options, what is the best argument you
 could give to the people it affects?
 
+### Discussion 3: your hardest case
+
+1. Alone, in writing (6 min). Imagine yourself a year or two into the
+   career you hope for. What ethical challenge might you face in that
+   role that would be the hardest for you to handle? It might be one
+   where doing the right thing could really cost you, or one where it
+   is very uncertain what the right thing is. Be specific: the role,
+   who is asking, and what they ask.
+2. In pairs (8 min). Share as much as you want to, and no more. Ask
+   each other: what makes it hard?
+3. Alone, in writing (5 min). What can you start doing now, in terms
+   of goals or habits, to become the sort of person you would want to
+   be in that scenario? Keep what you write.
+4. With the room (6 min). Volunteers share a goal or a habit, not
+   their scenario.
+
+Ask yourself the same questions again when you have been in a job for
+a few years.
+
 ## If there is time
 
-### A further short answer
+### Problem 2: more short questions
 
-A further short answer, from your teacher. Answer it alone; the room
-then marks two answers aloud.
+(a) A scholarship committee scores applicants as
+$0.5 \times \text{grades} + 0.5 \times \text{need}$, each scored from 0
+to 100, and calls the score "balanced." What has it decided without
+saying so? Write one sentence, then open the candidates and rank them.
+
+::: {.callout-tip collapse="true" title="Candidates for (a): open after writing your own"}
+- A. That grades and need matter equally.
+- B. An exchange rate: how many points of grades one point of need is
+  worth, which depends on how each was scored and how widely
+  applicants differ on it.
+- C. That grades and need can be put on one scale at all.
+- D. That grades measure merit.
+:::
+
+(b) A firm hires strictly by test score. Some applicants had no access
+to the test preparation that others paid for. The firm says it treats
+everyone the same. In what sense is that true? What would the firm do
+differently if it held that differences in score caused by unequal
+preparation should be discounted?
+
+(c) A city defends each of its speed cameras: at each one, the injuries
+prevented are worth more than the fines drivers pay. A critic replies
+that if cities installed a camera wherever that sum came out ahead,
+drivers would come to see fines as a way of raising money and stop
+trusting them. The city and the critic are judging two different
+things. What are they?
+
+(d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
+95% interval of $\pm 0.9$ points computed from the items. Rewording the
+prompt in ways that should not matter moves the score by about 3
+points. Would a benchmark of 100,000 items make the interval honest?
+
+(e) Choose (b) or (c). Who bears the cost of the choice the firm or the
+city made, and who could it be justified to?
 

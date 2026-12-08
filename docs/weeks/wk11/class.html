@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../styles.css">
 </head>
@@ -156,14 +185,14 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#how-this-sheet-works" id="toc-how-this-sheet-works" class="nav-link active" data-scroll-target="#how-this-sheet-works">How this sheet works</a></li>
   <li><a href="#in-class" id="toc-in-class" class="nav-link" data-scroll-target="#in-class">In class</a>
   <ul class="collapse">
-  <li><a href="#practice-questions-6-and-7" id="toc-practice-questions-6-and-7" class="nav-link" data-scroll-target="#practice-questions-6-and-7">Practice: questions 6 and 7</a></li>
-  <li><a href="#discussion-1-start-your-project" id="toc-discussion-1-start-your-project" class="nav-link" data-scroll-target="#discussion-1-start-your-project">Discussion 1: start your project</a></li>
-  <li><a href="#discussion-2-two-groups-meet" id="toc-discussion-2-two-groups-meet" class="nav-link" data-scroll-target="#discussion-2-two-groups-meet">Discussion 2: two groups meet</a></li>
-  <li><a href="#discussion-3-with-the-room" id="toc-discussion-3-with-the-room" class="nav-link" data-scroll-target="#discussion-3-with-the-room">Discussion 3: with the room</a></li>
+  <li><a href="#problem-1-short-questions" id="toc-problem-1-short-questions" class="nav-link" data-scroll-target="#problem-1-short-questions">Problem 1: short questions</a></li>
+  <li><a href="#discussion-1-plan-your-project" id="toc-discussion-1-plan-your-project" class="nav-link" data-scroll-target="#discussion-1-plan-your-project">Discussion 1: plan your project</a></li>
+  <li><a href="#discussion-2-plans-to-the-room" id="toc-discussion-2-plans-to-the-room" class="nav-link" data-scroll-target="#discussion-2-plans-to-the-room">Discussion 2: plans to the room</a></li>
+  <li><a href="#discussion-3-your-hardest-case" id="toc-discussion-3-your-hardest-case" class="nav-link" data-scroll-target="#discussion-3-your-hardest-case">Discussion 3: your hardest case</a></li>
   </ul></li>
   <li><a href="#if-there-is-time" id="toc-if-there-is-time" class="nav-link" data-scroll-target="#if-there-is-time">If there is time</a>
   <ul class="collapse">
-  <li><a href="#a-further-short-answer" id="toc-a-further-short-answer" class="nav-link" data-scroll-target="#a-further-short-answer">A further short answer</a></li>
+  <li><a href="#problem-2-more-short-questions" id="toc-problem-2-more-short-questions" class="nav-link" data-scroll-target="#problem-2-more-short-questions">Problem 2: more short questions</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -212,25 +241,77 @@ Note
 </div>
 <section id="how-this-sheet-works" class="level2">
 <h2 class="anchored" data-anchor-id="how-this-sheet-works">How this sheet works</h2>
-<p>The class has two parts. First, practice at the kind of question the exam asks: two of the practice questions, answered alone and then marked. Then a start on the group project, made in the room, with other students to test the plan on.</p>
-<p>Bring the practice questions and the project instructions. The sheet has no exercises or answers of its own: questions 6 and 7 of the practice questions are marked in class, and questions 1 to 5 are for your own time. Nothing in class is handed in.</p>
-<p>Each item ends by asking who bears the error, who gains, or who a choice could be justified to. The project asks the same of the system your group writes about.</p>
+<p>The class has three parts: short questions of the kind the exam asks, a start on the group project, and a last exercise about your own future work. Nothing is handed in. Bring the project instructions.</p>
+<p>Problem 1 mixes questions with one clear answer and questions with several acceptable answers, some better than others. For those, write your own answer before you open the candidates. Answers are shown in class. The practice questions released this week are for your own time.</p>
+<p>Each item ends by asking who bears a cost, who gains, or who a choice could be justified to.</p>
 </section>
 <section id="in-class" class="level2">
 <h2 class="anchored" data-anchor-id="in-class">In class</h2>
-<section id="practice-questions-6-and-7" class="level3">
-<h3 class="anchored" data-anchor-id="practice-questions-6-and-7">Practice: questions 6 and 7</h3>
-<ol type="1">
-<li>Alone, in silence (12 min): answer questions 6 and 7 of the practice questions as you would in the exam. Write no more sentences than each part asks for. Question 7 uses a result from question 4; your teacher gives it to you at the start.</li>
-<li>In pairs (6 min): swap answers. For each part of question 6, does your partner’s sentence answer the question that was asked, or only name an idea? Mark your partner’s question 7 against the marking printed in the question.</li>
-<li>With the room (12 min): your teacher goes through the marking. Check your own answers as you go. Last: in question 7, who could your choice be justified to, and who would object to it?</li>
+<section id="problem-1-short-questions" class="level3">
+<h3 class="anchored" data-anchor-id="problem-1-short-questions">Problem 1: short questions</h3>
+<p>Alone (11 min), answer each part in one or two sentences. Then check parts (a) to (e) against the answers (3 min), and in pairs rank the candidates for (f) and (g) (6 min).</p>
+<ol type="a">
+<li><p>A hiring test comes with the vendor’s claim: “Of the applicants our test passes, 90% go on to perform well.” Write this rate as a conditional probability. A good applicant the test rejected wants to know how often that happens to applicants like them: which rate is that? Suppose the share of applicants who would perform well is higher in one group than in another, and the vendor’s figure is 90% in both. Can the rate the rejected applicant asks about and the rate at which weaker applicants are passed both be the same in the two groups?</p></li>
+<li><p>A firm’s data policy says: “We ask for consent before every new use of customer data, because customers who find out their data was used without consent stop trusting us, and sales fall.” Would this reason require consent for a use that no customer could ever find out about? What kind of reason is it?</p></li>
+<li><p>A university reports that the gap in degree results between students from state schools and from private schools “disappears once first-year marks are controlled for.” Suppose school type affects first-year marks. What does the comparison at equal first-year marks estimate? Does it show that school type has no effect on degree results? What else must be true for the comparison to estimate even the first?</p></li>
+<li><p>A league table ranks universities by the salaries their graduates report five years after graduating. The reported salary is the measure, and the earnings it stands for are the intended outcome. A critic says the league table’s only problem is that reported salary is a poor measure of earnings. What does the critic miss?</p></li>
+<li><p>A recruiter’s model counts gaps in a CV against an applicant. One applicant has a two-year gap because she left work to care for a parent with a serious illness. Take the view that people should bear the costs of their choices but not of their circumstances. Is the gap a choice or a circumstance? What does the case show about the view?</p></li>
+<li><p>A food bank network sends deliveries to neighborhoods in proportion to the number of visits each had last year. Write one sentence on the most important problem with this rule. Then open the candidates and rank them, best first.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (f): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (f): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. Visits are a proxy for need, and every proxy is imperfect.</li>
+<li>B. Neighborhoods could inflate their visit counts to get more deliveries.</li>
+<li>C. Visits depend on whether there is a food bank nearby, so a neighborhood with great need and no food bank nearby gets few deliveries.</li>
+<li>D. Visits depend on nearby food banks and on last year’s deliveries, so the rule sends food where it went before, and a neighborhood that was missed stays missed.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="7" type="a">
+<li>A randomized test finds that a new feed design raises users’ time on the app by 4%, and the product lead concludes that “users prefer the new design.” Write one sentence on the best objection. Then open the candidates and rank them, best first.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (g): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (g): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. Correlation is not causation.</li>
+<li>B. 4% may not be statistically significant.</li>
+<li>C. The average can hide users who are worse off with the new design.</li>
+<li>D. Time on the app is what was measured, not whether users prefer the design or are better off; a design that is harder to put down also raises it.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="8" type="a">
+<li>Choose (f) or (g). If the weakest candidate is the answer that goes in the report, who bears the cost, and who gains from the problem going unnoticed?</li>
 </ol>
 </section>
-<section id="discussion-1-start-your-project" class="level3">
-<h3 class="anchored" data-anchor-id="discussion-1-start-your-project">Discussion 1: start your project</h3>
+<section id="discussion-1-plan-your-project" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-1-plan-your-project">Discussion 1: plan your project</h3>
 <ol type="1">
-<li>Form groups of three for the project (5 min).</li>
-<li>Talk through these questions (18 min), then the one after the list. Nothing needs to be written down. If your group has no topic yet, start from one of the kinds of system listed in the project instructions.
+<li>Form groups of three for the project (3 min).</li>
+<li>Talk through these questions (12 min). Nothing needs to be written down. If your group has no topic yet, start from one of the kinds of system listed in the project instructions.
 <ul>
 <li>What kind of system or study?</li>
 <li>What decision does it make or inform, who makes it, and who does it affect?</li>
@@ -244,18 +325,9 @@ Note
 Last: among the people the system affects, who would you need to hear from before choosing between your two options?</li>
 </ol>
 </section>
-<section id="discussion-2-two-groups-meet" class="level3">
-<h3 class="anchored" data-anchor-id="discussion-2-two-groups-meet">Discussion 2: two groups meet</h3>
-<p>Pair up with another group.</p>
-<ol type="1">
-<li>Each group in turn (3 min each): say what kind of system you chose, the decision it makes, one course idea you will use and what it shows about this system, and the formal ideas you might use.</li>
-<li>The other group then asks one question that it could not answer from what it heard (1 min each).</li>
-<li>Together (2 min): for each group’s two options, who has the strongest case for each? Which factual assumption could change the choice, and what disagreement would remain if everyone agreed on the facts?</li>
-</ol>
-</section>
-<section id="discussion-3-with-the-room" class="level3">
-<h3 class="anchored" data-anchor-id="discussion-3-with-the-room">Discussion 3: with the room</h3>
-<p>Three or four groups say where they are. For each, the room asks:</p>
+<section id="discussion-2-plans-to-the-room" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-2-plans-to-the-room">Discussion 2: plans to the room</h3>
+<p>Four or five groups each say, in about two minutes, their system, its decision, the course ideas they will use and their two options. For each, the room asks:</p>
 <ul>
 <li>Is the kind of system narrow enough to research in the time you have?</li>
 <li>Does each course idea show something about this system, or is it only named?</li>
@@ -264,12 +336,51 @@ Last: among the people the system affects, who would you need to hear from befor
 </ul>
 <p>Last: for each of your two options, what is the best argument you could give to the people it affects?</p>
 </section>
+<section id="discussion-3-your-hardest-case" class="level3">
+<h3 class="anchored" data-anchor-id="discussion-3-your-hardest-case">Discussion 3: your hardest case</h3>
+<ol type="1">
+<li>Alone, in writing (6 min). Imagine yourself a year or two into the career you hope for. What ethical challenge might you face in that role that would be the hardest for you to handle? It might be one where doing the right thing could really cost you, or one where it is very uncertain what the right thing is. Be specific: the role, who is asking, and what they ask.</li>
+<li>In pairs (8 min). Share as much as you want to, and no more. Ask each other: what makes it hard?</li>
+<li>Alone, in writing (5 min). What can you start doing now, in terms of goals or habits, to become the sort of person you would want to be in that scenario? Keep what you write.</li>
+<li>With the room (6 min). Volunteers share a goal or a habit, not their scenario.</li>
+</ol>
+<p>Ask yourself the same questions again when you have been in a job for a few years.</p>
+</section>
 </section>
 <section id="if-there-is-time" class="level2">
 <h2 class="anchored" data-anchor-id="if-there-is-time">If there is time</h2>
-<section id="a-further-short-answer" class="level3">
-<h3 class="anchored" data-anchor-id="a-further-short-answer">A further short answer</h3>
-<p>A further short answer, from your teacher. Answer it alone; the room then marks two answers aloud.</p>
+<section id="problem-2-more-short-questions" class="level3">
+<h3 class="anchored" data-anchor-id="problem-2-more-short-questions">Problem 2: more short questions</h3>
+<ol type="a">
+<li>A scholarship committee scores applicants as <span class="math inline">\(0.5 \times \text{grades} + 0.5 \times \text{need}\)</span>, each scored from 0 to 100, and calls the score “balanced.” What has it decided without saying so? Write one sentence, then open the candidates and rank them.</li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled" title="Candidates for (a): open after writing your own">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Candidates for (a): open after writing your own
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>A. That grades and need matter equally.</li>
+<li>B. An exchange rate: how many points of grades one point of need is worth, which depends on how each was scored and how widely applicants differ on it.</li>
+<li>C. That grades and need can be put on one scale at all.</li>
+<li>D. That grades measure merit.</li>
+</ul>
+</div>
+</div>
+</div>
+<ol start="2" type="a">
+<li><p>A firm hires strictly by test score. Some applicants had no access to the test preparation that others paid for. The firm says it treats everyone the same. In what sense is that true? What would the firm do differently if it held that differences in score caused by unequal preparation should be discounted?</p></li>
+<li><p>A city defends each of its speed cameras: at each one, the injuries prevented are worth more than the fines drivers pay. A critic replies that if cities installed a camera wherever that sum came out ahead, drivers would come to see fines as a way of raising money and stop trusting them. The city and the critic are judging two different things. What are they?</p></li>
+<li><p>A benchmark of 10,000 items gives a model a score of 71.2%, with a 95% interval of <span class="math inline">\(\pm 0.9\)</span> points computed from the items. Rewording the prompt in ways that should not matter moves the score by about 3 points. Would a benchmark of 100,000 items make the interval honest?</p></li>
+<li><p>Choose (b) or (c). Who bears the cost of the choice the firm or the city made, and who could it be justified to?</p></li>
+</ol>
 
 
 </section>

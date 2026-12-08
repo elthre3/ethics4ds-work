@@ -1,5 +1,5 @@
 ## Week 11: Practice and project planning
 
-The class works through practice questions and marks them, then starts the group project.
+The class works through short practice questions, starts the group project, and ends with an exercise on the hardest ethical challenge you might face early in your career.
 
 **Class:** [class sheet](weeks/wk11/class.html) ([.qmd](https://ethics4ds.com/weeks/wk11/class.qmd){download="class.qmd"})

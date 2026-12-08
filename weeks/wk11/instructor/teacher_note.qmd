@@ -9,54 +9,55 @@ format:
 
 ## Keep or rush
 
-In class order. Planned total 75 of the 80 minutes, with 5 of slack.
+In class order. Planned total 70 of the 80 minutes, with 10 of slack.
 The lecture this week is a guest's, so nothing in class assumes it.
-Students bring the practice questions and the project instructions;
-bring paper copies of both for those who forget. You mark from the
-practice questions' solutions and a note on marking them in class,
-both sent to you separately. Nothing is handed in.
+Nothing is handed in.
 
 | Item | Min | | If short |
 |---|---:|---|---|
-| Practice: questions 6 and 7, alone, in pairs, marked with the room | 30 | Keep | Question 6 only, attempted and marked; read out question 7's marking without the attempt |
-| Discussion 1, start your project: groups of three, the eight questions | 23 | Keep | The first four questions and the last |
-| Discussion 2, two groups meet | 10 | Keep | Each group says its system and decision only; one question each |
-| Discussion 3, with the room | 12 | Rush | Two groups |
+| Problem 1, short questions: alone, check, rank | 20 | Keep | Drop (e); rank (g) only |
+| Discussion 1, plan your project | 15 | Keep | The first four questions and the last |
+| Discussion 2, plans to the room | 10 | Rush | Two groups |
+| Discussion 3, your hardest case | 25 | Keep | Alone 5, pairs 6, alone 5, room 3 |
 
 : {tbl-colwidths="[44,6,10,40]"}
 
-Minimum class: every student has attempted question 6 and seen its
-marking, and every group has said its system and its decision aloud
-to someone outside the group.
+Minimum class: everyone has answered (a) to (d) and seen the answers,
+every group has talked through its plan, and everyone has written an
+answer to the last question of discussion 3.
 
 ## If you read on
 
 - Open the
   [complete class sheet](https://ethics4ds.com/teachers/wk11/class_complete.html)
-  on screen: the blue boxes are directions for you. There are no
-  answers in it; the practice questions' solutions are sent to you
-  separately and are not shown on screen.
-- Practice: run the 12 minutes in silence, as an exam. In pairs,
-  students mark each other's question 7 against the marking printed
-  in the question. Before the 12 minutes, give the class the result
-  from question 4 that the note names. Then go through question 6 part
-  by part: read out what each part needs and let students check their
-  own. The common
-  loss is a sentence that names an idea and does not answer the
-  question asked. Then mark two volunteers' question 7 aloud.
+  on screen when checking answers: the blue boxes are solutions.
+- Problem 1: keep the 11 minutes silent. Parts (a) to (e) each have one
+  answer; when checking, read out what a full answer must contain and
+  let students mark their own. The common loss is a sentence that names
+  an idea and does not take the step the part asks for: "it's a proxy"
+  for (d), or "it's consequentialism" for (b) without saying what the
+  reason implies.
+- On (f) and (g), students write their own sentence before opening the
+  candidates. In pairs they rank, then compare their own sentence with
+  the candidates. Take two or three rankings from the room and ask why
+  the top answer beats the second, not only which is right. Students
+  may argue for C over D in (f); both name the mechanism, and D adds
+  why it lasts.
 - Discussion 1: settle groups of three first (ask the convenor before
-  the class about leftovers). Walk around; a group that cannot name one
-  decision, who makes it and who it affects has a topic, not a system.
-- Discussion 2: keep time, 3 minutes to say and 1 to ask, then swap, and 2
-  together.
-- Discussion 3: choose groups whose plans show a common problem, and
+  the class about leftovers). Walk around. A group that cannot say what
+  decision its system makes or informs has a topic, not a system; ask
+  for one decision, who makes it, and who it affects. For a benchmark
+  or a published study, the decision may be about a model, a product
+  or a policy, and the people affected are downstream. Questions about
+  the project's rules go to the project instructions and the note sent
+  to you with them.
+- Discussion 2: pick groups whose plans show a common problem, and
   name it: too broad, ideas named and not used, formal ideas the
   argument does not need, a straw-man option.
-- Questions about the project's rules go to the project
-  instructions.
-- If there is time: the further short answer, from the note on
-  marking the practice questions, marked as question 7 was.
-- Every item ends with a question about who bears the error, who
-  gains, or who a choice could be justified to. A group that has an
-  answer and skips that question has not finished.
+- Discussion 3: sharing is voluntary at every step. What doing the
+  right thing would cost differs a lot between students, for example
+  with a visa or debt, so do not press anyone to say more. The room
+  shares goals and habits, not scenarios. If nobody starts, offer a
+  goal or habit of your own. Do not collect what they write; the point
+  is that they keep it.
 - This is the last class. The sheet sets no task.
