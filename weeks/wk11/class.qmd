@@ -56,7 +56,8 @@ old model. What objection is left that neither the consent nor
 (c) A police force reports that the gap in arrest rates between
 residents of two neighborhoods "disappears once the number of times
 each person was stopped is controlled for." Suppose the neighborhood a
-person lives in affects how often they are stopped. What does the
+person lives in affects how often they are stopped, and that being
+stopped more often makes an arrest more likely. What does the
 comparison at equal numbers of stops estimate? Does it show that where
 someone lives has no effect on whether they are arrested?
 
@@ -114,8 +115,8 @@ unnoticed?
 
 Choose one of the two pairs. Alone (3 min), name a similarity between
 the two ideas in two or three sentences. Then the room hears some
-answers and ranks them (5 min): which says most directly what the two
-have in common?
+answers to one pair and ranks them (5 min): which says most directly
+what the two have in common? Last, the room answers (c) (2 min).
 
 (a) The impossibility result for fairness criteria, and value
 pluralism.
@@ -123,8 +124,8 @@ pluralism.
 (b) A proxy outcome, such as health-care cost standing in for health
 need, and an analysis of complete cases only.
 
-(c) For the pair you chose, who is hurt when an analyst does not see
-what the two have in common?
+(c) For the pair you chose, who bears the cost when the problem the two
+share goes unnoticed, and who gains?
 
 ### Discussion 1: plan your project
 
@@ -204,14 +205,16 @@ discounted?
 injuries the camera prevents are worth more than the fines drivers
 pay. A critic replies that once cities follow the rule of putting a
 camera wherever that sum comes out ahead, drivers learn where cameras
-are and slow down only there. The city and the critic are judging two
+are, slow down only there, and speed up between them to make up
+time. The city and the critic are judging two
 different things. What are they, and why can they give different
 answers?
 
 (d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
 95% interval of $\pm 0.9$ points computed from the items. Rewording the
 prompt in ways that should not matter moves the score by about 3
-points. Would a benchmark of 100,000 items make the interval honest?
+points. Would a benchmark of 100,000 items give an interval that
+accounts for how much the score depends on the prompt's wording?
 
 (e) Choose (b) or (c). Who bears the cost of the choice the orchestra
 or the city made, and who could it be justified to?

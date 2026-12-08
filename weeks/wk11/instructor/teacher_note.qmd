@@ -9,14 +9,14 @@ format:
 
 ## Keep or rush
 
-In class order. Planned total 76 of the 80 minutes, with 4 of slack.
+In class order. Planned total 78 of the 80 minutes, with 2 of slack.
 The lecture this week is a guest's, so nothing in class assumes it.
 Nothing is handed in.
 
 | Item | Min | | If short |
 |---|---:|---|---|
 | Problem 1, short questions: alone, check, rank | 22 | Keep | Drop (c); rank (g) only |
-| Problem 2, what do these have in common | 8 | Keep | One pair only; rank three answers |
+| Problem 2, what do these have in common | 10 | Keep | Rank three answers; skip (c) |
 | Discussion 1, plan your project, alone or in groups | 13 | Keep | Questions 1, 2, 4, 7 and 9 |
 | Discussion 2, initial plans, open discussion | 8 | Rush | Two groups |
 | Discussion 3, your hardest case | 25 | Keep | Alone 5, pairs 6, alone 5, room 3 |
@@ -46,13 +46,15 @@ to the last question of discussion 3.
   the top answer beats the second, not only which is right. In (f), B
   and D can each be argued for first place. Pairs end on (h).
 - Problem 2: students choose one pair and write alone for 3 minutes.
-  Then take three or four answers to one pair, write the gist of each
-  on the board, and ask the room to rank them before showing the
-  solution's list. A stronger answer says what each idea is about,
-  names a shared mechanism or assumption rather than a shared word or
-  tool, gives an instance of each, and says where the similarity
-  stops. A tool or word answer moves up if it says why it applies to
-  both. Open the hint only for a student who is stuck.
+  Ask for a show of hands and take the pair more students chose. Take
+  three or four answers, write the gist of each on the board, and ask
+  the room to rank them before showing the solution's list. Leave the
+  last 2 minutes for (c), which asks who bears the cost and who gains.
+  A stronger answer says what each idea is about, names a shared
+  mechanism or assumption rather than a shared word or tool, gives an
+  instance of each, and says where the similarity stops. A tool or
+  word answer moves up if it says why it applies to both. If most of
+  the room is stuck after a minute, open the hint for everyone.
 - Problem 3 is for a class that finishes early, or for students to
   take away; its parts can be used in any order.
 - Discussion 1: project groups are already formed, but some members

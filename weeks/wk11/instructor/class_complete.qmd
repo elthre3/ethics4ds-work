@@ -11,13 +11,13 @@ st313:
   week: 11
   session: class
   register: 1
-  segments:                        # sums to 80: 76 of material and 4 of slack; production 76 (95%). Plan: wk11-class.r3.md and the convenor's addition of 8 December, 16:41 (two open-ended questions in the style of ST310's week 11 seminar problem 3, answers ranked by how directly they address the core of the question): the lecture is a guest's, so the course supplies no slides or notes; short questions with one clear answer or several to rank, in varied settings; project plans, alone or in groups; open discussion of the plans; a closing exercise on the hardest ethical challenge of a student's first years at work. Teacher directions are in the teacher note, so the class sheet with solutions shows only solutions. The problems and discussion 1 end with who bears a cost, who gains, or who a choice could be justified to (convenor, 26 October); discussion 2 is open (convenor, 8 December) and discussion 3 ends on goals and habits
+  segments:                        # sums to 80: 78 of material and 2 of slack; production 78 (98%). Plan: wk11-class.r3.md and the convenor's addition of 8 December, 16:41 (an open-ended question in the style of ST310's week 11 seminar problem 3, two pairs to choose from, answers ranked by how directly they address the core of the question): the lecture is a guest's, so the course supplies no slides or notes; short questions with one clear answer or several to rank, in varied settings; project plans, alone or in groups; open discussion of the plans; a closing exercise on the hardest ethical challenge of a student's first years at work. Teacher directions are in the teacher note, so the class sheet with solutions shows only solutions. The problems and discussion 1 end with who bears a cost, who gains, or who a choice could be justified to (convenor, 26 October); discussion 2 is open (convenor, 8 December) and discussion 3 ends on goals and habits
     - {label: "problem 1, short questions: alone, parts (a) to (g) (13), check the clear answers (3), rank the candidates for (f) and (g) and answer (h) (6); who bears the cost if the weakest candidate goes in the report", minutes: 22, mode: production, retrieves: [S1, S2, S3, S5, S6]}
-    - {label: "problem 2, what do these have in common: alone, one of two pairs (3), the room ranks answers read aloud (5); who is hurt when the similarity goes unnoticed", minutes: 8, mode: production, retrieves: [S2, S3, S5, S6]}
+    - {label: "problem 2, what do these have in common: alone, one of two pairs (3), the room ranks answers to one pair (5), then (c) (2); who bears the cost when the shared problem goes unnoticed", minutes: 10, mode: production, retrieves: [S2, S3, S5, S6]}
     - {label: "discussion 1, plan your project, alone or in project groups: nine questions; who in the affected group you would need to hear from", minutes: 13, mode: production, retrieves: [S6]}
     - {label: "discussion 2, initial plans: open discussion with the room", minutes: 8, mode: production, retrieves: [S6]}
     - {label: "discussion 3, your hardest case: alone (6), pairs (8), alone (5), room (6); goals and habits to start now", minutes: 25, mode: production, retrieves: [S6]}
-    - {label: "slack: overrun", minutes: 4, mode: exposition}
+    - {label: "slack: overrun", minutes: 2, mode: exposition}
   history: []
   complications: []
   retrieves: [S1, S2, S3, S4, S5, S6]
@@ -102,24 +102,27 @@ another. "Justice" is a fair name for it; naming it is not required.
 (c) A police force reports that the gap in arrest rates between
 residents of two neighborhoods "disappears once the number of times
 each person was stopped is controlled for." Suppose the neighborhood a
-person lives in affects how often they are stopped. What does the
+person lives in affects how often they are stopped, and that being
+stopped more often makes an arrest more likely. What does the
 comparison at equal numbers of stops estimate? Does it show that where
 someone lives has no effect on whether they are arrested?
 
 ::: {.callout-note .answer title="Solution" collapse="true"}
-It estimates the effect of neighborhood on arrest that does not go
-through stops, a direct effect. It does not show that neighborhood has
-no effect: the effect through stops, which exists by supposition, is
-left out, and that path is exactly where a difference in policing
-between the neighborhoods would act.
+On its own, an association: among people stopped equally often,
+arrest rates do not differ by neighborhood. It can be read as the effect
+of neighborhood on arrest that does not go through stops, a direct
+effect, only under assumptions: nothing unmeasured, such as age, affects
+both where people live and arrest, and nothing unmeasured, such as what
+a person was doing, affects both stops and arrest, since stops would
+then be a collider. Either way, it does not show that neighborhood has
+no effect: the effect through stops, which the question supposes, is
+left out, and that path is where a difference in policing between the
+neighborhoods would act.
 
-A full answer gives the effect not through stops and says no, because
-the path through stops is left out. Two further points earn credit:
-the comparison estimates even the direct effect only if nothing
-unmeasured, such as age, affects both where people live and whether
-they are arrested; and only if nothing unmeasured, such as what a
-person was doing when stopped, affects both stops and arrests, since
-stops would then be a collider.
+A full answer says no, because the path through stops is left out, and
+either names the direct effect with an assumption it needs, or says
+that the comparison on its own is an association that settles neither
+the direct nor the total effect.
 :::
 
 (d) A government ranks its regions by GDP per head. A critic says the
@@ -210,10 +213,11 @@ the candidates and rank them, best first.
 ::: {.callout-note .answer title="Solution" collapse="true"}
 C first, then A and D in either order, then B. C goes to the core:
 time on the app stands in for what the product lead claims, and it can
-rise without it. A and D are real limits, but each grants that time on
-the app tracks preference. B is the weakest: the test was randomized,
-so the two groups differ only by chance, and a test of significance
-is what answers that.
+rise without it. A and D are real but narrower: A says the average
+hides some users, and D that the rise may not last; neither says
+whether time measures preference. B is the weakest: the test was
+randomized, so the two groups differ only by chance, and even a
+significant rise in time would not show a preference.
 
 A full answer puts C first and says why B misses that the test was
 randomized.
@@ -236,8 +240,8 @@ A full answer names who bears the cost and who gains.
 
 Choose one of the two pairs. Alone (3 min), name a similarity between
 the two ideas in two or three sentences. Then the room hears some
-answers and ranks them (5 min): which says most directly what the two
-have in common?
+answers to one pair and ranks them (5 min): which says most directly
+what the two have in common? Last, the room answers (c) (2 min).
 
 (a) The impossibility result for fairness criteria, and value
 pluralism.
@@ -246,89 +250,137 @@ pluralism.
 need, and an analysis of complete cases only.
 
 ::: {.callout-tip .answer collapse="true" title="Hint"}
-For each idea, say what question it answers or what it shows, and
-under what condition. Then compare.
+For each idea, say what question it answers, what it shows or what it
+assumes, and under what condition. Then compare.
 :::
 
 ::: {.callout-note .answer title="Solution to (a)" collapse="true"}
-Answers from strongest to weakest, each true:
+Answers from strongest to weakest, each true, with the reason for its
+place:
 
-1. Both say that things we want cannot all be had, so a choice remains
-   that the analysis cannot make for us. When base rates differ between
-   groups, a predictor whose false positive rate is strictly between 0
-   and 1 cannot have both equal error rates and calibration by group;
-   plural values, such as need and benefit, can conflict with no
-   common measure to settle it. The similarity stops at the condition:
-   the impossibility holds only when base rates differ and prediction
-   is imperfect, while pluralism holds whatever the data. This answer
-   says what each idea is about, names the shared point, gives an
-   instance of each, and says where the similarity stops.
-2. Both force a choice in which something someone values is given up,
-   and each says what: an error-rate criterion or calibration; need or
-   benefit. Instances, but no limit.
-3. In both, giving one thing up can be the right choice and still a
-   loss to the people who valued it. True and to the point, but
-   without instances it could describe any hard decision.
-4. Both mean that a single score or criterion takes a side, whether or
-   not it says so. True, but it describes a consequence, not what the
-   two ideas share.
-5. In both, more data does not settle the disagreement. True, but a
-   property, not the reason.
-6. Both come up when deciding what is fair. True of the topic, not of
-   the ideas.
+1. *Both show that things we want can conflict, so that a choice
+   remains which no analysis makes for us. With different base rates,
+   a flag whose PPV is the same in two groups and strictly between 0
+   and 1 cannot also have equal false positive and false negative
+   rates; need and benefit can pull apart, with no common unit to
+   weigh them. The theorem holds only under its condition and a monist
+   accepts it too, while pluralism is a contested claim about values,
+   whatever the data.* Says what each idea is about, names the shared
+   point, gives an instance of each, and says where the similarity
+   stops.
+2. *Both can force a choice in which something someone values is given
+   up: equal PPV or equal error rates; need or benefit.* The shared
+   point with an instance of each, but no limit.
+3. *The impossibility result can be read as a case of value pluralism,
+   if each criterion stands for a different value.* Close to the core.
+   It moves up if it says which values, such as a flag meaning the
+   same in each group, and an equal share of the mistakes. Without the
+   "if" it claims too much: a monist accepts the theorem and denies
+   that the criteria stand for separate values.
+4. *In both, a single score or criterion takes a side, whether or not
+   it says so.* Specific to both ideas, but does not say why: no
+   criterion or value can be met without giving up another.
+5. *In both, giving one thing up can be the right choice and still a
+   loss.* True, but it could describe any hard decision.
+6. *In both, more observations of the same kind do not settle the
+   conflict.* True, but a property, not the reason.
+7. *Both involve trade-offs.* A shared word. It moves up if it says
+   what is traded and why no option avoids the trade.
 
-Common errors: "both show there is no right answer", which is too
-strong, since each leaves choices that can be defended, and treating
-pluralism as an excuse is the mistake the notes warn about; "the
-impossibility result shows fairness is impossible", which drops its
-condition; "one is mathematical and the other philosophical", which is
-a difference offered as a similarity.
+A tool-only answer, such as "both are handled in practice by choosing
+weights", moves up if it says what the weights do: set how much of one
+criterion or value is worth giving up for another, which no analysis
+fixes.
+
+A strong answer: *Both say that things we want can conflict, so a
+choice remains that no analysis makes for us. With different base
+rates, a flag cannot have both equal PPV and equal error rates in two
+groups, and need and benefit can pull apart with no common unit. The
+theorem holds only under its condition, while pluralism is a claim
+about values, whatever the data.*
+
+Common errors:
+
+- "Both show there is no right answer." This does not follow: some
+  choices can still be criticized and others defended, and values with
+  no common unit can still be compared.
+- "The impossibility result shows fairness is impossible." This drops
+  the condition, and each criterion can still be met on its own.
+- "One is mathematical and the other philosophical." A difference
+  offered as a similarity.
 :::
 
 ::: {.callout-note .answer title="Solution to (b)" collapse="true"}
-Answers from strongest to weakest, each true:
+Answers from strongest to weakest, each true, with the reason for its
+place:
 
-1. Both make an analysis answer a different question from the one
-   intended, in a direction set by who is affected, and neither shows
-   up in how well the model fits the data it has. Cost understates
-   need for patients who receive less care; complete cases misstate
-   the average when the people with holes in their records differ from
-   the rest. The similarity stops at what goes wrong: a proxy changes
-   what is recorded about everyone, a column, while complete cases
-   change who is in the data, rows; checking a proxy needs the
-   intended outcome for some people, and checking complete cases needs
-   to know about the people left out.
-2. Both make the data answer a different question from the one asked,
-   with an instance of each. Mechanism and instances, but no limit.
-3. Both can make a model accurate on the data it has and wrong for a
-   group of people. True, and says who bears it, but not why.
-4. Neither shows up in the model's accuracy or in cross-validation on
-   the same data. True, but a symptom, not the mechanism.
-5. Both can lead to some groups being treated worse than others. True,
-   but says nothing about either idea.
-6. Both are kinds of bias. A shared word.
+1. *Both can make an analysis answer a different question from the one
+   intended, through an error that is not random but depends on who the
+   person is, and neither shows in how well the model fits the data it
+   has. Cost understates need for patients who received less care;
+   complete cases misstate the average when the people with gaps in
+   their records differ from the rest. A proxy changes which outcome is
+   recorded, a column; complete cases change whose outcomes are
+   averaged, the rows.* Says what each is about, names the mechanism,
+   gives an instance of each, and says where the similarity stops.
+2. *Both are defaults nobody decided, each resting on an assumption the
+   data in hand cannot fully check: that cost stands for need, and that
+   the people with complete records are like those without.* Names the
+   shared assumption; checking either fully needs information from
+   outside the data.
+3. *Both can understate the people a system has seen less of: less
+   care means lower cost, and people seen less often can have more gaps
+   in their records.* Specific, and points to who bears it, but holds
+   only in some settings.
+4. *Both can make a model accurate on the data it has and wrong for
+   some people.* Says someone bears it, but not why.
+5. *Neither shows up in accuracy checked on held-out rows of the same
+   data.* True, but a symptom, not the mechanism.
+6. *Both can lead to some groups being treated worse than others.*
+   True of the consequence only.
+7. *Both can be sources of bias.* A shared word, and the "can" matters:
+   complete cases give an unbiased mean when the gaps are unrelated to
+   anything, and a proxy that differs from the outcome only by noise
+   is right on average.
 
 A tool-only answer, such as "both can be checked against a small
-sample of full records", moves up if it says why: the full records
-give the intended outcome for the proxy, and the people left out for
-complete cases. Common errors: "both are fixed by collecting more
-data", which is too strong, since more of the same data repeats the
-proxy and the selection; "both are measurement error", which confuses
-them with random noise; "a proxy affects only some people", a
-difference that is also wrong.
+sample of full records", moves up if it says why: full records give the
+intended outcome for the proxy, and the missing values of the people
+complete cases leave out.
+
+A strong answer: *A proxy can change which outcome we measure, and
+restricting to complete cases can change whose outcomes we average.
+Either can matter even when the model fits the available data well,
+because each rests on an assumption the data cannot fully check: that
+the proxy stands for the outcome intended, and that the people left
+out are like the rest.*
+
+Common errors:
+
+- "Both are fixed by collecting more data." Too strong: more of the
+  same data repeats the proxy and the selection.
+- "Both are measurement error." True of the proxy, false of complete
+  cases: there the recorded values can be exact and the mix of people
+  wrong.
+- "One is about columns and the other about rows." A difference
+  offered as a similarity.
 :::
 
-(c) For the pair you chose, who is hurt when an analyst does not see
-what the two have in common?
+(c) For the pair you chose, who bears the cost when the problem the two
+share goes unnoticed, and who gains?
 
 ::: {.callout-note .answer title="Solution" collapse="true"}
 For (a): the people on the side of whichever criterion or value is
-given up without anyone saying so, such as the group whose error rates
-differ under a calibrated score. For (b): the people the proxy or the
-sample understates, such as patients who received less care, or people
-whose records were incomplete.
+given up without anyone saying so, such as the group with the higher
+base rate, which gets the higher false positive rate when a flag has
+equal PPV and equal false negative rates; the organization gains a
+rule it can call fair on the criterion it kept. For (b): patients who
+received less care, scored as less in need, or people whose records
+have gaps, when they differ from the rest; those the analysis
+represents well gain the resources it steers to them.
 
-A full answer names a specific group and says why it is hurt.
+A full answer names a group that bears the cost and a group that
+gains.
 :::
 
 ### Discussion 1: plan your project
@@ -438,7 +490,8 @@ lessons.
 injuries the camera prevents are worth more than the fines drivers
 pay. A critic replies that once cities follow the rule of putting a
 camera wherever that sum comes out ahead, drivers learn where cameras
-are and slow down only there. The city and the critic are judging two
+are, slow down only there, and speed up between them to make up
+time. The city and the critic are judging two
 different things. What are they, and why can they give different
 answers?
 
@@ -446,8 +499,9 @@ answers?
 The city judges each act, each camera on its own consequences. The
 critic judges the rule, the practice of installing a camera wherever
 the sum is positive. They can differ because people respond to a rule
-once they know it: drivers who slow only near cameras speed elsewhere,
-so the injuries the rule prevents are fewer than the sum over cameras.
+once they know it: drivers who slow only near cameras speed up
+between them, so the injuries the rule prevents are fewer than the sum
+over cameras.
 
 A full answer names act and rule (or policy, or practice), and says
 that the difference comes from people responding to the rule.
@@ -456,16 +510,19 @@ that the difference comes from people responding to the rule.
 (d) A benchmark of 10,000 items gives a model a score of 71.2%, with a
 95% interval of $\pm 0.9$ points computed from the items. Rewording the
 prompt in ways that should not matter moves the score by about 3
-points. Would a benchmark of 100,000 items make the interval honest?
+points. Would a benchmark of 100,000 items give an interval that
+accounts for how much the score depends on the prompt's wording?
 
 ::: {.callout-note .answer title="Solution" collapse="true"}
 No. Ten times the items shrinks the interval from the items to about
-$\pm 0.3$ points ($0.9 / \sqrt{10} \approx 0.28$), but the variation
-between prompts stays, so the interval gets narrower and further from
-the real uncertainty.
+$\pm 0.3$ points ($0.9 / \sqrt{10} \approx 0.28$). It is then a
+narrower interval for the score at this one prompt; the variation
+between prompts is not in it, so as a statement about performance over
+reasonable prompts it is further from the real uncertainty.
 
 A full answer says no, because more items do not reduce the variation
-that comes from the prompt.
+that comes from the prompt. A remark that the interval is right for
+the score at this one prompt earns credit.
 :::
 
 (e) Choose (b) or (c). Who bears the cost of the choice the orchestra
