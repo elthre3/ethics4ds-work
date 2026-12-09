@@ -8,4 +8,4 @@ Scores, rankings and decision rules turn several values into one number, and exp
 
 **Lecture:** [notes](weeks/wk10/notes.html) · [slides](weeks/wk10/slides.html)
 
-**Class:** [class sheet](weeks/wk10/class.html) ([.qmd](https://ethics4ds.com/weeks/wk10/class.qmd){download="class.qmd"})
+**Class:** [class sheet](weeks/wk10/class.html) ([.qmd](https://ethics4ds.com/weeks/wk10/class.qmd){download="class.qmd"}) · [class sheet with solutions](https://ethics4ds.com/solutions/wk10/class_solutions.html)
