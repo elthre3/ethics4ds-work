@@ -18,7 +18,7 @@ time comes from the last discussion.
 | Problem 1: what a field's literature looks like (Ioannidis 2005); answers not revealed yet | 12 | Keep | (a) and (b); take (c), what the formula shows and what it does not, with the room at the reveal |
 | Discussion break: causes of the replication crisis, cultural and statistical | 10 | Keep | One cultural and one statistical cause from two groups |
 | Coding A.1 to A.3 and B.1 to B.3 | 24 | Keep | Part A in ten minutes at most; push everyone to B.2 and B.3 |
-| Reveal: problem 1 and the code; the two survivor histograms side by side | 7 | Keep | The two histograms, and B.2's 0.16 against 0.19 said aloud |
+| Reveal: problem 1 and the code; the survivor histogram | 7 | Keep | The histogram, and B.2's 0.16 against 0.19 said aloud |
 | Discussion: ethical impacts; what data scientists can do; the settings | 15 | Rush; cut first | Prompts 1 and 2 with the room; prompt 3 only if there is time; prompt 4 as a fallback |
 | To finish: one written sentence on p-hacking, cause and fix | 3 | Keep | |
 | The task for next time | 3 | Keep | Read the task aloud |
@@ -88,8 +88,8 @@ On the screen
 
 - During problem 1: its three ingredients ($p$, $\alpha$ and the power) and nothing else.
 - During coding: the `generate_data()` / `one_experiment()` block.
-- At the reveal: the two survivor histograms side by side. The
-  $\theta = 1$ survivors look like the null survivors.
+- At the reveal: the survivor histogram from coding A. Every survivor
+  looks like strong evidence, and none of them is.
 - During discussion: if the room uses a shared document, do not tidy it.
 
 Discussion prompt 3, if reached
@@ -103,7 +103,7 @@ Discussion prompt 3, if reached
   difficulty or with skill, in either direction. A filter biases the
   outcome only if it depends on the outcome or on something correlated
   with it.
-- Hired candidates: the rejected are unobserved. Who is in the data.
+- Hired candidates: the rejected are unobserved. Data selection: who is in the data.
 - Top-ten posts: selection on the extreme of a large group. What you see
   says more about the size and variance of the group's output than about
   its center.

@@ -35,18 +35,18 @@ may not, is there to make the hidden choice visible.
 There are six questions we will keep asking, lenses that bring hidden
 choices into focus.
 
-- **What are we optimizing or predicting?** Whose definition of the outcome
+- **Goal selection.** What are we optimizing or predicting? Whose definition of the outcome
   governs.
-- **Who is in the data?** Whether the unseen are like the seen, and who
+- **Data selection.** Who is in the data? Whether the unseen are like the seen, and who
   decided.
-- **Which comparison gets reported?** Whether the question was fixed before
+- **Honest reporting.** Which comparison gets reported? Whether the question was fixed before
   the answer.
-- **Who bears the error?** What each kind of mistake costs, and on whom
+- **Justice.** Who bears the error? What each kind of mistake costs, and on whom
   that cost falls.
-- **You have to choose, so choose, and defend it.** Sometimes the
+- **Ownership.** You have to choose, so choose, and defend it. Sometimes the
   mathematics proves that a choice is unavoidable. Pretending it was forced
   is its own failure.
-- **What can be changed, and how?** What things are considered
+- **Leverage.** What can be changed, and how? What things are considered
   "controlled for" or "held fixed," and is that realistic?
 
 Each of these ends with the same two words: *and why?*
@@ -546,10 +546,10 @@ classifier that flags people rather than hypotheses. We will do it again later i
 
 ## Lenses
 
-Which comparison gets reported? Inside a study: the best of $k$ tests,
+**Honest reporting.** Which comparison gets reported? Inside a study: the best of $k$ tests,
 the forking paths, the 208 genes.
 
-Who is in the data? Between studies. For anyone reading the literature,
+**Data selection.** Who is in the data? Between studies. For anyone reading the literature,
 the data are the published studies, and the ones in the file drawer are
 missing in a known direction. A meta-analysis that pools every published
 trial has a sample chosen by the filter, and Ioannidis's $p$ is a

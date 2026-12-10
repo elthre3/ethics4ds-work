@@ -735,7 +735,7 @@ Medicare, "where diagnoses do not affect most provider payments"
 (insurers and practices with the staff to do it) is a resource, so the
 count can pick up $W$ again by another route.
 
-(d) What are we optimizing or predicting? The index still needs a
+(d) Goal selection: what are we optimizing or predicting? The index still needs a
 weight on health against cost, a measure of health (here, recorded
 diagnoses again) and a threshold, and someone chooses each.
 :::

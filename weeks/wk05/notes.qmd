@@ -841,7 +841,7 @@ the same question the law asked, which comes back later in the course.
 
 ## Lenses
 
-Who is in the data? The babies who were born small. The people offered
+**Data selection.** Who is in the data? The babies who were born small. The people offered
 a place. The complete cases. The defendants a judge released. The
 studies that were published and the posts that reached a feed. In each,
 the rule that let people in depended on something connected to the
@@ -849,7 +849,7 @@ outcome, and restricting to the people it let in changed what the
 numbers mean. And what is in the data about them: the column that was
 dropped, on principle or by default, changed what the model could see.
 
-You have to choose, so choose, and defend it. A column with holes
+**Ownership.** You have to choose, so choose, and defend it. A column with holes
 forces a choice between dropping it, dropping the rows and filling in,
 and each depends on something the data do not settle: which causal
 graph $A$ is in, and whether the missing are like the observed once
@@ -857,7 +857,7 @@ you account for what was recorded, MAR or MNAR. Every analysis of
 incomplete data makes one of these assumptions; what varies is whether
 it is made on purpose, and whether anyone can later say why.
 
-What can be changed, and how? What things are considered "controlled
+**Leverage.** What can be changed, and how? What things are considered "controlled
 for" or "held fixed," and is that realistic? The coefficient on $A$
 holds the score fixed while the group changes, which is not something
 that happens to anyone. A comparison among low-birth-weight babies

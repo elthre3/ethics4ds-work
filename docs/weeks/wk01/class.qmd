@@ -30,8 +30,8 @@ time; they are not worked in class. The class works everything under
 
 Everything can be done by hand with $\Phi(1) = 0.84$, $\Phi(2) = 0.977$,
 $\phi(0) = 0.399$, $\phi(1) = 0.242$ and $\phi(2) = 0.054$. Use $c = 2$
-as the threshold throughout; it is close enough to 1.96. Answers are in
-the collapsed boxes. Attempt each part first.
+as the threshold throughout; it is close enough to 1.96.
+Answers are revealed in class. Attempt each part first.
 
 ### Exercise 1. Many tests
 
