@@ -873,10 +873,12 @@ Each number was computed correctly. Getting from the middle column to the right-
 Ownership covers both halves of the title. Then the two questions on the next slide.
 :::
 
+::: {.small}
 - **Ownership.** You have to choose, so choose, and defend it. "Pretending it was forced is its own failure." In the null ritual nobody chose the hypothesis, the level or the test. In the variance argument the first step is a correct calculation, and the steps after it are stated as if they followed from it.
 - **Goal selection.** What are we optimizing or predicting? A state's rate, or a person's. A group's average, or one of its members.
 - **Data selection.** Who is in the data? Under the two normal curves, 1 person in 26,000 is four standard deviations out. Fifteen-year-olds in one country or another, with a variance ratio from 0.95 to 1.24.
 - **Leverage.** What can be changed, and how? Group rates held fixed across states.
+:::
 
 ...and why?
 
