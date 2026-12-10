@@ -275,7 +275,7 @@ Among babies born small, birth weight is a constant, and smoking and $U$ are rel
 ## Colliders
 
 ::: {.notes}
-Retrieve from the reading: fork, chain, collider. Then the table. Restricting a sample to one value of a variable is conditioning on it, whether or not anybody runs a regression. The reading's own example is Berkson's hospital, and admitted students used to judge an admissions test. Lens F: what was held fixed here, and is that realistic?
+Retrieve from the reading: fork, chain, collider. Then the table. Restricting a sample to one value of a variable is conditioning on it, whether or not anybody runs a regression. The reading's own example is Berkson's hospital, and admitted students used to judge an admissions test. Lens: Leverage. What was held fixed here, and is that realistic?
 :::
 
 On a path, a *collider* is a variable both arrows point into: $A \to C \leftarrow Y$. The path is blocked until you condition on $C$, or on something $C$ causes.
@@ -467,7 +467,7 @@ Equality Act 2010 (c. 15), sections 13(1) and 19, legislation.gov.uk/ukpga/2010/
 ## Adjusting for a collider {minutes="2"}
 
 ::: {.notes}
-The other question: does A affect Y? Compare the groups' mean Y: zero, right. The coefficient on A in the model with X: minus one, wrong as an effect. Adjusting for confounders removes bias; adjusting for a collider adds it. Lens F: holding the score fixed while changing A is not something that happens to anyone.
+The other question: does A affect Y? Compare the groups' mean Y: zero, right. The coefficient on A in the model with X: minus one, wrong as an effect. Adjusting for confounders removes bias; adjusting for a collider adds it. Lens: Leverage. Holding the score fixed while changing A is not something that happens to anyone.
 :::
 
 Does $A$ affect $Y$?
@@ -692,9 +692,9 @@ Draw the graph and mark what the records condition on. Among admitted students, 
 Each lens, what it referred to this week. Then the question that splits the room, and the last slide.
 :::
 
-- **Who is in the data?** Babies born small; the complete cases; defendants a judge released; people offered a place. And what is recorded about them: the column that was dropped.
-- **You have to choose, so choose, and defend it.** Drop the column, drop the rows, or fill in: each depends on something the data do not settle, the graph $A$ is in, MAR or MNAR. A default makes the choice too, with nobody to defend it.
-- **What can be changed, and how?** What things are considered "controlled for" or "held fixed," and is that realistic? A score held fixed while the group changes. Birth weight held fixed while asking about smoking.
+- **Data selection.** Who is in the data? Babies born small; the complete cases; defendants a judge released; people offered a place. And what is recorded about them: the column that was dropped.
+- **Ownership.** You have to choose, so choose, and defend it. Drop the column, drop the rows, or fill in: each depends on something the data do not settle, the graph $A$ is in, MAR or MNAR. A default makes the choice too, with nobody to defend it.
+- **Leverage.** What can be changed, and how? What things are considered "controlled for" or "held fixed," and is that realistic? A score held fixed while the group changes. Birth weight held fixed while asking about smoking.
 
 ...and why?
 

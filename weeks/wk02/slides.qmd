@@ -215,7 +215,7 @@ Stark and Saltelli (2018), "What can statisticians do?"
 ## Richard Feynman, 1974
 
 ::: {.notes}
-What cargo cult science is missing, he says, is "a kind of utter honesty--a kind of leaning over backwards." The second quotation is last week's file drawer, in 1974. Then the lens, in week 1's words: the hypothesis, the level, the test and what to publish were all chosen by someone.
+What cargo cult science is missing, he says, is "a kind of utter honesty--a kind of leaning over backwards." The second quotation is last week's file drawer, in 1974. Then the lens, Ownership, in week 1's words: the hypothesis, the level, the test and what to publish were all chosen by someone.
 :::
 
 > "The first principle is that you must not fool yourself--and you are the easiest person to fool."
@@ -226,7 +226,7 @@ What cargo cult science is missing, he says, is "a kind of utter honesty--a kind
 "Cargo Cult Science."
 :::
 
-**You have to choose, so choose, and defend it.** Sometimes the mathematics proves that a choice is unavoidable. Pretending it was forced is its own failure.
+**Ownership.** You have to choose, so choose, and defend it. Sometimes the mathematics proves that a choice is unavoidable. Pretending it was forced is its own failure.
 
 ## The null ritual
 
@@ -870,13 +870,13 @@ Each number was computed correctly. Getting from the middle column to the right-
 ## Lenses this week
 
 ::: {.notes}
-The first lens covers both halves of the title. Then the two questions on the next slide.
+Ownership covers both halves of the title. Then the two questions on the next slide.
 :::
 
-- **You have to choose, so choose, and defend it.** "Pretending it was forced is its own failure." In the null ritual nobody chose the hypothesis, the level or the test. In the variance argument the first step is a correct calculation, and the steps after it are stated as if they followed from it.
-- **What are we optimizing or predicting?** A state's rate, or a person's. A group's average, or one of its members.
-- **Who is in the data?** Under the two normal curves, 1 person in 26,000 is four standard deviations out. Fifteen-year-olds in one country or another, with a variance ratio from 0.95 to 1.24.
-- **What can be changed, and how?** Group rates held fixed across states.
+- **Ownership.** You have to choose, so choose, and defend it. "Pretending it was forced is its own failure." In the null ritual nobody chose the hypothesis, the level or the test. In the variance argument the first step is a correct calculation, and the steps after it are stated as if they followed from it.
+- **Goal selection.** What are we optimizing or predicting? A state's rate, or a person's. A group's average, or one of its members.
+- **Data selection.** Who is in the data? Under the two normal curves, 1 person in 26,000 is four standard deviations out. Fifteen-year-olds in one country or another, with a variance ratio from 0.95 to 1.24.
+- **Leverage.** What can be changed, and how? Group rates held fixed across states.
 
 ...and why?
 

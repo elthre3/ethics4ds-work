@@ -103,7 +103,7 @@ Discussion prompt 3, if reached
   difficulty or with skill, in either direction. A filter biases the
   outcome only if it depends on the outcome or on something correlated
   with it.
-- Hired candidates: the rejected are unobserved. Who is in the data.
+- Hired candidates: the rejected are unobserved. Data selection: who is in the data.
 - Top-ten posts: selection on the extreme of a large group. What you see
   says more about the size and variance of the group's output than about
   its center.

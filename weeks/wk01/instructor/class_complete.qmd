@@ -190,8 +190,8 @@ arithmetic is not in dispute; the inputs are.
 
 (d) $p$. The hypotheses a field chooses to test are a sample, and a field
 that tests wild ideas has a different literature from one that tests safe
-ones, even at the same $\alpha$ and power. Who is in the data, and who
-decided.
+ones, even at the same $\alpha$ and power. Data selection: who is in the
+data, and who decided.
 :::
 
 ### Discussion break

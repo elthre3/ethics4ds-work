@@ -127,7 +127,7 @@ top_share <- counts |>
 ::: {.notes}
 Compress: the five parts. Plan 76 in the 80: opener 4, scores that sort people 16, differing definitions 7, conflicting definitions 20, remedies and their costs 21, where disparities come from 8; then 4 of slack. Dark = rush or skip.
 
-Cut order: (1) "Two calibrated scores" to one sentence; (2) "Impossibility for a score" to Theorem 1.1's statement; (3) the screening test to its first two questions; (4) "Two worlds" to the quotation. Do not cut the written commitment, the prediction, the derivation, the lens A question, the splitting question, or the screening test's first two questions.
+Cut order: (1) "Two calibrated scores" to one sentence; (2) "Impossibility for a score" to Theorem 1.1's statement; (3) the screening test to its first two questions; (4) "Two worlds" to the quotation. Do not cut the written commitment, the prediction, the derivation, the Goal selection question, the splitting question, or the screening test's first two questions.
 
 Pace: 0:04 Part 1; 0:20 Part 2; 0:27 Part 3; 0:47 Part 4; 1:02 screening test; 1:08 Part 5; 1:16 end.
 :::
@@ -581,7 +581,7 @@ A cutoff per group, 6 and 4 (circled), nearly equalizes the error rates. Then th
 ## Re-arrest is not reoffending {minutes="3"}
 
 ::: {.notes}
-Lens A. Who is arrested depends on who is policed, and a defendant held in jail cannot be re-arrested on the street (selective labels). In the fraud checks the outcome is a caseworker's decision, seen only for referred requests and a random sample of the rest, which the department uses to check for false negatives. Every rate here, prevalence included, is computed against the proxy.
+Lens: Goal selection. Who is arrested depends on who is policed, and a defendant held in jail cannot be re-arrested on the street (selective labels). In the fraud checks the outcome is a caseworker's decision, seen only for referred requests and a random sample of the rest, which the department uses to check for false negatives. Every rate here, prevalence included, is computed against the proxy.
 :::
 
 $Y = 1$ means a new arrest in Broward County's records within two years. What we want to know about is reoffending, $Y^*$. Nobody observes it.
@@ -653,10 +653,10 @@ Barocas, Hardt and Narayanan (2023), chapter 3, "Inherent limitations of observa
 Each lens, what it referred to this week. Then the last slide.
 :::
 
-- **What are we optimizing or predicting?** Re-arrest for reoffending; a caseworker's decline for fraud. Proxies or true outcomes?
-- **Which comparison gets reported?** ProPublica conditioned on the truth, the replies on the flag. The fraud checks report no error rates.
-- **Who bears the error?** A false positive, the person flagged, and detained where the flag decides; a false negative, someone else.
-- **You have to choose, so choose, and defend it.** Equal predictive value or equal error rates. A default chooses too.
+- **Goal selection.** What are we optimizing or predicting? Re-arrest for reoffending; a caseworker's decline for fraud. Proxies or true outcomes?
+- **Honest reporting.** Which comparison gets reported? ProPublica conditioned on the truth, the replies on the flag. The fraud checks report no error rates.
+- **Justice.** Who bears the error? A false positive, the person flagged, and detained where the flag decides; a false negative, someone else.
+- **Ownership.** You have to choose, so choose, and defend it. Equal predictive value or equal error rates. A default chooses too.
 
 ## Who chose the number? {minutes="3"}
 

@@ -198,7 +198,7 @@ ms4ds lists four difficulties:
 
 - Defining utility. Someone has to say what counts as good and how to
   measure it. In data science this is the choice of an outcome, a
-  metric or a loss function, and the first of the lenses asks
+  metric or a loss function, and the first of the lenses, Goal selection, asks
   about it: what are we optimizing or predicting?
 - Trading off one person's good against another's. A total or an
   average lets a gain to one person make up for a loss to another. The
@@ -967,7 +967,7 @@ version is a trial in which some schools are given a club at random.
 
 ## Lenses
 
-Which comparison gets reported? Attenders against non-attenders, or
+**Honest reporting.** Which comparison gets reported? Attenders against non-attenders, or
 attenders against non-attenders within each row of the table. Women who
 took hormones against women who did not, or women who started against
 women who did not, followed from the same day. In each pair the first
@@ -981,7 +981,7 @@ defined before treatment. The first is all a utilitarian choosing
 between everyone and no one needs; the second is closer to what the
 Belmont principle of justice asks about.
 
-You have to choose, so choose, and defend it. "Pretending it was forced
+**Ownership.** You have to choose, so choose, and defend it. "Pretending it was forced
 is its own failure." Which variables to adjust for follows from a graph,
 and you drew the graph. A colleague can draw another that fits the same
 numbers. The backdoor criterion narrows the choice. Given a graph, it
@@ -990,7 +990,7 @@ Declining to draw one does not remove the choice. The argument you are
 reading has usually drawn it already, as "$X$ causes $Y$", without
 saying so.
 
-What can be changed, and how? What things are considered "controlled
+**Leverage.** What can be changed, and how? What things are considered "controlled
 for" or "held fixed," and is that realistic? Adjusting for whether
 people worked last year holds that fixed while attendance is set; the
 colleague's graph says motivation would need holding fixed too, and

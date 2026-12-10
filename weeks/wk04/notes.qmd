@@ -242,7 +242,7 @@ The two differ by three routes.
    and systems it is applied to act on $Y$ itself. The equation for
    $Y$ changes.
 
-The first lens asks about every row of the table: what are we
+The first lens, Goal selection, asks about every row of the table: what are we
 optimizing or predicting? The answer "cost" or "views" is correct and
 incomplete. The next question is what the number was taken to stand
 for, and who decided that it could.
@@ -324,7 +324,7 @@ The paper's abstract describes the first figure as "the percentage of
 Black patients receiving additional help," which is not what was
 computed; the body gives the Black share of patients auto-identified
 at the 97th percentile. A paper about a loosely specified target whose
-abstract loosely specifies its own number is the first lens applied to
+abstract loosely specifies its own number is the first lens, Goal selection, applied to
 the paper that teaches it. Read the body.
 
 ### A model: an offset for one group
@@ -432,7 +432,7 @@ The offset moves the second error onto one group. For a Black patient
 at the enrollment threshold, the score says "not ill enough" at a level
 of illness at which it says "selected" for a White patient. The price
 of an error is paid by the person it falls on, and the offset determines
-who that is. The fourth lens asks who bears the error; here the answer
+who that is. The fourth lens, Justice, asks who bears the error; here the answer
 is the group whose costs were lower at the same need.
 
 Then the standing question. Who benefited from that choice being
@@ -992,14 +992,14 @@ write for the score.
 
 ## Lenses
 
-What are we optimizing or predicting? Cost, standing in for need.
+**Goal selection.** What are we optimizing or predicting? Cost, standing in for need.
 Citations, standing in for a contribution. A placement rate, standing
 in for jobs created. Views, or watch time, standing in for a viewer's
 good. In each case the first word is what the system can measure and
 the second is what someone wanted; the system's designer chose the
 first and the system optimized it.
 
-Who bears the error? A threshold at the 97th percentile makes two
+**Justice.** Who bears the error? A threshold at the 97th percentile makes two
 errors, a place used on someone who did not need it and a person left
 out who did, and trades them against each other, whether by a judgment
 about their costs or by how many places the program has. An offset in the
@@ -1009,7 +1009,7 @@ difference between the robot's reward and a clean room; the job
 seekers a center did not refer bear the difference between its
 placement rate and the jobs the course would have created.
 
-What can be changed, and how? What things are considered "controlled
+**Leverage.** What can be changed, and how? What things are considered "controlled
 for" or "held fixed," and is that realistic? This lens is new this
 week, and it is causal modeling put as a question. Benefit is an
 effect: it compares the same patient with the extra care and without

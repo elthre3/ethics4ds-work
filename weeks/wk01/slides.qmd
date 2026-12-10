@@ -296,9 +296,9 @@ grades used.
 
 ## Lenses this week
 
-- **Which comparison gets reported?** Inside a study: the best of $k$, the
+- **Honest reporting.** Which comparison gets reported? Inside a study: the best of $k$, the
   forking paths, 208 or 20,000.
-- **Who is in the data?** Between studies: the literature is the published
+- **Data selection.** Who is in the data? Between studies: the literature is the published
   studies, and the file drawer is missing in a known direction.
 
 …and why?
