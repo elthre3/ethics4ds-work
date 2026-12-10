@@ -60,8 +60,8 @@ time; they are not worked in class. The class works everything under
 
 Everything can be done by hand with $\Phi(1) = 0.84$, $\Phi(2) = 0.977$,
 $\phi(0) = 0.399$, $\phi(1) = 0.242$ and $\phi(2) = 0.054$. Use $c = 2$
-as the threshold throughout; it is close enough to 1.96. Answers are in
-the collapsed boxes. Attempt each part first.
+as the threshold throughout; it is close enough to 1.96.
+Answers are in the collapsed boxes. Attempt each part first.
 
 ### Exercise 1. Many tests
 
@@ -130,7 +130,7 @@ difference?
 applies to which quantity.
 
 ::: {.callout-note .answer title="Solution" collapse="true"}
-(a) $\phi(2)/(1-\Phi(2)) = 0.054/0.023 \approx 2.37$. A reported true null
+(a) $\phi(2)/(1-\Phi(2)) = 0.054/0.023 \approx 2.35$. A reported true null
 is, on average, about 2.4 standard errors from zero, and the filter created
 that from nothing.
 

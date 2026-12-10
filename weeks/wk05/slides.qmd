@@ -617,10 +617,10 @@ Lakkaraju, Kleinberg, Leskovec, Ludwig and Mullainathan (2017), "The Selective L
 ## Filling in
 
 ::: {.notes}
-The third choice on the map. Names only; the class does the work this week: multiple imputation against mean imputation and the other quick fixes, and what still fails under MNAR. One sentence each at most: a single fill-in analyzed as if observed gives standard errors that are too small; multiple imputation draws several and puts the variance back (Rubin's rule, in the notes). Then the sentence to leave with: the model the fill-ins come from is an assumption about values nobody observed, usually MAR given what you put in it.
+The third choice on the map. Names only; the class does the work this week: multiple imputation against mean and regression imputation, and what still fails under MNAR. One sentence each at most: a single fill-in analyzed as if observed gives standard errors that are too small; multiple imputation draws several and puts the variance back (Rubin's rule, in the notes). Then the sentence to leave with: the model the fill-ins come from is an assumption about values nobody observed, usually MAR given what you put in it.
 :::
 
-Ways to fill a hole, worked through in the class:
+Ways to fill a hole. The class works the first two and the fourth:
 
 - the mean of the recorded values: *mean imputation*;
 - a regression prediction from the recorded columns: *regression imputation*;
