@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Study guide – ethics 4 data science</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-bb5ce4f09c3d713477d34b1921f208f7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title"><i class="fa-solid fa-chart-simple fa-large" aria-label="chart-simple"></i> ethics 4 data science</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-references" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">references</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-references">    
+        <li>
+    <a class="dropdown-item" href="https://www.bitbybitbook.com/en/1st-ed/ethics/">
+ <span class="dropdown-text">Bit by Bit</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://fairmlbook.org/">
+ <span class="dropdown-text">Fairness and Machine Learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://data-feminism.mitpress.mit.edu/">
+ <span class="dropdown-text">Data Feminism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://rss.org.uk/RSS/media/News-and-publications/Publications/Reports%20and%20guides/A-Guide-for-Ethical-Data-Science-Final-Oct-2019.pdf">
+ <span class="dropdown-text">RSS Guidelines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice">
+ <span class="dropdown-text">ASA Guidelines</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.acm.org/code-of-ethics">
+ <span class="dropdown-text">ACM Guidelines</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text"><i class="fa-solid fa-house fa-large" aria-label="house"></i> content</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./study-guide.html" aria-current="page"> 
+<span class="menu-text"><i class="fa-solid fa-book-open fa-large" aria-label="book-open"></i> study guide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text"><i class="fa-solid fa-user fa-large" aria-label="user"></i> about</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-six-lenses" id="toc-the-six-lenses" class="nav-link active" data-scroll-target="#the-six-lenses">The six lenses</a></li>
+  <li><a href="#week-1-selection-and-the-replication-crisis" id="toc-week-1-selection-and-the-replication-crisis" class="nav-link" data-scroll-target="#week-1-selection-and-the-replication-crisis">Week 1: Selection and the replication crisis</a></li>
+  <li><a href="#week-2-mindless-statistics-and-sophisticated-bigotry" id="toc-week-2-mindless-statistics-and-sophisticated-bigotry" class="nav-link" data-scroll-target="#week-2-mindless-statistics-and-sophisticated-bigotry">Week 2: Mindless statistics and sophisticated bigotry</a></li>
+  <li><a href="#week-3-ethics-and-causation" id="toc-week-3-ethics-and-causation" class="nav-link" data-scroll-target="#week-3-ethics-and-causation">Week 3: Ethics and causation</a></li>
+  <li><a href="#week-4-whats-the-score" id="toc-week-4-whats-the-score" class="nav-link" data-scroll-target="#week-4-whats-the-score">Week 4: What’s the score?</a></li>
+  <li><a href="#week-5-who-counts-as-a-case" id="toc-week-5-who-counts-as-a-case" class="nav-link" data-scroll-target="#week-5-who-counts-as-a-case">Week 5: Who counts as a case</a></li>
+  <li><a href="#week-7-fairness-i-observational" id="toc-week-7-fairness-i-observational" class="nav-link" data-scroll-target="#week-7-fairness-i-observational">Week 7: Fairness I: observational</a></li>
+  <li><a href="#week-8-fairness-ii-causal" id="toc-week-8-fairness-ii-causal" class="nav-link" data-scroll-target="#week-8-fairness-ii-causal">Week 8: Fairness II: causal</a></li>
+  <li><a href="#week-9-ethics-of-ai" id="toc-week-9-ethics-of-ai" class="nav-link" data-scroll-target="#week-9-ethics-of-ai">Week 9: Ethics of AI</a></li>
+  <li><a href="#week-10-value-pluralism-utility-and-justice" id="toc-week-10-value-pluralism-utility-and-justice" class="nav-link" data-scroll-target="#week-10-value-pluralism-utility-and-justice">Week 10: Value pluralism, utility, and justice</a></li>
+  <li><a href="#week-11-practice-and-project-planning" id="toc-week-11-practice-and-project-planning" class="nav-link" data-scroll-target="#week-11-practice-and-project-planning">Week 11: Practice and project planning</a></li>
+  <li><a href="#ideas-that-run-through-the-course" id="toc-ideas-that-run-through-the-course" class="nav-link" data-scroll-target="#ideas-that-run-through-the-course">Ideas that run through the course</a></li>
+  <li><a href="#letters-that-change-meaning" id="toc-letters-that-change-meaning" class="nav-link" data-scroll-target="#letters-that-change-meaning">Letters that change meaning</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Study guide</h1>
+<p class="subtitle lead">A summary of the course, week by week</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>This guide is a summary of everything we covered in ST313 this term, one week at a time. It’s meant to be read alongside the lecture notes, which are the full record. For each week it says what the main ideas were, how they fit together, and where to find them. Some material is in the notes or on a class sheet and not on any slide, so each week also says where that is. Anything marked (optional) was marked optional in the course materials, and full references for the works mentioned are in each week’s notes and class sheet.</p>
+<p>Most weeks had two kinds of question in them. The mathematics isn’t contested: a derivation is right or it isn’t. Which model describes a real case, and what should be done about it, often is contested. My views on those questions aren’t a consensus, and you don’t have to share them. What counts is whether you can find a defensible position, say what it assumes, and defend it against the strongest objection. A well-argued position I think is wrong can still get full marks.</p>
+<section id="the-six-lenses" class="level2">
+<h2 class="anchored" data-anchor-id="the-six-lenses">The six lenses</h2>
+<p>We kept coming back to six questions. We call them lenses because they bring hidden choices into focus. Each has a name, and each ends with the same two words: <em>and why?</em></p>
+<ul>
+<li><strong>Goal selection.</strong> What are we optimizing or predicting?</li>
+<li><strong>Data selection.</strong> Who is in the data?</li>
+<li><strong>Honest reporting.</strong> Which comparison gets reported?</li>
+<li><strong>Justice.</strong> Who bears the error?</li>
+<li><strong>Ownership.</strong> You have to choose, so choose, and defend it.</li>
+<li><strong>Leverage.</strong> What can be changed, and how?</li>
+</ul>
+<p>The lenses are defined in the <a href="https://ethics4ds.com/weeks/wk01/notes.html">week 1 notes</a>, and most weeks’ notes have a section that applies some of them to that week’s material. There is also a standing question that the lenses can’t answer: who benefited from that choice being invisible, and would a more competent analyst have chosen differently? Sometimes the answer is yes and the fix is better statistics. Sometimes it’s no: the technique was defensible and the harm came from somewhere else.</p>
+</section>
+<section id="week-1-selection-and-the-replication-crisis" class="level2">
+<h2 class="anchored" data-anchor-id="week-1-selection-and-the-replication-crisis">Week 1: Selection and the replication crisis</h2>
+<p><a href="https://ethics4ds.com/weeks/wk01/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk01/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk01/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk01/class_solutions.html">with solutions</a></p>
+<p>Many published results fail to replicate. The lecture offered two explanations: misconduct, or a filter that needs no bad behavior from anyone. Most of the week is about the second. If significant results are more likely to be written up, then the published literature is a filtered sample of the studies that were run, and an estimate we only see when it clears the threshold is biased upward.</p>
+<p>We built that filter in a simulation of honest studies, 40% of them testing true nulls, in which nine studies in ten were written up only if they were significant. The published z-values had the same hole between <span class="math inline">\(-2\)</span> and <span class="math inline">\(2\)</span> as a histogram of z-values from Medline. Then we derived how big the bias is. It’s larger when power is lower, so the studies most likely to exaggerate are the underpowered ones that happened to pass. The same filter works inside a single study when an analyst runs several comparisons and reports the best one, and pre-specifying the analysis is the remedy.</p>
+<ul>
+<li><strong>Rejection rate and power.</strong> The z-value is an estimate divided by its standard error, and the standardized effect is <span class="math inline">\(\theta = \mu/\mathrm{se}\)</span>. Power depends on <span class="math inline">\(\theta\)</span>, and the analyst usually controls only <span class="math inline">\(n\)</span>.</li>
+<li><strong>The significance filter</strong> (also called the file-drawer effect, publication bias, and the winner’s curse). For <span class="math inline">\(Z \sim N(\theta, 1)\)</span> seen only above <span class="math inline">\(c\)</span>, <span class="math inline">\(E[Z \mid Z &gt; c] = \theta + \phi(c - \theta)/(1 - \Phi(c - \theta))\)</span>. A true null that passes at <span class="math inline">\(c = 1.96\)</span> is about 2.3 standard errors from zero on average. “The file-drawer effect turns variance into bias.”</li>
+<li><strong>Many comparisons.</strong> With <span class="math inline">\(k\)</span> independent tests of true nulls, <span class="math inline">\(P(\text{some } p &lt; 0.05) = 1 - 0.95^k\)</span>. The garden of forking paths, and pre-specification as the remedy.</li>
+<li><strong>False rejections.</strong> If a share <span class="math inline">\(p\)</span> of the hypotheses tested have a real effect, <span class="math inline">\(P(H_0 \text{ true} \mid \text{reject}) = (1 - p)\alpha / \big((1 - p)\alpha + p(1 - \beta)\big)\)</span>. Where real effects are rare and power is low, most rejections are false.</li>
+<li><strong>A/B testing.</strong> A company that ships a variant only when its measured lift is significant will overstate the lifts it ships. This is the filter outside science.</li>
+</ul>
+<p>The week ends on the standing question, with one case answered each way. Lucia de Berk, a Dutch nurse, was convicted partly on a calculation that put the chance of a coincidence at 1 in 342 million. The notes answer yes: a product of p-values is not a p-value, the conditional probability was transposed, and incidents were classified by people who knew she had been present. Ofqual’s 2020 grades get a no. As statistics the model was defensible, and the harm came from using a rule about school histories to decide individual futures. If you find yourself giving the same answer every time, you need to recalibrate.</p>
+<p><strong>In the notes, not on a slide:</strong> the derivation of the filter, the definitions of forking paths and pre-specification, and the verdicts on the two cases. (optional) Sign and magnitude errors; shrinkage, an empirical Bayes view.</p>
+</section>
+<section id="week-2-mindless-statistics-and-sophisticated-bigotry" class="level2">
+<h2 class="anchored" data-anchor-id="week-2-mindless-statistics-and-sophisticated-bigotry">Week 2: Mindless statistics and sophisticated bigotry</h2>
+<p><a href="https://ethics4ds.com/weeks/wk02/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk02/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk02/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk02/class_solutions.html">with solutions</a></p>
+<p>This week has two halves. The first is about statistics practiced as a ritual. Feynman called the general pattern cargo cult science: all the forms of an investigation without the thing that makes it work. His first principle is that you must not fool yourself. Stark and Saltelli apply the idea to statistics, and Gigerenzer describes a “null ritual” that tests a null hypothesis with no alternative, and so with no power. Six common statements about a p-value of 0.01 are all false, and in one survey most students and teachers marked at least one of them as true.</p>
+<p>The second half is about correct numbers that fool people when they’re read as answers to a different question. In Freedman’s example, the share of people born abroad and the share with high family incomes have a correlation of 0.52 across the fifty states. Among people the correlation is <span class="math inline">\(-0.05\)</span>, and the foreign-born were less likely to have high incomes. Averaging people into areas keeps a regression slope and raises <span class="math inline">\(R^2\)</span>, so a strong relationship between area averages says little about the people in them.</p>
+<p>The last piece is an argument about women in science. With equal means, a small difference in the spread of two groups’ scores becomes a large ratio far out in a tail. The argument then goes from a difference in spread to a share of a tail, from there to a share of a profession, from there to a claim that the difference is intrinsic, and finally to one applicant. Only the first step is a calculation. Whether any of the steps deserves the word “bigotry” is left to you.</p>
+<ul>
+<li><strong>Ritual.</strong> A p-value is <span class="math inline">\(P(|T| \ge t \mid H_0)\)</span>. It is not <span class="math inline">\(P(H_0 \mid \text{data})\)</span>, not the level, and not the chance that a repeat is significant.</li>
+<li><strong>Groups and individuals.</strong> The ecological fallacy is “thinking that relationships observed for groups necessarily hold for individuals”. Statistical discrimination is “A decision about a person, made from the average of a group they belong to.” Is an aggregate claim about a group ever a claim about a member of it?</li>
+<li><strong>Spreads and tails.</strong> Under normal curves with equal means, a small difference in spread gives a ratio of the two groups’ shares in the upper tail that grows with the cutoff.</li>
+<li><strong>The largest of <span class="math inline">\(n\)</span>.</strong> <span class="math inline">\(P(M_n \le x) = F(x)^n\)</span>. When a feed shows the most extreme item from each group and both groups draw from the same distribution, the larger group’s item is the more extreme with probability equal to its share of the items.</li>
+</ul>
+<p><strong>In the notes (“For the class”) and the class sheet, not on a slide:</strong> ecological regression, <span class="math inline">\(y = px + q(1 - x)\)</span>; the constancy assumption; the bounds that area data give with no assumption; the overall slope as a weighted average of the between-area and within-area slopes; two studies of infants.</p>
+</section>
+<section id="week-3-ethics-and-causation" class="level2">
+<h2 class="anchored" data-anchor-id="week-3-ethics-and-causation">Week 3: Ethics and causation</h2>
+<p><a href="https://ethics4ds.com/weeks/wk03/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk03/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk03/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk03/class_solutions.html">with solutions</a></p>
+<p>Judging an action by its effects means comparing what happens if it’s taken with what would have happened otherwise. That’s a causal claim, and data on the people who happened to be treated don’t settle it. This week puts the two halves of that sentence side by side: ethical frameworks, and the causal models we need to apply them.</p>
+<p>We began with four frameworks for judging whether an action is right, and with applied principles: the Belmont Report, written after the Tuskegee study, the Menlo Report, and the five Cs. Utilitarianism has four standard difficulties, and each has a counterpart in data science. Defining utility is choosing a metric or a loss, and a model is a rule, so the question of judging acts or rules applies to it directly.</p>
+<p>The second half builds the tools. A structural causal model is a program: each variable is computed from its parents and some noise. Conditioning on <span class="math inline">\(X\)</span> looks at the people whose <span class="math inline">\(X\)</span> happened to take a value, and intervening on <span class="math inline">\(X\)</span> replaces the line of the program that computes it. In a job-search example (the numbers are invented), people who took a course were 28 points more likely to be in work. Split by whether they had worked the year before, each row showed 10 points, and the adjustment formula gives an average treatment effect of 0.10.</p>
+<ul>
+<li><strong>Four frameworks.</strong> Consequentialism judges an action by its effects, deontology by a rule or duty, virtue ethics by the character it expresses, and pragmatic ethics by norms held like hypotheses and revised by inquiry.</li>
+<li><strong>Applied principles.</strong> Belmont: respect for persons, beneficence, and justice. Menlo adds respect for law and the public interest. The five Cs: consent, clarity, consistency and trust, control and transparency, and consequences.</li>
+<li><strong>Causal models.</strong> Fork, chain, and collider. <span class="math inline">\(P(Y \mid X = x)\)</span> describes the people whose <span class="math inline">\(X\)</span> happened to be <span class="math inline">\(x\)</span>, and <span class="math inline">\(P(Y \mid do(X := x))\)</span> sets <span class="math inline">\(X\)</span> to <span class="math inline">\(x\)</span> for everyone. The average treatment effect is <span class="math inline">\(E[Y \mid do(X := 1)] - E[Y \mid do(X := 0)]\)</span>. Treating <span class="math inline">\(n\)</span> people changes the expected total by <span class="math inline">\(n\)</span> times that effect, and it doesn’t say who gains: an average can be positive with some people made worse off.</li>
+<li><strong>Adjustment.</strong> <span class="math inline">\(P(Y = y \mid do(X := x)) = \sum_z P(Y = y \mid X = x, Z = z)\,P(Z = z)\)</span>, when <span class="math inline">\(Z\)</span> satisfies the backdoor criterion. The weights are shares of the whole population. Randomizing <span class="math inline">\(X\)</span> removes every arrow into it, even from variables nobody measured.</li>
+</ul>
+<p>The week ends on a point that comes back many times. A second graph, with unmeasured motivation, fits the same data, and under it the 10 points probably overstates the effect. Two graphs can fit one table, so the analyst has to choose one and defend it, and a consequentialist’s case for a policy stands or falls with that choice. That leads to the question on the last slide: “Does consequentialism become more or less defensible once you have to write the causal model down?”</p>
+<p><strong>In the notes, not on a slide:</strong> the hormone therapy studies, which exercise 4 uses. (optional) Berkeley admissions, 1973; omitted-variable bias, which exercise 1 uses. The rule for a path through a collider is on the class sheet and in the reading.</p>
+</section>
+<section id="week-4-whats-the-score" class="level2">
+<h2 class="anchored" data-anchor-id="week-4-whats-the-score">Week 4: What’s the score?</h2>
+<p><a href="https://ethics4ds.com/weeks/wk04/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk04/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk04/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk04/class_solutions.html">with solutions</a></p>
+<p>A score is a number computed about a person and used to decide something about them. It measures one thing, <span class="math inline">\(Y\)</span>, and is taken to stand for another, <span class="math inline">\(Y^\star\)</span>, the one we would use if we could. The two differ in three ways: through noise, through an offset that differs between groups, and through the response of the people measured.</p>
+<p>The main case was a risk score that a health system used to choose patients for extra care. It predicted medical cost, race wasn’t an input, and at the same score Black patients were sicker, so fewer of them were flagged. The cost data weren’t wrong. The choice was to use cost as the label for need, and the lecture asks you to vote on whether that was a technical error or a value choice. A simple model explains the finding. With <span class="math inline">\(Y = Y^\star + \beta_A A\)</span>, an offset is a threshold moved for one group: that group is selected less often, and the members of it who are selected are sicker.</p>
+<p>The third part restates the gap in the letters of reinforcement learning (state <span class="math inline">\(S\)</span>, action <span class="math inline">\(A\)</span>, reward <span class="math inline">\(R\)</span>, policy <span class="math inline">\(\pi\)</span>, utility <span class="math inline">\(U\)</span>). An agent maximizes the reward it’s given, and a utilitarian wants utility, which is what we actually wanted. A cleaning robot rewarded for seeing no mess, and a job center judged on its placement rate, both meet the reward without the utility. For the hospital, need and benefit are two candidates for the utility. Telling them apart is a causal question, and choosing between them is a value judgment.</p>
+<p>Then the people measured respond. Goodhart’s law: “When a measure becomes a target, it ceases to be a good measure.” In causal terms, rewarding a score replaces the equation that generates it, which is an intervention. Gaming raises <span class="math inline">\(Y\)</span> without <span class="math inline">\(Y^\star\)</span>, and improvement raises both. If everyone can respond by the same amount, the same people are still selected. If only some can, places move toward them.</p>
+<ul>
+<li><strong>Who bears the error.</strong> A threshold trades two errors, and an offset moves one of them, being left out though ill, onto one group.</li>
+<li><strong>Noise.</strong> A noisy measure flattens a slope by its reliability <span class="math inline">\(\lambda\)</span>. With an omitted variable as well, the slope is <span class="math inline">\(\lambda(\beta + \gamma\delta)\)</span>. Noise alone never changes the sign of the slope, and the omitted variable can.</li>
+<li><strong>Systems that adapt.</strong> Strategic classification and performative prediction are two formal models of a score that changes the behavior it measures.</li>
+</ul>
+<p><strong>In the notes and the class sheet, not on a slide:</strong> cost as need plus resources plus care-seeking, on which problem 1, the simulation, and discussion 2 depend. Strategic classification and performative prediction are on a slide that may have been skipped and in the notes; discussion 3 uses them.</p>
+</section>
+<section id="week-5-who-counts-as-a-case" class="level2">
+<h2 class="anchored" data-anchor-id="week-5-who-counts-as-a-case">Week 5: Who counts as a case</h2>
+<p><a href="https://ethics4ds.com/weeks/wk05/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk05/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk05/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk05/class_solutions.html">with solutions</a></p>
+<p>Every dataset has a rule for who is a row and what is a column, and this week is about what those rules do. A column with holes forces one of three choices: drop the column, drop the rows, or fill in. Each rests on an assumption the data can’t settle, and someone has to defend it.</p>
+<p>The lead case is the birth weight paradox. Babies of smokers do worse overall, but better among babies with low birth weight. That doesn’t show that smoking helps those babies. Restricting the sample to low birth weight conditions on a collider, a common effect of smoking and of an unobserved cause that also affects death. Among the babies let in, the two causes are associated even though they aren’t in the population. The same thing happens whenever getting into the data depends on more than one cause.</p>
+<p>The same graph explains a less obvious result. Suppose a test score <span class="math inline">\(X = Y + 2A + \varepsilon\)</span> adds a group effect <span class="math inline">\(A\)</span> to job performance <span class="math inline">\(Y\)</span>, and <span class="math inline">\(A\)</span> is independent of <span class="math inline">\(Y\)</span>. A model that leaves <span class="math inline">\(A\)</span> out is less accurate and predicts a gap between groups that performance doesn’t have. Put <span class="math inline">\(A\)</span> back in, and its coefficient is right as a prediction at a fixed score and wrong as an effect. So should a model leave a group column out? The lecture and the notes give arguments both ways, with the graph each one assumes, and leave the choice to you.</p>
+<ul>
+<li><strong>Who is missing.</strong> <span class="math inline">\(C = 1\)</span> when the outcome is observed. Missing completely at random, missing at random given <span class="math inline">\(X\)</span>, and missing not at random. Whether missingness depends on <span class="math inline">\(X\)</span> can be checked. Whether it depends on <span class="math inline">\(Y\)</span> given <span class="math inline">\(X\)</span> can’t.</li>
+<li><strong>Complete cases.</strong> <span class="math inline">\(E[Y \mid C = 1] - E[Y] = \operatorname{Cov}(Y, C)/P(C = 1)\)</span>. Zero when data are missing completely at random. When they’re missing at random, only the part between values of <span class="math inline">\(X\)</span> remains, and weighting can remove it. When they’re missing not at random, only its sign can be argued.</li>
+<li><strong>Weighting and filling in.</strong> Inverse probability weighting gives each respondent weight <span class="math inline">\(1/e(X)\)</span>, with <span class="math inline">\(e(X) = P(C = 1 \mid X)\)</span>. Mean imputation, regression imputation, and multiple imputation; a single fill-in makes the data look more certain than they are.</li>
+<li><strong>Missing by construction.</strong> Outcomes recorded only where a past decision allowed (selective labels), as with bail.</li>
+</ul>
+<p>The deck ends on the political economy of data: “Creating data takes resources. Someone pays to count, to record, and to keep.” So which data get created at all is a choice someone made, before any of this week’s methods start.</p>
+<p><strong>In the notes, not on a slide:</strong> the derivation of the collider covariance, the full argument on leaving a group column out, and what each imputation method does. Rubin’s rule is in the notes and on the class sheet. The slide on filling in also names last observation carried forward and the indicator method, which the week’s materials don’t explain.</p>
+</section>
+<section id="week-7-fairness-i-observational" class="level2">
+<h2 class="anchored" data-anchor-id="week-7-fairness-i-observational">Week 7: Fairness I: observational</h2>
+<p><a href="https://ethics4ds.com/weeks/wk07/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk07/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk07/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk07/class_solutions.html">with solutions</a></p>
+<p>We looked at three scores that sort people: a platform’s ad delivery, a government department’s fraud checks, and the COMPAS pretrial risk score. For COMPAS, a newsroom reported that among defendants who were not re-arrested, Black defendants had been flagged almost twice as often as white defendants. The vendor replied that a flag meant about the same thing in both groups.</p>
+<p>Who was right? About the arithmetic, both were. The newsroom read the table across the rows, conditioning on what happened, and the replies read down the columns, conditioning on the flag. An identity connects the two, and it shows that when base rates differ you can’t have equal predictive values and equal error rates at once. So a criterion has to be chosen, and the notes call that choice “a value judgment that the arithmetic narrows and does not make”.</p>
+<ul>
+<li><strong>Four rates.</strong> The false positive and false negative rates condition on what happened; the positive and negative predictive values condition on the flag. Here <span class="math inline">\(Y = 1\)</span> is the bad outcome, a new arrest.</li>
+<li><strong>Three criteria.</strong> Independence: the score is independent of the group. Separation: independent of the group given the outcome, so equal error rates. Sufficiency: the outcome is independent of the group given the score, so equal predictive values. Calibration by group implies sufficiency, and a cutoff need not keep it.</li>
+<li><strong>The identity.</strong> In any group with prevalence <span class="math inline">\(p\)</span>, <span class="math inline">\(\text{FPR} = \frac{p}{1 - p} \cdot \frac{1 - \text{PPV}}{\text{PPV}} \cdot (1 - \text{FNR})\)</span>. So when two groups differ in prevalence, a flag with the same positive predictive value in both, strictly between 0 and 1, has a different false positive rate or a different false negative rate.</li>
+<li><strong>Equality of opportunity.</strong> The narrow, middle, and broad views, each tied to a criterion.</li>
+</ul>
+<p>Each remedy costs someone something. Leaving race out of a model doesn’t stop other inputs from encoding it, as the ad-delivery case shows. Dropping race from a kidney equation changed which error falls on which patients. A cutoff for each group nearly equalizes the error rates, and then the same score means different treatment. Underneath all of this is a proxy. The outcome is re-arrest, not reoffending, so every rate, the base rates included, is a rate of the proxy, and predictive policing shows how recorded base rates can be made by the system being judged. Nothing computed from the table says how a disparity arose. That’s where the next week starts.</p>
+<p><strong>In the notes, not on a slide:</strong> the argument about the fraud checks that problem 1 works, and a proof that separation and sufficiency hold together only with equal base rates, given a false positive rate strictly between 0 and 1. The screening test is on a slide only.</p>
+</section>
+<section id="week-8-fairness-ii-causal" class="level2">
+<h2 class="anchored" data-anchor-id="week-8-fairness-ii-causal">Week 8: Fairness II: causal</h2>
+<p><a href="https://ethics4ds.com/weeks/wk08/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk08/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk08/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk08/class_solutions.html">with solutions</a></p>
+<p>Since December 2012 an insurer in the European Union may not use gender to set an individual’s premium. It can still price on other risk factors, and some of those depend on gender. Is that fair to women? One table of group outcomes can come from different mechanisms, so this week writes the mechanism down as a causal model and asks what a person’s outcome would have been had the attribute been different.</p>
+<p>In the red car example, gender affects car color, and aggression affects both car color and claims. A price set from the car alone charges women more, although the two groups claim the same on average. A counterfactually fair price exists, and it uses gender: it removes the part of car color that gender explains. Leaving gender out doesn’t make this price fair to women.</p>
+<ul>
+<li><strong>Counterfactual fairness.</strong> Find the unobserved <span class="math inline">\(U\)</span> from what was observed (abduction), set <span class="math inline">\(A\)</span> (action), and recompute with the same <span class="math inline">\(U\)</span> (prediction). A predictor is counterfactually fair if this gives the same distribution for every value of <span class="math inline">\(A\)</span>.</li>
+<li><strong>Direct and indirect effects.</strong> With a mediator <span class="math inline">\(M\)</span>: the controlled direct effect, the natural direct effect (NDE), and the natural indirect effect (NIE). The total effect is <span class="math inline">\(\text{NDE} + \text{NIE}\)</span>, with the reference levels paired. In a linear model with no interaction, the indirect effect is the product of the coefficients along the path. A regression on <span class="math inline">\(A\)</span> and <span class="math inline">\(M\)</span> gives the direct effect only if nothing else affects both <span class="math inline">\(M\)</span> and the outcome.</li>
+<li><strong>Two fair predictors.</strong> The counterfactually fair premium removes gender along every path and takes gender as an input. The path-specific premium removes it along the direct arrow only. They differ by the contribution of the path someone judged fair.</li>
+</ul>
+<p>Which paths count as fair? “Which paths are fair is not something the data can say.” The last part of the week argues about paths using control and responsibility. The control principle says that we should only judge people to the extent that the factors we judge them on are under their control. Moral luck is the problem it responds to. Brute luck (risks nobody chose) and option luck (a chosen gamble) give another way to sort paths, and so do three kinds of path: injustice-transmitting, justified mediation, and injustice-responsive. When a decision is made affects which arrows count, since a criterion that conditions on a variable accepts the disparity that variable already has.</p>
+<p><strong>In the notes, not on a slide:</strong> estimating the mileage coefficient and what an error in it does (exercise 3); “Two graphs, the same data” (the coding); “Dropping the attribute and refitting” (exercise 4); “A framework and a criterion” (discussion 3). The hiring and maternity-leave item is on a slide only. Mediation with an interaction, which problem 1 extends, and intersectionality are on slides that may have been skipped.</p>
+</section>
+<section id="week-9-ethics-of-ai" class="level2">
+<h2 class="anchored" data-anchor-id="week-9-ethics-of-ai">Week 9: Ethics of AI</h2>
+<p><a href="https://ethics4ds.com/weeks/wk09/reading.html">reading</a> · <a href="https://ethics4ds.com/weeks/wk09/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk09/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk09/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk09/class_solutions.html">with solutions</a></p>
+<p>This week asked what claims about AI rest on, what AI systems are made of, and who gains from them. We started from programming. A language model is one more level of abstraction, from machine code up to a request in English. Someone gave the instructions, and someone answers for them. Unlike a compiler, though, a model is learned and sampled, so it has to be measured.</p>
+<p>Measuring is where a lot goes wrong. A benchmark score is <span class="math inline">\(Y\)</span>, and the capability it’s named for is <span class="math inline">\(Y^\star\)</span>. When a score jumps, the score alone doesn’t say why. If every item in an evaluation shares one prompt, judge, and set of settings, an interval that ignores that shared effect gets narrower as items are added and covers the target less often. A score published as the best of several private versions overstates. And since tasks that are cheap to check are the ones that fill benchmarks, a claim of “general” ability extrapolates from a non-random sample of tasks.</p>
+<ul>
+<li><strong>Reliability and validity.</strong> Reliability is “the same result when things that should not matter change”. Validity is whether the score measures what it’s named for (construct, content, predictive).</li>
+<li><strong>Fixed or random.</strong> With a shared effect of the setup, <span class="math inline">\(\operatorname{Var}(\text{score}) = \sigma^2/n + \tau^2\)</span>. Averaging over several setups is the remedy.</li>
+<li><strong>The best of <span class="math inline">\(K\)</span>.</strong> A score published as the best of <span class="math inline">\(K\)</span> equally good private versions overstates by <span class="math inline">\(\sigma m_K\)</span>, where <span class="math inline">\(m_K\)</span> is the expected largest of <span class="math inline">\(K\)</span> standard normals.</li>
+<li><strong>Paths into a score.</strong> Goodhart’s law again. Only the capability reaches both the score and performance in use.</li>
+</ul>
+<p>The rest of the week looked at evidence. Who does the labeling work behind training data, and what they’re paid. Text as a commons, with the collective question before the individual one. Productivity, and who has gained so far. Deskilling: in one study, practice grades went up and later unaided exam scores went down with a standard chatbot. Conversational systems that agree with the user. Environmental costs. The lecture ends with a consulting report to a government department that contained a fabricated quotation and references to research that does not exist. The tool executed instructions, and people signed the report.</p>
+<p><strong>Reading.</strong> The course’s own note, “AI: a survey of the evidence”. Its first part is the reading; “Supplemental findings” is for reference. Several of its studies aren’t in the lecture, and exercise 4 uses one of them.</p>
+<p><strong>In the notes, not on a slide:</strong> the derivation of the coverage result, the remedy of averaging over setups (exercise 1), and how fresh votes shrink the best-of-<span class="math inline">\(K\)</span> overstatement (exercise 2).</p>
+</section>
+<section id="week-10-value-pluralism-utility-and-justice" class="level2">
+<h2 class="anchored" data-anchor-id="week-10-value-pluralism-utility-and-justice">Week 10: Value pluralism, utility, and justice</h2>
+<p><a href="https://ethics4ds.com/weeks/wk10/reading.html">reading</a> · <a href="https://ethics4ds.com/weeks/wk10/notes.html">notes</a> · <a href="https://ethics4ds.com/weeks/wk10/slides.html">slides</a> · <a href="https://ethics4ds.com/weeks/wk10/class.html">class sheet</a> · <a href="https://ethics4ds.com/solutions/wk10/class_solutions.html">with solutions</a></p>
+<p>This week went back to utilitarianism’s four difficulties from week 3 (defining utility, trading off between people, judging acts or rules, and predicting consequences) and asked what any rule that ranks people has to assume.</p>
+<p>First, values. Something has intrinsic value if it’s valued for its own sake, and instrumental value if it’s valued for what it brings about, and one thing can be both. This is a different distinction from measured and intended. Monism holds that there is one ultimate value, and pluralism that there are several. One argument for pluralism is regret: you can make the right choice and still regret what you gave up. Accepting a conflict without resolving it can be a valid final answer, and pluralism can also be used as an easy answer, an excuse.</p>
+<ul>
+<li><strong>Scores and total ordering.</strong> Dominance orders only some pairs. A weighted score <span class="math inline">\(w \cdot \text{need} + (1 - w) \cdot \text{benefit}\)</span> orders every pair, and <span class="math inline">\(w\)</span> is an exchange rate that someone chose.</li>
+<li><strong>Rules for combining people.</strong> The sum, the sum of square roots, and the minimum can each pick a different policy, and rescaling one person’s utility changes the picks.</li>
+<li><strong>Utility from lotteries.</strong> A utility built from choices among lotteries is made of probabilities, and its scale is each person’s own.</li>
+<li><strong>Distributive justice.</strong> Behind the veil of ignorance, Harsanyi’s chooser maximizes average utility and Rawls’s chooses by maximin. Principles of distribution, from welfare and priority to desert and merit.</li>
+</ul>
+<p>Expected utility needs three things: a sample space, a probability measure, and a utility whose differences mean something. An application can lack any of them. Longtermism is the case the reading uses, and it’s meant only as one illustrative example. Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable. Under the heading “the probability fallacy”, the lecture points out that people often apply expected-utility reasoning on intuition alone, without defining a proper model.</p>
+<p>Who benefits? A trial identifies <span class="math inline">\(p_1 - p_0 = P(\text{helped}) - P(\text{hurt})\)</span> and only bounds each share: <span class="math inline">\(\max\{0, p_1 - p_0\} \le P(\text{helped}) \le \min\{p_1, 1 - p_0\}\)</span>. A larger trial doesn’t narrow the bounds. A covariate, an assumption that nobody is hurt (monotonicity), or observational data can. So a rule that counts harm more than help withheld can’t be evaluated from the trial alone.</p>
+<p><strong>Reading.</strong> The course’s own note, “Values, utility and probability”. Within it, (optional) “Choosing among plural values”, and (optional) the urn example under missing probabilities, which is also on a lecture slide. “Supplemental: principles of distribution” is for reference; the last part of the lecture and discussion 3 use it.</p>
+<p><strong>In the notes, not on a slide:</strong> the representation theorem, the rescaling example, and the two-group example of narrowing the bounds (exercise 5, problem 2).</p>
+</section>
+<section id="week-11-practice-and-project-planning" class="level2">
+<h2 class="anchored" data-anchor-id="week-11-practice-and-project-planning">Week 11: Practice and project planning</h2>
+<p><a href="https://ethics4ds.com/weeks/wk11/class.html">class sheet</a></p>
+<p>The week 11 lecture was given by a guest. Their slides, linked in the Moodle announcement, are another useful overview of course ideas in real-world practice.</p>
+<p>The class works through short practice questions, starts the group project, and ends with an exercise on the hardest ethical challenge you might face early in your career. Each practice question puts an earlier idea in a new setting. Some have one clear answer. Others give several candidate answers, and the class ranks them by how directly each addresses the core of the question.</p>
+<p>A second kind of question asks what two course ideas have in common: the impossibility result and value pluralism, or a proxy outcome and an analysis of complete cases. This is a good way to revise. Try it with other pairs from this guide, and say where the similarity stops.</p>
+</section>
+<section id="ideas-that-run-through-the-course" class="level2">
+<h2 class="anchored" data-anchor-id="ideas-that-run-through-the-course">Ideas that run through the course</h2>
+<p>Some ideas came back in several weeks, often in a new setting or new notation. Following one through the course is a good way to see how the weeks connect.</p>
+<ul>
+<li><strong>Selection.</strong> The significance filter (1); the largest of <span class="math inline">\(n\)</span> (2); who a score selects (4); colliders, complete cases, and selective labels (5); base rates made by the system being judged (7); the best of <span class="math inline">\(K\)</span> (9).</li>
+<li><strong>Conditioning is not intervening.</strong> Graphs and <span class="math inline">\(do()\)</span> (3); Goodhart’s law as an intervention (4); a coefficient that is right as a prediction and wrong as an effect (5); counterfactuals and mediation (8); what a trial does and doesn’t identify (10).</li>
+<li><strong>Measured and intended.</strong> <span class="math inline">\(Y\)</span> and <span class="math inline">\(Y^\star\)</span> (4); re-arrest and reoffending (7); score and capability (9); set beside intrinsic and instrumental value (10).</li>
+<li><strong>Groups and individuals.</strong> The ecological fallacy and statistical discrimination (2); an average effect that hides who is worse off (3); the shares helped and hurt behind one average (10).</li>
+<li><strong>Two errors and who bears them.</strong> False rejections (1); a threshold and an offset (4); the fairness criteria and the identity (7); separation against sufficiency as values that can’t both be met (10).</li>
+<li><strong>Frameworks and justice.</strong> The four frameworks and the applied principles (3); equality of opportunity (7); luck (8); pluralism and principles of distribution (10).</li>
+<li><strong>Choices the data don’t settle.</strong> The graph (3, 8); the missing-data assumption (5); the criterion (7); which paths are fair (8); the weights in a score (10).</li>
+</ul>
+</section>
+<section id="letters-that-change-meaning" class="level2">
+<h2 class="anchored" data-anchor-id="letters-that-change-meaning">Letters that change meaning</h2>
+<ul>
+<li><span class="math inline">\(p\)</span> is the share of hypotheses with a real effect and also a p-value (1), a rate in ecological regression (2), prevalence (7), and a trial’s success rates <span class="math inline">\(p_0\)</span>, <span class="math inline">\(p_1\)</span> (10).</li>
+<li><span class="math inline">\(Y\)</span> is the measured outcome and <span class="math inline">\(Y^\star\)</span> the intended one (4, 9, 10). In week 7, <span class="math inline">\(Y = 1\)</span> is the bad outcome.</li>
+<li><span class="math inline">\(A\)</span> is a group in most weeks and an action in reinforcement learning (4). <span class="math inline">\(C\)</span> is a collider and also the indicator that a row is observed (5), on purpose: selecting a sample is conditioning.</li>
+<li>The expected largest of <span class="math inline">\(n\)</span> standard normals is <span class="math inline">\(m_n\)</span> in week 2 and <span class="math inline">\(m_K\)</span> in week 9.</li>
+<li>Prevalence and base rate are the same thing. So are independence and demographic parity, and separation, error rate parity, and equalized odds.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ethics4ds\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -13,6 +13,7 @@ project:
   render:
     - "index.qmd"
     - "about.qmd"
+    - "study-guide.qmd"
     - "weeks/wk*/*.qmd"
     - "!weeks/wk*/_index.qmd"
     - "!**/instructor/**"
@@ -57,6 +58,8 @@ website:
         href: https://www.acm.org/code-of-ethics
     - text: "{{< fa solid house size=large >}} content"
       file: index.qmd
+    - text: "{{< fa solid book-open size=large >}} study guide"
+      file: study-guide.qmd
     - text: "{{< fa solid user size=large >}} about"
       file: about.qmd
   site-url: https://ethics4ds.com

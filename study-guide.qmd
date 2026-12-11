@@ -1,0 +1,216 @@
+---
+title: "Study guide"
+subtitle: "A summary of the course, week by week"
+toc: true
+---
+
+This guide is a summary of everything we covered in ST313 this term, one week at a time. It's meant to be read alongside the lecture notes, which are the full record. For each week it says what the main ideas were, how they fit together, and where to find them. Some material is in the notes or on a class sheet and not on any slide, so each week also says where that is. Anything marked (optional) was marked optional in the course materials, and full references for the works mentioned are in each week's notes and class sheet.
+
+Most weeks had two kinds of question in them. The mathematics isn't contested: a derivation is right or it isn't. Which model describes a real case, and what should be done about it, often is contested. My views on those questions aren't a consensus, and you don't have to share them. What counts is whether you can find a defensible position, say what it assumes, and defend it against the strongest objection. A well-argued position I think is wrong can still get full marks.
+
+## The six lenses
+
+We kept coming back to six questions. We call them lenses because they bring hidden choices into focus. Each has a name, and each ends with the same two words: *and why?*
+
+- **Goal selection.** What are we optimizing or predicting?
+- **Data selection.** Who is in the data?
+- **Honest reporting.** Which comparison gets reported?
+- **Justice.** Who bears the error?
+- **Ownership.** You have to choose, so choose, and defend it.
+- **Leverage.** What can be changed, and how?
+
+The lenses are defined in the [week 1 notes](https://ethics4ds.com/weeks/wk01/notes.html), and most weeks' notes have a section that applies some of them to that week's material. There is also a standing question that the lenses can't answer: who benefited from that choice being invisible, and would a more competent analyst have chosen differently? Sometimes the answer is yes and the fix is better statistics. Sometimes it's no: the technique was defensible and the harm came from somewhere else.
+
+## Week 1: Selection and the replication crisis
+
+[notes](https://ethics4ds.com/weeks/wk01/notes.html) · [slides](https://ethics4ds.com/weeks/wk01/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk01/class.html) · [with solutions](https://ethics4ds.com/solutions/wk01/class_solutions.html)
+
+Many published results fail to replicate. The lecture offered two explanations: misconduct, or a filter that needs no bad behavior from anyone. Most of the week is about the second. If significant results are more likely to be written up, then the published literature is a filtered sample of the studies that were run, and an estimate we only see when it clears the threshold is biased upward.
+
+We built that filter in a simulation of honest studies, 40% of them testing true nulls, in which nine studies in ten were written up only if they were significant. The published z-values had the same hole between $-2$ and $2$ as a histogram of z-values from Medline. Then we derived how big the bias is. It's larger when power is lower, so the studies most likely to exaggerate are the underpowered ones that happened to pass. The same filter works inside a single study when an analyst runs several comparisons and reports the best one, and pre-specifying the analysis is the remedy.
+
+- **Rejection rate and power.** The z-value is an estimate divided by its standard error, and the standardized effect is $\theta = \mu/\mathrm{se}$. Power depends on $\theta$, and the analyst usually controls only $n$.
+- **The significance filter** (also called the file-drawer effect, publication bias, and the winner's curse). For $Z \sim N(\theta, 1)$ seen only above $c$, $E[Z \mid Z > c] = \theta + \phi(c - \theta)/(1 - \Phi(c - \theta))$. A true null that passes at $c = 1.96$ is about 2.3 standard errors from zero on average. "The file-drawer effect turns variance into bias."
+- **Many comparisons.** With $k$ independent tests of true nulls, $P(\text{some } p < 0.05) = 1 - 0.95^k$. The garden of forking paths, and pre-specification as the remedy.
+- **False rejections.** If a share $p$ of the hypotheses tested have a real effect, $P(H_0 \text{ true} \mid \text{reject}) = (1 - p)\alpha / \big((1 - p)\alpha + p(1 - \beta)\big)$. Where real effects are rare and power is low, most rejections are false.
+- **A/B testing.** A company that ships a variant only when its measured lift is significant will overstate the lifts it ships. This is the filter outside science.
+
+The week ends on the standing question, with one case answered each way. Lucia de Berk, a Dutch nurse, was convicted partly on a calculation that put the chance of a coincidence at 1 in 342 million. The notes answer yes: a product of p-values is not a p-value, the conditional probability was transposed, and incidents were classified by people who knew she had been present. Ofqual's 2020 grades get a no. As statistics the model was defensible, and the harm came from using a rule about school histories to decide individual futures. If you find yourself giving the same answer every time, you need to recalibrate.
+
+**In the notes, not on a slide:** the derivation of the filter, the definitions of forking paths and pre-specification, and the verdicts on the two cases. (optional) Sign and magnitude errors; shrinkage, an empirical Bayes view.
+
+## Week 2: Mindless statistics and sophisticated bigotry
+
+[notes](https://ethics4ds.com/weeks/wk02/notes.html) · [slides](https://ethics4ds.com/weeks/wk02/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk02/class.html) · [with solutions](https://ethics4ds.com/solutions/wk02/class_solutions.html)
+
+This week has two halves. The first is about statistics practiced as a ritual. Feynman called the general pattern cargo cult science: all the forms of an investigation without the thing that makes it work. His first principle is that you must not fool yourself. Stark and Saltelli apply the idea to statistics, and Gigerenzer describes a "null ritual" that tests a null hypothesis with no alternative, and so with no power. Six common statements about a p-value of 0.01 are all false, and in one survey most students and teachers marked at least one of them as true.
+
+The second half is about correct numbers that fool people when they're read as answers to a different question. In Freedman's example, the share of people born abroad and the share with high family incomes have a correlation of 0.52 across the fifty states. Among people the correlation is $-0.05$, and the foreign-born were less likely to have high incomes. Averaging people into areas keeps a regression slope and raises $R^2$, so a strong relationship between area averages says little about the people in them.
+
+The last piece is an argument about women in science. With equal means, a small difference in the spread of two groups' scores becomes a large ratio far out in a tail. The argument then goes from a difference in spread to a share of a tail, from there to a share of a profession, from there to a claim that the difference is intrinsic, and finally to one applicant. Only the first step is a calculation. Whether any of the steps deserves the word "bigotry" is left to you.
+
+- **Ritual.** A p-value is $P(|T| \ge t \mid H_0)$. It is not $P(H_0 \mid \text{data})$, not the level, and not the chance that a repeat is significant.
+- **Groups and individuals.** The ecological fallacy is "thinking that relationships observed for groups necessarily hold for individuals". Statistical discrimination is "A decision about a person, made from the average of a group they belong to." Is an aggregate claim about a group ever a claim about a member of it?
+- **Spreads and tails.** Under normal curves with equal means, a small difference in spread gives a ratio of the two groups' shares in the upper tail that grows with the cutoff.
+- **The largest of $n$.** $P(M_n \le x) = F(x)^n$. When a feed shows the most extreme item from each group and both groups draw from the same distribution, the larger group's item is the more extreme with probability equal to its share of the items.
+
+**In the notes ("For the class") and the class sheet, not on a slide:** ecological regression, $y = px + q(1 - x)$; the constancy assumption; the bounds that area data give with no assumption; the overall slope as a weighted average of the between-area and within-area slopes; two studies of infants.
+
+## Week 3: Ethics and causation
+
+[notes](https://ethics4ds.com/weeks/wk03/notes.html) · [slides](https://ethics4ds.com/weeks/wk03/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk03/class.html) · [with solutions](https://ethics4ds.com/solutions/wk03/class_solutions.html)
+
+Judging an action by its effects means comparing what happens if it's taken with what would have happened otherwise. That's a causal claim, and data on the people who happened to be treated don't settle it. This week puts the two halves of that sentence side by side: ethical frameworks, and the causal models we need to apply them.
+
+We began with four frameworks for judging whether an action is right, and with applied principles: the Belmont Report, written after the Tuskegee study, the Menlo Report, and the five Cs. Utilitarianism has four standard difficulties, and each has a counterpart in data science. Defining utility is choosing a metric or a loss, and a model is a rule, so the question of judging acts or rules applies to it directly.
+
+The second half builds the tools. A structural causal model is a program: each variable is computed from its parents and some noise. Conditioning on $X$ looks at the people whose $X$ happened to take a value, and intervening on $X$ replaces the line of the program that computes it. In a job-search example (the numbers are invented), people who took a course were 28 points more likely to be in work. Split by whether they had worked the year before, each row showed 10 points, and the adjustment formula gives an average treatment effect of 0.10.
+
+- **Four frameworks.** Consequentialism judges an action by its effects, deontology by a rule or duty, virtue ethics by the character it expresses, and pragmatic ethics by norms held like hypotheses and revised by inquiry.
+- **Applied principles.** Belmont: respect for persons, beneficence, and justice. Menlo adds respect for law and the public interest. The five Cs: consent, clarity, consistency and trust, control and transparency, and consequences.
+- **Causal models.** Fork, chain, and collider. $P(Y \mid X = x)$ describes the people whose $X$ happened to be $x$, and $P(Y \mid do(X := x))$ sets $X$ to $x$ for everyone. The average treatment effect is $E[Y \mid do(X := 1)] - E[Y \mid do(X := 0)]$. Treating $n$ people changes the expected total by $n$ times that effect, and it doesn't say who gains: an average can be positive with some people made worse off.
+- **Adjustment.** $P(Y = y \mid do(X := x)) = \sum_z P(Y = y \mid X = x, Z = z)\,P(Z = z)$, when $Z$ satisfies the backdoor criterion. The weights are shares of the whole population. Randomizing $X$ removes every arrow into it, even from variables nobody measured.
+
+The week ends on a point that comes back many times. A second graph, with unmeasured motivation, fits the same data, and under it the 10 points probably overstates the effect. Two graphs can fit one table, so the analyst has to choose one and defend it, and a consequentialist's case for a policy stands or falls with that choice. That leads to the question on the last slide: "Does consequentialism become more or less defensible once you have to write the causal model down?"
+
+**In the notes, not on a slide:** the hormone therapy studies, which exercise 4 uses. (optional) Berkeley admissions, 1973; omitted-variable bias, which exercise 1 uses. The rule for a path through a collider is on the class sheet and in the reading.
+
+## Week 4: What's the score?
+
+[notes](https://ethics4ds.com/weeks/wk04/notes.html) · [slides](https://ethics4ds.com/weeks/wk04/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk04/class.html) · [with solutions](https://ethics4ds.com/solutions/wk04/class_solutions.html)
+
+A score is a number computed about a person and used to decide something about them. It measures one thing, $Y$, and is taken to stand for another, $Y^\star$, the one we would use if we could. The two differ in three ways: through noise, through an offset that differs between groups, and through the response of the people measured.
+
+The main case was a risk score that a health system used to choose patients for extra care. It predicted medical cost, race wasn't an input, and at the same score Black patients were sicker, so fewer of them were flagged. The cost data weren't wrong. The choice was to use cost as the label for need, and the lecture asks you to vote on whether that was a technical error or a value choice. A simple model explains the finding. With $Y = Y^\star + \beta_A A$, an offset is a threshold moved for one group: that group is selected less often, and the members of it who are selected are sicker.
+
+The third part restates the gap in the letters of reinforcement learning (state $S$, action $A$, reward $R$, policy $\pi$, utility $U$). An agent maximizes the reward it's given, and a utilitarian wants utility, which is what we actually wanted. A cleaning robot rewarded for seeing no mess, and a job center judged on its placement rate, both meet the reward without the utility. For the hospital, need and benefit are two candidates for the utility. Telling them apart is a causal question, and choosing between them is a value judgment.
+
+Then the people measured respond. Goodhart's law: "When a measure becomes a target, it ceases to be a good measure." In causal terms, rewarding a score replaces the equation that generates it, which is an intervention. Gaming raises $Y$ without $Y^\star$, and improvement raises both. If everyone can respond by the same amount, the same people are still selected. If only some can, places move toward them.
+
+- **Who bears the error.** A threshold trades two errors, and an offset moves one of them, being left out though ill, onto one group.
+- **Noise.** A noisy measure flattens a slope by its reliability $\lambda$. With an omitted variable as well, the slope is $\lambda(\beta + \gamma\delta)$. Noise alone never changes the sign of the slope, and the omitted variable can.
+- **Systems that adapt.** Strategic classification and performative prediction are two formal models of a score that changes the behavior it measures.
+
+**In the notes and the class sheet, not on a slide:** cost as need plus resources plus care-seeking, on which problem 1, the simulation, and discussion 2 depend. Strategic classification and performative prediction are on a slide that may have been skipped and in the notes; discussion 3 uses them.
+
+## Week 5: Who counts as a case
+
+[notes](https://ethics4ds.com/weeks/wk05/notes.html) · [slides](https://ethics4ds.com/weeks/wk05/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk05/class.html) · [with solutions](https://ethics4ds.com/solutions/wk05/class_solutions.html)
+
+Every dataset has a rule for who is a row and what is a column, and this week is about what those rules do. A column with holes forces one of three choices: drop the column, drop the rows, or fill in. Each rests on an assumption the data can't settle, and someone has to defend it.
+
+The lead case is the birth weight paradox. Babies of smokers do worse overall, but better among babies with low birth weight. That doesn't show that smoking helps those babies. Restricting the sample to low birth weight conditions on a collider, a common effect of smoking and of an unobserved cause that also affects death. Among the babies let in, the two causes are associated even though they aren't in the population. The same thing happens whenever getting into the data depends on more than one cause.
+
+The same graph explains a less obvious result. Suppose a test score $X = Y + 2A + \varepsilon$ adds a group effect $A$ to job performance $Y$, and $A$ is independent of $Y$. A model that leaves $A$ out is less accurate and predicts a gap between groups that performance doesn't have. Put $A$ back in, and its coefficient is right as a prediction at a fixed score and wrong as an effect. So should a model leave a group column out? The lecture and the notes give arguments both ways, with the graph each one assumes, and leave the choice to you.
+
+- **Who is missing.** $C = 1$ when the outcome is observed. Missing completely at random, missing at random given $X$, and missing not at random. Whether missingness depends on $X$ can be checked. Whether it depends on $Y$ given $X$ can't.
+- **Complete cases.** $E[Y \mid C = 1] - E[Y] = \operatorname{Cov}(Y, C)/P(C = 1)$. Zero when data are missing completely at random. When they're missing at random, only the part between values of $X$ remains, and weighting can remove it. When they're missing not at random, only its sign can be argued.
+- **Weighting and filling in.** Inverse probability weighting gives each respondent weight $1/e(X)$, with $e(X) = P(C = 1 \mid X)$. Mean imputation, regression imputation, and multiple imputation; a single fill-in makes the data look more certain than they are.
+- **Missing by construction.** Outcomes recorded only where a past decision allowed (selective labels), as with bail.
+
+The deck ends on the political economy of data: "Creating data takes resources. Someone pays to count, to record, and to keep." So which data get created at all is a choice someone made, before any of this week's methods start.
+
+**In the notes, not on a slide:** the derivation of the collider covariance, the full argument on leaving a group column out, and what each imputation method does. Rubin's rule is in the notes and on the class sheet. The slide on filling in also names last observation carried forward and the indicator method, which the week's materials don't explain.
+
+## Week 7: Fairness I: observational
+
+[notes](https://ethics4ds.com/weeks/wk07/notes.html) · [slides](https://ethics4ds.com/weeks/wk07/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk07/class.html) · [with solutions](https://ethics4ds.com/solutions/wk07/class_solutions.html)
+
+We looked at three scores that sort people: a platform's ad delivery, a government department's fraud checks, and the COMPAS pretrial risk score. For COMPAS, a newsroom reported that among defendants who were not re-arrested, Black defendants had been flagged almost twice as often as white defendants. The vendor replied that a flag meant about the same thing in both groups.
+
+Who was right? About the arithmetic, both were. The newsroom read the table across the rows, conditioning on what happened, and the replies read down the columns, conditioning on the flag. An identity connects the two, and it shows that when base rates differ you can't have equal predictive values and equal error rates at once. So a criterion has to be chosen, and the notes call that choice "a value judgment that the arithmetic narrows and does not make".
+
+- **Four rates.** The false positive and false negative rates condition on what happened; the positive and negative predictive values condition on the flag. Here $Y = 1$ is the bad outcome, a new arrest.
+- **Three criteria.** Independence: the score is independent of the group. Separation: independent of the group given the outcome, so equal error rates. Sufficiency: the outcome is independent of the group given the score, so equal predictive values. Calibration by group implies sufficiency, and a cutoff need not keep it.
+- **The identity.** In any group with prevalence $p$, $\text{FPR} = \frac{p}{1 - p} \cdot \frac{1 - \text{PPV}}{\text{PPV}} \cdot (1 - \text{FNR})$. So when two groups differ in prevalence, a flag with the same positive predictive value in both, strictly between 0 and 1, has a different false positive rate or a different false negative rate.
+- **Equality of opportunity.** The narrow, middle, and broad views, each tied to a criterion.
+
+Each remedy costs someone something. Leaving race out of a model doesn't stop other inputs from encoding it, as the ad-delivery case shows. Dropping race from a kidney equation changed which error falls on which patients. A cutoff for each group nearly equalizes the error rates, and then the same score means different treatment. Underneath all of this is a proxy. The outcome is re-arrest, not reoffending, so every rate, the base rates included, is a rate of the proxy, and predictive policing shows how recorded base rates can be made by the system being judged. Nothing computed from the table says how a disparity arose. That's where the next week starts.
+
+**In the notes, not on a slide:** the argument about the fraud checks that problem 1 works, and a proof that separation and sufficiency hold together only with equal base rates, given a false positive rate strictly between 0 and 1. The screening test is on a slide only.
+
+## Week 8: Fairness II: causal
+
+[notes](https://ethics4ds.com/weeks/wk08/notes.html) · [slides](https://ethics4ds.com/weeks/wk08/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk08/class.html) · [with solutions](https://ethics4ds.com/solutions/wk08/class_solutions.html)
+
+Since December 2012 an insurer in the European Union may not use gender to set an individual's premium. It can still price on other risk factors, and some of those depend on gender. Is that fair to women? One table of group outcomes can come from different mechanisms, so this week writes the mechanism down as a causal model and asks what a person's outcome would have been had the attribute been different.
+
+In the red car example, gender affects car color, and aggression affects both car color and claims. A price set from the car alone charges women more, although the two groups claim the same on average. A counterfactually fair price exists, and it uses gender: it removes the part of car color that gender explains. Leaving gender out doesn't make this price fair to women.
+
+- **Counterfactual fairness.** Find the unobserved $U$ from what was observed (abduction), set $A$ (action), and recompute with the same $U$ (prediction). A predictor is counterfactually fair if this gives the same distribution for every value of $A$.
+- **Direct and indirect effects.** With a mediator $M$: the controlled direct effect, the natural direct effect (NDE), and the natural indirect effect (NIE). The total effect is $\text{NDE} + \text{NIE}$, with the reference levels paired. In a linear model with no interaction, the indirect effect is the product of the coefficients along the path. A regression on $A$ and $M$ gives the direct effect only if nothing else affects both $M$ and the outcome.
+- **Two fair predictors.** The counterfactually fair premium removes gender along every path and takes gender as an input. The path-specific premium removes it along the direct arrow only. They differ by the contribution of the path someone judged fair.
+
+Which paths count as fair? "Which paths are fair is not something the data can say." The last part of the week argues about paths using control and responsibility. The control principle says that we should only judge people to the extent that the factors we judge them on are under their control. Moral luck is the problem it responds to. Brute luck (risks nobody chose) and option luck (a chosen gamble) give another way to sort paths, and so do three kinds of path: injustice-transmitting, justified mediation, and injustice-responsive. When a decision is made affects which arrows count, since a criterion that conditions on a variable accepts the disparity that variable already has.
+
+**In the notes, not on a slide:** estimating the mileage coefficient and what an error in it does (exercise 3); "Two graphs, the same data" (the coding); "Dropping the attribute and refitting" (exercise 4); "A framework and a criterion" (discussion 3). The hiring and maternity-leave item is on a slide only. Mediation with an interaction, which problem 1 extends, and intersectionality are on slides that may have been skipped.
+
+## Week 9: Ethics of AI
+
+[reading](https://ethics4ds.com/weeks/wk09/reading.html) · [notes](https://ethics4ds.com/weeks/wk09/notes.html) · [slides](https://ethics4ds.com/weeks/wk09/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk09/class.html) · [with solutions](https://ethics4ds.com/solutions/wk09/class_solutions.html)
+
+This week asked what claims about AI rest on, what AI systems are made of, and who gains from them. We started from programming. A language model is one more level of abstraction, from machine code up to a request in English. Someone gave the instructions, and someone answers for them. Unlike a compiler, though, a model is learned and sampled, so it has to be measured.
+
+Measuring is where a lot goes wrong. A benchmark score is $Y$, and the capability it's named for is $Y^\star$. When a score jumps, the score alone doesn't say why. If every item in an evaluation shares one prompt, judge, and set of settings, an interval that ignores that shared effect gets narrower as items are added and covers the target less often. A score published as the best of several private versions overstates. And since tasks that are cheap to check are the ones that fill benchmarks, a claim of "general" ability extrapolates from a non-random sample of tasks.
+
+- **Reliability and validity.** Reliability is "the same result when things that should not matter change". Validity is whether the score measures what it's named for (construct, content, predictive).
+- **Fixed or random.** With a shared effect of the setup, $\operatorname{Var}(\text{score}) = \sigma^2/n + \tau^2$. Averaging over several setups is the remedy.
+- **The best of $K$.** A score published as the best of $K$ equally good private versions overstates by $\sigma m_K$, where $m_K$ is the expected largest of $K$ standard normals.
+- **Paths into a score.** Goodhart's law again. Only the capability reaches both the score and performance in use.
+
+The rest of the week looked at evidence. Who does the labeling work behind training data, and what they're paid. Text as a commons, with the collective question before the individual one. Productivity, and who has gained so far. Deskilling: in one study, practice grades went up and later unaided exam scores went down with a standard chatbot. Conversational systems that agree with the user. Environmental costs. The lecture ends with a consulting report to a government department that contained a fabricated quotation and references to research that does not exist. The tool executed instructions, and people signed the report.
+
+**Reading.** The course's own note, "AI: a survey of the evidence". Its first part is the reading; "Supplemental findings" is for reference. Several of its studies aren't in the lecture, and exercise 4 uses one of them.
+
+**In the notes, not on a slide:** the derivation of the coverage result, the remedy of averaging over setups (exercise 1), and how fresh votes shrink the best-of-$K$ overstatement (exercise 2).
+
+## Week 10: Value pluralism, utility, and justice
+
+[reading](https://ethics4ds.com/weeks/wk10/reading.html) · [notes](https://ethics4ds.com/weeks/wk10/notes.html) · [slides](https://ethics4ds.com/weeks/wk10/slides.html) · [class sheet](https://ethics4ds.com/weeks/wk10/class.html) · [with solutions](https://ethics4ds.com/solutions/wk10/class_solutions.html)
+
+This week went back to utilitarianism's four difficulties from week 3 (defining utility, trading off between people, judging acts or rules, and predicting consequences) and asked what any rule that ranks people has to assume.
+
+First, values. Something has intrinsic value if it's valued for its own sake, and instrumental value if it's valued for what it brings about, and one thing can be both. This is a different distinction from measured and intended. Monism holds that there is one ultimate value, and pluralism that there are several. One argument for pluralism is regret: you can make the right choice and still regret what you gave up. Accepting a conflict without resolving it can be a valid final answer, and pluralism can also be used as an easy answer, an excuse.
+
+- **Scores and total ordering.** Dominance orders only some pairs. A weighted score $w \cdot \text{need} + (1 - w) \cdot \text{benefit}$ orders every pair, and $w$ is an exchange rate that someone chose.
+- **Rules for combining people.** The sum, the sum of square roots, and the minimum can each pick a different policy, and rescaling one person's utility changes the picks.
+- **Utility from lotteries.** A utility built from choices among lotteries is made of probabilities, and its scale is each person's own.
+- **Distributive justice.** Behind the veil of ignorance, Harsanyi's chooser maximizes average utility and Rawls's chooses by maximin. Principles of distribution, from welfare and priority to desert and merit.
+
+Expected utility needs three things: a sample space, a probability measure, and a utility whose differences mean something. An application can lack any of them. Longtermism is the case the reading uses, and it's meant only as one illustrative example. Every application of expected utility rests on a probability model, often under-specified, untested, and possibly unfalsifiable. Under the heading "the probability fallacy", the lecture points out that people often apply expected-utility reasoning on intuition alone, without defining a proper model.
+
+Who benefits? A trial identifies $p_1 - p_0 = P(\text{helped}) - P(\text{hurt})$ and only bounds each share: $\max\{0, p_1 - p_0\} \le P(\text{helped}) \le \min\{p_1, 1 - p_0\}$. A larger trial doesn't narrow the bounds. A covariate, an assumption that nobody is hurt (monotonicity), or observational data can. So a rule that counts harm more than help withheld can't be evaluated from the trial alone.
+
+**Reading.** The course's own note, "Values, utility and probability". Within it, (optional) "Choosing among plural values", and (optional) the urn example under missing probabilities, which is also on a lecture slide. "Supplemental: principles of distribution" is for reference; the last part of the lecture and discussion 3 use it.
+
+**In the notes, not on a slide:** the representation theorem, the rescaling example, and the two-group example of narrowing the bounds (exercise 5, problem 2).
+
+## Week 11: Practice and project planning
+
+[class sheet](https://ethics4ds.com/weeks/wk11/class.html)
+
+The week 11 lecture was given by a guest. Their slides, linked in the Moodle announcement, are another useful overview of course ideas in real-world practice.
+
+The class works through short practice questions, starts the group project, and ends with an exercise on the hardest ethical challenge you might face early in your career. Each practice question puts an earlier idea in a new setting. Some have one clear answer. Others give several candidate answers, and the class ranks them by how directly each addresses the core of the question.
+
+A second kind of question asks what two course ideas have in common: the impossibility result and value pluralism, or a proxy outcome and an analysis of complete cases. This is a good way to revise. Try it with other pairs from this guide, and say where the similarity stops.
+
+## Ideas that run through the course
+
+Some ideas came back in several weeks, often in a new setting or new notation. Following one through the course is a good way to see how the weeks connect.
+
+- **Selection.** The significance filter (1); the largest of $n$ (2); who a score selects (4); colliders, complete cases, and selective labels (5); base rates made by the system being judged (7); the best of $K$ (9).
+- **Conditioning is not intervening.** Graphs and $do()$ (3); Goodhart's law as an intervention (4); a coefficient that is right as a prediction and wrong as an effect (5); counterfactuals and mediation (8); what a trial does and doesn't identify (10).
+- **Measured and intended.** $Y$ and $Y^\star$ (4); re-arrest and reoffending (7); score and capability (9); set beside intrinsic and instrumental value (10).
+- **Groups and individuals.** The ecological fallacy and statistical discrimination (2); an average effect that hides who is worse off (3); the shares helped and hurt behind one average (10).
+- **Two errors and who bears them.** False rejections (1); a threshold and an offset (4); the fairness criteria and the identity (7); separation against sufficiency as values that can't both be met (10).
+- **Frameworks and justice.** The four frameworks and the applied principles (3); equality of opportunity (7); luck (8); pluralism and principles of distribution (10).
+- **Choices the data don't settle.** The graph (3, 8); the missing-data assumption (5); the criterion (7); which paths are fair (8); the weights in a score (10).
+
+## Letters that change meaning
+
+- $p$ is the share of hypotheses with a real effect and also a p-value (1), a rate in ecological regression (2), prevalence (7), and a trial's success rates $p_0$, $p_1$ (10).
+- $Y$ is the measured outcome and $Y^\star$ the intended one (4, 9, 10). In week 7, $Y = 1$ is the bad outcome.
+- $A$ is a group in most weeks and an action in reinforcement learning (4). $C$ is a collider and also the indicator that a row is observed (5), on purpose: selecting a sample is conditioning.
+- The expected largest of $n$ standard normals is $m_n$ in week 2 and $m_K$ in week 9.
+- Prevalence and base rate are the same thing. So are independence and demographic parity, and separation, error rate parity, and equalized odds.
